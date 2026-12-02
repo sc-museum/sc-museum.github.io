@@ -1,5 +1,15 @@
 [
    {
+      "date" : "2026-12-02",
+      "headline" : "December 3, 1941: Alaska's Cable Restored",
+      "image" : "https://sc-museum.github.io/assets/archives/ss-sf1906.jpg",
+      "key" : "12-03-1941",
+      "kind" : "week",
+      "room" : "https://sc-museum.github.io/#signal-story",
+      "tag" : "Alaska Communication System",
+      "text" : "On December 3, 1941, the reconditioned undersea cable between Seattle and Alaska went back into service, restoring secure communications with the mainland. Four days later came Pearl Harbor. The Signal Corps' Alaska Communication System became the backbone of wartime communications in the territory."
+   },
+   {
       "date" : "2026-11-30",
       "headline" : "On this day in 1967: Training Center Reorganized",
       "image" : "https://sc-museum.github.io/assets/nara/fg-signal-towers-banner-2003.jpg",
