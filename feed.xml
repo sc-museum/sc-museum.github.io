@@ -6,7 +6,16 @@
 <atom:link href="https://sc-museum.github.io/feed.xml" rel="self" type="application/rss+xml"/>
 <description>A story a day from the history of the U.S. Army Signal Corps and Cyber Corps, from the Signal &amp; Cyber Corps Museum Society's virtual museum.</description>
 <language>en-us</language>
-<lastBuildDate>Wed, 02 Dec 2026 10:00:00 +0000</lastBuildDate>
+<lastBuildDate>Thu, 03 Dec 2026 10:00:00 +0000</lastBuildDate>
+<item>
+<title>On this day in 1941: Alaska's Cable Restored</title>
+<link>https://sc-museum.github.io/today/2026-12-03.html</link>
+<guid isPermaLink="false">sc-museum-today-2026-12-03</guid>
+<pubDate>Thu, 03 Dec 2026 10:00:00 +0000</pubDate>
+<description>On December 3, 1941, the reconditioned undersea cable between Seattle and Alaska went back into service, restoring secure communications with the mainland. Four days later came Pearl Harbor. The Signal Corps' Alaska Communication System became the backbone of wartime communications in the territory. #SignalCorps #ArmyHistory</description>
+<media:content url="https://sc-museum.github.io/assets/archives/ss-sf1906.jpg" medium="image"/>
+<enclosure url="https://sc-museum.github.io/assets/archives/ss-sf1906.jpg" type="image/jpeg" length="0"/>
+</item>
 <item>
 <title>December 3, 1941: Alaska's Cable Restored</title>
 <link>https://sc-museum.github.io/today/2026-12-02.html</link>
