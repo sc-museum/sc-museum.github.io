@@ -1,5 +1,15 @@
 [
    {
+      "date" : "2026-12-04",
+      "headline" : "On this day in 1990: The 6th Signal Command",
+      "image" : "https://sc-museum.github.io/assets/nara/cg-7th-ritchie-1988.jpg",
+      "key" : "12-04-1990",
+      "kind" : "day",
+      "room" : "https://sc-museum.github.io/#command-gallery",
+      "tag" : "Signal Units",
+      "text" : "On December 4, 1990, the Army activated the 6th Signal Command at Fort Huachuca, Arizona, as Desert Shield forces gathered in the Persian Gulf."
+   },
+   {
       "date" : "2026-12-03",
       "headline" : "On this day in 1941: Alaska's Cable Restored",
       "image" : "https://sc-museum.github.io/assets/archives/ss-sf1906.jpg",
