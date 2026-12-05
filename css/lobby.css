@@ -129,3 +129,8 @@ html.on-lobby .tg-launch, html.on-lobby .give-launch{display:none !important;}
 /* Lobby: the Society's links under the About text */
 .about-links{margin:10px 0 0; font-size:14px; color:var(--muted);}
 .about-links a{color:var(--gold-bright);}
+
+/* Lobby welcome: the commercial's button, first in the row and kept on phones */
+.hero.hero-photo-bg .hero-cta .watch-film{display:inline-flex; align-items:center; gap:8px; background:var(--gold); color:var(--ink); border:1px solid var(--gold); font:600 14px var(--sans); padding:11px 18px; border-radius:2px; text-decoration:none;}
+.hero.hero-photo-bg .hero-cta .watch-film:hover, .hero.hero-photo-bg .hero-cta .watch-film:focus-visible{background:var(--gold-bright); outline:2px solid var(--paper-2); outline-offset:2px;}
+@media (max-width:640px){ .hero.hero-photo-bg .hero-cta .watch-film{width:100%; max-width:340px; min-height:46px; justify-content:center;} }
