@@ -6,7 +6,16 @@
 <atom:link href="https://sc-museum.github.io/feed.xml" rel="self" type="application/rss+xml"/>
 <description>A story a day from the history of the U.S. Army Signal Corps and Cyber Corps, from the Signal &amp; Cyber Corps Museum Society's virtual museum.</description>
 <language>en-us</language>
-<lastBuildDate>Fri, 04 Dec 2026 10:00:00 +0000</lastBuildDate>
+<lastBuildDate>Sat, 05 Dec 2026 10:00:00 +0000</lastBuildDate>
+<item>
+<title>December 6, 1907: Selfridge Goes Up in a Kite</title>
+<link>https://sc-museum.github.io/today/2026-12-05.html</link>
+<guid isPermaLink="false">sc-museum-today-2026-12-05</guid>
+<pubDate>Sat, 05 Dec 2026 10:00:00 +0000</pubDate>
+<description>On December 6, 1907, during trials on a lake, Lt. Thomas Selfridge rose 168 feet in one of Alexander Graham Bell's man-carrying kites and stayed up seven minutes. He was working with Bell's Aerial Experiment Association. #SignalCorps #ArmyHistory</description>
+<media:content url="https://sc-museum.github.io/assets/archives/av-balloons.jpg" medium="image"/>
+<enclosure url="https://sc-museum.github.io/assets/archives/av-balloons.jpg" type="image/jpeg" length="0"/>
+</item>
 <item>
 <title>On this day in 1990: The 6th Signal Command</title>
 <link>https://sc-museum.github.io/today/2026-12-04.html</link>
