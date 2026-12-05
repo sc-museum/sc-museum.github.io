@@ -874,3 +874,8 @@ a.cover:hover, a.cover:focus-visible{border-color:var(--gold);}
 .person .go-portrait{display:block; width:132px; margin:0 0 12px; border:1px solid var(--gold); background:#000; line-height:0;}
 .person .go-portrait img{display:block; width:100%; height:auto; aspect-ratio:4/5; object-fit:cover;}
 .person .go-portrait:focus-visible{outline:2px solid var(--gold-bright); outline-offset:2px;}
+/* Honor Roll: Notable Members of the Regiment */
+#sub-notable .nm-era{font-family:var(--mono); font-size:12px; letter-spacing:.2em; text-transform:uppercase; color:var(--gold-bright); margin:30px 0 4px; padding-bottom:8px; border-bottom:1px solid var(--hair);}
+#sub-notable .nm-profiles{margin-top:10px;}
+#sub-notable .nm-go{background:none; border:none; padding:0; color:var(--gold-bright); font:inherit; text-decoration:underline; cursor:pointer;}
+#sub-notable .nm-go:focus-visible{outline:2px solid var(--gold-bright); outline-offset:2px;}
