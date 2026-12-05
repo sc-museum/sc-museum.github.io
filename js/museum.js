@@ -642,8 +642,8 @@
       name: 'Jeffery Foley',
       role: 'Lead Advisor',
       org: 'CEO, Loral Mountain',
-      portrait: 'assets/bio_foley.png',
-      note: 'Brigadier General, US Army (retired). The Army’s <strong>34th Chief of Signal</strong> and Commanding General of the U.S. Army Signal Center and Fort Gordon — the post this museum keeps the history of. He was the museum’s <strong>first Board Advisor</strong> and one of its <strong>founders</strong>.',
+      portrait: 'assets/archives/go-foley.jpg',
+      note: 'Brigadier General, US Army (retired). The Army’s <strong>34th Chief of Signal</strong> and Commanding General of the U.S. Army Signal Center and Fort Gordon — the post this museum keeps the history of. He was the <strong>first leader of the museum’s Council of Advisors</strong> and one of its <strong>founders</strong>.',
       own: 'In his own words',
       paras: [
         'As a certified leadership coach, Jeff works with business leaders who want to achieve greater results by creating positive and lasting change in behavior for themselves and the people they lead. In his latest book "BRAVE Business Leadership" he shares his proven methodology for growing competent, confident leaders that produce winning cultures leading to greater results. ',
@@ -651,13 +651,13 @@
         'He is also the co-author of the the Penguin published book: "Rules and Tools for Leaders." As President of Loral Mountain Solutions, LLC, Jeff enjoys a wide range of clients including small and large businesses, health care professionals, non-profits, and the NCAA. He is also a partner with the Ken Blanchard Companies, Jim Horan\'s: One-Page Business Plan, and Wiley Corporation (Five Behaviors of an Effective Team & The Leadership Challenge). ',
         'He played intercollegiate sports at West Point, is an Eagle Scout, and both a Distinguished Alum and a member of his high school\u2019s Sports Hall of Fame. He lives in Augusta, Georgia, enjoys the game of golf, and is an active member of his community, currently serving on 4 local and national boards.'
       ],
-      src: '<a href="https://www.signalandcybercorpsmuseum.org/en/advisors-single-page-layout/1jeffery-foley" target="_blank" rel="noopener">Profile at signalandcybercorpsmuseum.org \u2197</a>'
+      src: 'Photo: U.S. Army photo by Frank H. Carter, Fort Gordon, July 21, 2010, public domain &#183; <a href="https://commons.wikimedia.org/wiki/File:U.S._Army_Brig._Gen._Jeffrey_W._Foley,_commander,_of_U.S._Army_Signal_Center,_and_Fort_Gordon_stands_in_front_of_the_unit_colors,_at_his_retirement_ceremony,_and_Signal_Center_commanding_general_change_of_100721-A-NF756-029.jpg" target="_blank" rel="noopener">source 2197</a> &#183; <a href="https://www.signalandcybercorpsmuseum.org/en/advisors-single-page-layout/1jeffery-foley" target="_blank" rel="noopener">Profile at signalandcybercorpsmuseum.org \u2197</a>'
     },
     'chase': {
       name: 'Welton Chase, Jr.',
       role: 'Chairman of the Board',
       org: 'Business Leader, Department of Defense — Cisco',
-      portrait: 'assets/bio_chase.jpg',
+      portrait: 'assets/archives/go-chase.jpg',
       own: 'Biography',
       paras: [
         'Welton Chase, Jr. is a retired Brigadier General and combat veteran who served 31 years in the United States Army. He enlisted as a private, graduated from the U.S. Military Academy Preparatory School, and earned his degree in electrical engineering from Widener University in 1987 as a Distinguished Military Graduate. Today he is Business Leader for Department of Defense at Cisco. There he drives strategic post-sales initiatives, enterprise growth and trusted partnerships across defense and military command structures.',
@@ -666,7 +666,7 @@
         'He holds master’s degrees in telecommunications from the University of Colorado-Boulder and in national resource strategy from the National Defense University. He received a Federal Top 100 Information Technology Award in 2016, and in 2018 the Secretary of Commerce appointed him to the Board of Directors of the First Responder Network Authority (FirstNet). He is an Elder at Our Redeemer Lutheran Church, an aviation enthusiast, a UAS operator and a licensed private pilot.'
       ],
       note: 'Brigadier General, US Army (retired). The museum’s <strong>first Chairman of the Board</strong> and one of its <strong>founders</strong>. His full list of commands is on the Board of Directors card.',
-      src: '<a href="https://www.signalandcybercorpsmuseum.org/en/bod-single-page-layout/1welton-chase-jr" target="_blank" rel="noopener">Profile at signalandcybercorpsmuseum.org ↗</a> &#183; <a href="https://www.linkedin.com/in/wechase/" target="_blank" rel="noopener">LinkedIn ↗</a>'
+      src: 'Portrait: official general officer photo, 2017, by Welton Chase, CC BY-SA 4.0 &#183; <a href="https://commons.wikimedia.org/wiki/File:CHASE-Final.jpg" target="_blank" rel="noopener">source 2197</a> &#183; <a href="https://www.signalandcybercorpsmuseum.org/en/bod-single-page-layout/1welton-chase-jr" target="_blank" rel="noopener">Profile at signalandcybercorpsmuseum.org ↗</a> &#183; <a href="https://www.linkedin.com/in/wechase/" target="_blank" rel="noopener">LinkedIn ↗</a>'
     },
     'tuschen': {
       name: 'Amy Tuschen',

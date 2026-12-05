@@ -870,3 +870,7 @@ a.cover:hover, a.cover:focus-visible{border-color:var(--gold);}
 .campaign-bar .cb-btn{display:inline-block; margin-top:16px; background:var(--crimson); color:var(--white); font-weight:600; font-size:13.5px; padding:10px 18px; border-radius:2px; text-decoration:none;}
 .campaign-bar .cb-btn:hover{filter:brightness(1.1);}
 @media (max-width:520px){ .campaign-bar .cb-steps{grid-template-columns:1fr 1fr;} }
+/* Honor Roll: general officer portraits on the founding Chairman's and lead advisor's cards */
+.person .go-portrait{display:block; width:132px; margin:0 0 12px; border:1px solid var(--gold); background:#000; line-height:0;}
+.person .go-portrait img{display:block; width:100%; height:auto; aspect-ratio:4/5; object-fit:cover;}
+.person .go-portrait:focus-visible{outline:2px solid var(--gold-bright); outline-offset:2px;}
