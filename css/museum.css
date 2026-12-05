@@ -882,3 +882,14 @@ a.cover:hover, a.cover:focus-visible{border-color:var(--gold);}
 
 /* Room headings take focus when a room opens (museum.js) so screen readers announce it; no ring needed on a heading */
 .room [tabindex="-1"]:focus{outline:none;}
+
+/* Board card: key staff line under the commands; Notable Members: link to the full biography */
+.person .cmd-staff{margin-top:9px; padding-top:8px; border-top:1px solid rgba(255,255,255,0.07); font-size:13px; color:var(--muted); line-height:1.55;}
+.dmr-profile .nm-bio{margin:-4px 0 10px; font-size:14.5px;}
+/* Cards with a general officer portrait (Chairman, first Council leader) span the row on wider screens */
+@media (min-width:760px){
+  .people-grid .person:has(> .go-portrait){grid-column:1 / -1; display:grid; grid-template-columns:150px 1fr; column-gap:22px; align-items:start;}
+  .people-grid .person:has(> .go-portrait) > .go-portrait{width:150px;}
+  .people-grid .person:has(> .go-portrait) > .go-portrait{grid-row:1 / span 6; margin:0;}
+  .people-grid .person:has(> .go-portrait) > :not(.go-portrait){grid-column:2;}
+}
