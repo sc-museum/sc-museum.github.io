@@ -4,7 +4,7 @@
 //
 // It reads whatever is on the page, so it never goes out of date: change a
 // room in rooms/ and the guide reads the new text. The tour follows the Museum
-// Directory order (the #dir-grid tiles), starting in the Lobby.
+// Directory order (window.MUSEUM_DIRECTORY, set in museum.js), starting in the Lobby.
 //
 // Speech uses the browser's built-in voices (Web Speech API). Where there are
 // none, the guide still runs in captions-only mode on a reading timer.
@@ -159,11 +159,10 @@
   // ---------- tour stops: the Museum Directory, Lobby first ----------
   function tourStops(){
     var stops = [{go: 'lobby', name: 'the Lobby'}];
-    document.querySelectorAll('#dir-grid .dir-item').forEach(function(d){
-      var go = d.getAttribute('data-goto');
-      if (go === 'map' || d.hasAttribute('data-avsub')) return; // the map and the games are hands-on
-      var t = d.querySelector('.t');
-      var name = t ? t.textContent.trim() : go;
+    (window.MUSEUM_DIRECTORY || []).forEach(function(d){
+      var go = d.go;
+      if (go === 'map' || d.sub) return; // the map and the games are hands-on
+      var name = d.t;
       // "the Auditorium", "the Aviation Annex"; but "Support the Museum", "The Hello Girls"
       if (/(Annex|Gallery|Auditorium|Roll|Timeline|Spotlight)$/.test(name)) name = 'the ' + name;
       stops.push({go: go, name: name});

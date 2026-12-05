@@ -178,7 +178,10 @@
   if (!Array.isArray(pass.stamps)) pass.stamps = [];
   var topBtn = el('button', 'passport-btn'); topBtn.type = 'button';
   var nav = document.querySelector('.topbar-nav');
-  if (nav) nav.insertBefore(topBtn, nav.querySelector('.nav-write'));
+  // The passport sits at the foot of the Rooms menu, beside the Museum Map.
+  var navFoot = document.querySelector('.nav-rooms-foot');
+  if (navFoot) navFoot.appendChild(topBtn);
+  else if (nav) nav.insertBefore(topBtn, nav.querySelector('.nav-write'));
 
   function count() { return ROOMS.filter(function (r) { return pass.stamps.indexOf(r.id) >= 0; }).length; }
   function paintBtn() { topBtn.textContent = 'Passport ' + count() + '/' + ROOMS.length; topBtn.setAttribute('aria-label', 'Museum Passport: ' + count() + ' of ' + ROOMS.length + ' rooms stamped'); }

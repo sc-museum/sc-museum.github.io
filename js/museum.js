@@ -37,8 +37,11 @@
     {n:'24', t:'Heritage Magazine', d:'Every page of the Society\u2019s magazine issues, readable full size.', go:'magazine'},
     {n:'25', t:'Museum Map', d:'Search for a room, or click the floor plan to go there.', go:'map'}
   ];
+  // The room list in visiting order. The guided tour and site search read it from here;
+  // the Lobby shows the rooms as picture cards (#rooms-drawn), so #dir-grid is optional.
+  window.MUSEUM_DIRECTORY = DIRECTORY;
   var dirGrid = document.getElementById('dir-grid');
-  DIRECTORY.forEach(function(d){
+  if (dirGrid) DIRECTORY.forEach(function(d){
     var el = document.createElement('div');
     el.className = 'dir-item';
     el.setAttribute('data-goto', d.go);

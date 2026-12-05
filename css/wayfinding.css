@@ -102,3 +102,5 @@ body.tg-on .room-top{bottom:auto; top:84px;}
   .hero.hero-photo-bg .hero-cta{margin-top:8px;}
   .hero-credit{font-size:12px; margin-top:14px;}
 }
+.drawn-card{position:relative;}
+.drawn-card .vis-tag{position:absolute; top:8px; right:8px; margin:0; background:var(--ink); border:1px solid var(--gold); border-radius:999px; padding:1px 8px; font-size:13px; line-height:1.5;}

@@ -119,3 +119,13 @@ html.on-lobby .tg-launch, html.on-lobby .give-launch{display:none !important;}
 /* Welcome line above the hero headline */
 .hero-welcome{margin:0 0 8px; font-family:var(--serif); font-size:clamp(20px,3vw,26px); font-weight:600; color:var(--paper); text-shadow:0 1px 10px rgba(0,0,0,.6);}
 .hero-welcome span{display:block; font-family:var(--mono); font-size:13px; font-weight:400; letter-spacing:1.6px; text-transform:uppercase; color:var(--muted); margin-top:4px;}
+
+/* Rooms menu: Museum Map and the Passport along the foot of the panel */
+.nav-rooms-foot{grid-column:1 / -1; display:flex; flex-wrap:wrap; gap:8px; border-top:1px solid var(--hair); margin-top:8px; padding:10px 10px 2px;}
+.topbar-nav .nav-rooms-foot button{border:1px solid var(--hair); color:var(--paper-2); padding:7px 12px;}
+.topbar-nav .nav-rooms-foot button:hover{border-color:var(--gold); color:var(--gold-bright);}
+.topbar-nav .nav-rooms-foot .passport-btn{margin:0 !important; text-align:center;}
+
+/* Lobby: the Society's links under the About text */
+.about-links{margin:10px 0 0; font-size:14px; color:var(--muted);}
+.about-links a{color:var(--gold-bright);}

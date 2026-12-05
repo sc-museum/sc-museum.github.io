@@ -60,9 +60,9 @@
   function text(el) { return (el.textContent || '').replace(/\s+/g, ' ').trim(); }
   function roomName(room) {
     var id = room.id.replace(/^room-/, '');
-    var tile = document.querySelector('.dir-item[data-goto="' + id + '"]:not([data-avsub]) .t');
+    var dir = (window.MUSEUM_DIRECTORY || []).filter(function (d) { return d.go === id && !d.sub; })[0];
     var h = room.querySelector('h1');
-    return tile ? text(tile) : h ? text(h) : id;
+    return dir ? dir.t : h ? text(h) : id;
   }
   function build() {
     if (INDEX) return;

@@ -13,7 +13,7 @@
   }
   function markVisited() {
     var seen = stamps();
-    document.querySelectorAll('.nav-rooms-panel button[data-goto], .dir-item[data-goto]').forEach(function (b) {
+    document.querySelectorAll('.nav-rooms-panel button[data-goto], .dir-item[data-goto], .drawn-card[data-goto]').forEach(function (b) {
       if (b.hasAttribute('data-avsub')) return;
       var on = seen.indexOf(b.getAttribute('data-goto')) >= 0;
       b.classList.toggle('visited', on);
