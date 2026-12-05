@@ -181,9 +181,14 @@ function setPlaying(on){playing=on;$("play").textContent=on?"❚❚ Pause":"▶ 
     if(musicOn)initAudio();if(ac&&ac.state!=="running")ac.resume();if(at>=S.length-1)at=0;go(at)}
   else{tok++;clearTimeout(timer);stopTalk();talking=false;if(window.iosAudio)iosAudio(false)}}
 $("play").onclick=()=>setPlaying(!playing);
+// iPhone/iPad: a film shown inside a museum page (an iframe) can be silent there, so Play opens the film
+// itself full screen, where its sound works; the visitor presses Play once more on that page.
+let FRAMED=false;try{FRAMED=window.self!==window.top}catch(e){FRAMED=true}
+if(IOS&&FRAMED){$("play").textContent="▶ Play with sound";$("play").setAttribute("aria-label","Open the film full screen to play it with sound");
+  $("play").onclick=()=>{try{window.top.location.href=location.href.split("#")[0]}catch(e){window.open(location.href.split("#")[0],"_blank")}}}
 $("prev").onclick=()=>go(at-1);
 $("next").onclick=()=>go(at+1);
-$("stage").addEventListener("click",()=>{if(!playing)setPlaying(true)});
+$("stage").addEventListener("click",()=>{if(IOS&&FRAMED){$("play").click();return}if(!playing)setPlaying(true)});
 const dots=$("dots");S.forEach((s,i)=>{const d=document.createElement("i");d.title="Scene "+(i+1);d.onclick=()=>go(i);dots.appendChild(d)});
 const musB=$("mus"),narB=$("nar");if(!AC)musB.style.display="none";if(!hasTTS)narB.style.display="none";
 if(IOS){musB.style.display="none";narB.style.display="none"}   // iPhone/iPad: just Play
