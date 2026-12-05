@@ -905,3 +905,7 @@ a.cover:hover, a.cover:focus-visible{border-color:var(--gold);}
 .hoh-pending{background:var(--panel); border:1px dashed var(--hair); padding:18px 20px; color:var(--muted); font-size:15px; max-width:680px;}
 .hoh-nominate{margin-top:26px; display:flex; flex-wrap:wrap; align-items:center; gap:12px 18px;}
 .hoh-nominate p{margin:0; color:var(--paper-2);}
+
+/* Board of Directors tab: small link to the password-protected Board Room */
+.board-room-link{margin:12px 0 0; font-size:14px; color:var(--muted);}
+.board-room-link a{color:var(--gold-bright);}

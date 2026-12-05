@@ -1,0 +1,100 @@
+/* Battlefield film frames (js/battlefield-film.js)
+   A National Archives film shown inside a frame drawn for its period, so the
+   picture sits in the setting it was shot in. All drawings are original CSS/SVG.
+   <figure class="bf" data-era="civil|ww1|ww2|cold|desert" ...> */
+
+.bf{margin:28px 0 34px; max-width:880px;}
+.bf-kicker{font-family:var(--mono); font-size:13px; letter-spacing:1.4px; text-transform:uppercase; color:var(--gold); margin:0 0 4px;}
+.bf-title{font-family:var(--serif); font-size:22px; font-weight:600; color:var(--paper); margin:0 0 12px; line-height:1.25;}
+
+/* the frame: padding is the "set"; the stage holds the film */
+.bf-frame{position:relative; padding:34px 34px 40px; border-radius:4px; isolation:isolate; box-shadow:0 18px 44px rgba(0,0,0,.55);}
+.bf-stage{position:relative; z-index:2; background:#000; aspect-ratio:4/3; overflow:hidden; box-shadow:0 0 0 2px rgba(0,0,0,.65), 0 6px 18px rgba(0,0,0,.6);}
+.bf[data-wide] .bf-stage{aspect-ratio:16/9;}
+.bf-stage video, .bf-stage img.bf-poster{position:absolute; inset:0; width:100%; height:100%; object-fit:contain; background:#000;}
+.bf-stage img.bf-poster{object-fit:cover; filter:grayscale(.2) contrast(1.05) brightness(.8);}
+/* old-film grain and vignette over the picture (not over the controls) */
+.bf-grain{position:absolute; inset:0; z-index:1; pointer-events:none; background:radial-gradient(ellipse at center, transparent 55%, rgba(0,0,0,.55) 100%);}
+.bf-play{position:absolute; z-index:3; left:50%; top:50%; transform:translate(-50%,-50%); display:inline-flex; align-items:center; gap:10px;
+  background:rgba(13,31,22,.82); color:var(--gold-bright); border:2px solid var(--gold); border-radius:999px; padding:12px 22px 12px 18px;
+  font:600 16px var(--sans); cursor:pointer; box-shadow:0 8px 24px rgba(0,0,0,.6);}
+.bf-play:hover, .bf-play:focus-visible{background:var(--crimson); border-color:var(--crimson); color:var(--white); outline:none;}
+.bf-play b{font-size:18px;}
+.bf-place{position:absolute; z-index:3; left:50%; bottom:9px; transform:translateX(-50%); white-space:nowrap; max-width:calc(100% - 24px); overflow:hidden; text-overflow:ellipsis;
+  font:600 12.5px/1 var(--mono); letter-spacing:1.6px; text-transform:uppercase; padding:6px 12px; border-radius:2px;}
+.bf-deco{position:absolute; inset:0; z-index:1; pointer-events:none;}
+.bf-cap{margin:12px 0 0; font-size:14.5px; color:var(--paper-2); line-height:1.6; max-width:760px;}
+.bf-meta{margin:6px 0 0; font-size:13px; color:var(--muted); line-height:1.55;}
+.bf-meta a{color:var(--gold-bright);}
+.bf-chip{display:inline-block; font:600 12px/1 var(--mono); letter-spacing:1px; text-transform:uppercase; border:1px solid var(--hair); color:var(--paper-2); padding:4px 7px; border-radius:2px; margin-right:6px;}
+
+/* ---- Civil War: canvas tent and field-desk timber, sepia ---- */
+.bf[data-era="civil"] .bf-frame{background:
+  repeating-linear-gradient(90deg, rgba(0,0,0,.06) 0 2px, transparent 2px 7px),
+  linear-gradient(180deg, #8a6a42, #6e5233 60%, #4e3a24);
+  border:6px solid #3b2a18;}
+.bf[data-era="civil"] .bf-stage video, .bf[data-era="civil"] .bf-poster{filter:sepia(.55) contrast(1.05);}
+.bf[data-era="civil"] .bf-place{background:#e8d9b5; color:#3b2a18; border:1px solid #6e5233; font-family:var(--serif); letter-spacing:.5px; text-transform:none; font-style:italic;}
+
+/* ---- WWI: trench — timber revetment, sandbags, barbed wire, duckboards ---- */
+.bf[data-era="ww1"] .bf-frame{background:
+  repeating-linear-gradient(0deg, #4a3f30 0 16px, #3d3326 16px 18px),
+  #433829;}
+.bf[data-era="ww1"] .bf-deco::before{content:""; position:absolute; left:0; right:0; top:-14px; height:34px;
+  background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='64' height='34'%3E%3Cg fill='%237a6c52' stroke='%23463b2b' stroke-width='1.2'%3E%3Cellipse cx='16' cy='24' rx='15' ry='8'/%3E%3Cellipse cx='48' cy='24' rx='15' ry='8'/%3E%3C/g%3E%3Cg fill='none' stroke='%232b2620' stroke-width='1.4'%3E%3Cpath d='M0 9 Q16 1 32 9 T64 9'/%3E%3Cpath d='M0 11 Q16 19 32 11 T64 11'/%3E%3Cpath d='M12 4 l5 11 M17 4 l-5 11 M44 4 l5 11 M49 4 l-5 11'/%3E%3C/g%3E%3C/svg%3E") repeat-x;}
+.bf[data-era="ww1"] .bf-deco::after{content:""; position:absolute; left:0; right:0; bottom:0; height:26px;
+  background:repeating-linear-gradient(90deg, #6b5a3e 0 22px, #3a3022 22px 26px); border-top:2px solid #2a231a;}
+.bf[data-era="ww1"] .bf-place{background:#d8cfb8; color:#2a231a; border:1px solid #5c4e38;}
+
+/* ---- WWII: olive-drab Signal Corps chest, stencil and rivets ---- */
+.bf[data-era="ww2"] .bf-frame{background:
+  radial-gradient(circle at 14px 14px, #2e3a22 3px, transparent 4px) 0 0/50% 50% no-repeat,
+  linear-gradient(180deg, #5b6b3f, #4a5833);
+  border:5px solid #2f3a20;}
+.bf[data-era="ww2"] .bf-deco{background:
+  radial-gradient(circle, #29331c 3px, transparent 4px) 12px 12px/calc(100% - 24px) calc(100% - 24px) no-repeat,
+  radial-gradient(circle, #29331c 3px, transparent 4px) calc(100% - 12px) 12px/24px 24px no-repeat,
+  radial-gradient(circle, #29331c 3px, transparent 4px) 12px calc(100% - 12px)/24px 24px no-repeat,
+  radial-gradient(circle, #29331c 3px, transparent 4px) calc(100% - 12px) calc(100% - 12px)/24px 24px no-repeat;}
+.bf[data-era="ww2"] .bf-deco::before{content:"U.S. SIGNAL CORPS"; position:absolute; top:7px; left:0; right:0; text-align:center;
+  font:700 15px/1 var(--mono); letter-spacing:5px; color:#d9d4b8; opacity:.82;}
+.bf[data-era="ww2"] .bf-place{background:#d9d4b8; color:#2f3a20; border:1px solid #2f3a20;}
+
+/* ---- Cold War and space age: steel console with dials ---- */
+.bf[data-era="cold"] .bf-frame{background:linear-gradient(180deg, #5d6670, #444c55); border:5px solid #2b3138; border-radius:14px;}
+.bf[data-era="cold"] .bf-stage{border-radius:18px / 14px; box-shadow:0 0 0 6px #22272d, 0 0 0 8px #6b747e;}
+.bf[data-era="cold"] .bf-deco::after{content:""; position:absolute; left:50%; bottom:6px; transform:translateX(-50%); width:220px; height:22px;
+  background:
+    radial-gradient(circle, #d24b3c 4px, #3a1310 5px, transparent 6px) 10px 50%/22px 22px no-repeat,
+    radial-gradient(circle, #e0bc4a 4px, #3a2c10 5px, transparent 6px) 38px 50%/22px 22px no-repeat,
+    radial-gradient(circle, #6fbf73 4px, #13301a 5px, transparent 6px) 66px 50%/22px 22px no-repeat,
+    radial-gradient(circle at 50% 50%, #c9ced4 7px, #2b3138 8px, transparent 9px) 150px 50%/22px 22px no-repeat,
+    radial-gradient(circle at 50% 50%, #c9ced4 7px, #2b3138 8px, transparent 9px) 184px 50%/22px 22px no-repeat;}
+.bf[data-era="cold"] .bf-place{bottom:auto; top:8px; background:#1d2126; color:#9fe3a5; border:1px solid #6b747e;}
+
+/* ---- Desert Storm: tan sandbags and camouflage netting ---- */
+.bf[data-era="desert"] .bf-frame{background:
+  radial-gradient(circle at 20% 30%, rgba(120,96,58,.55) 0 18px, transparent 19px),
+  radial-gradient(circle at 70% 60%, rgba(160,132,86,.55) 0 22px, transparent 23px),
+  radial-gradient(circle at 45% 85%, rgba(98,80,52,.5) 0 16px, transparent 17px),
+  repeating-linear-gradient(45deg, rgba(60,48,30,.35) 0 2px, transparent 2px 12px),
+  repeating-linear-gradient(-45deg, rgba(60,48,30,.35) 0 2px, transparent 2px 12px),
+  #b39a6e;}
+.bf[data-era="desert"] .bf-deco::after{content:""; position:absolute; left:0; right:0; bottom:0; height:30px;
+  background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='64' height='30'%3E%3Cg fill='%23c8b48a' stroke='%237a6644' stroke-width='1.2'%3E%3Cellipse cx='16' cy='18' rx='15' ry='10'/%3E%3Cellipse cx='48' cy='18' rx='15' ry='10'/%3E%3C/g%3E%3C/svg%3E") repeat-x;}
+.bf[data-era="desert"] .bf-place{background:#efe4c8; color:#4a3b22; border:1px solid #7a6644;}
+
+@media (max-width:640px){
+  .bf-frame{padding:22px 14px 32px;}
+  .bf-title{font-size:19px;}
+  .bf-play{padding:10px 16px; font-size:15px;}
+  .bf[data-era="ww2"] .bf-deco::before{font-size:12px; letter-spacing:3px; top:5px;}
+}
+@media print{ .bf-play{display:none;} }
+
+/* Auditorium: list of the National Archives films, each opening its room */
+.arch-list{list-style:none; margin:14px 0 0; padding:0; display:grid; grid-template-columns:repeat(auto-fill,minmax(250px,1fr)); gap:8px;}
+.arch-list a{display:block; height:100%; background:var(--panel); border:1px solid var(--hair); border-left:3px solid var(--gold); padding:10px 12px; color:var(--paper); text-decoration:none; font-family:var(--serif); font-size:16px; line-height:1.35;}
+.arch-list a:hover, .arch-list a:focus-visible{border-color:var(--gold); outline:none; background:var(--panel-2);}
+.arch-list b{display:block; font:600 13px/1.4 var(--mono); letter-spacing:1px; color:var(--gold);}
+.arch-list span{display:block; font:14px/1.4 var(--sans); color:var(--muted); margin-top:3px;}
