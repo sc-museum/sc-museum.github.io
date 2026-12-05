@@ -639,7 +639,7 @@
       src: '<a href="https://www.signalandcybercorpsmuseum.org/en/advisors-single-page-layout/dr-tom-clark" target="_blank" rel="noopener">Profile at signalandcybercorpsmuseum.org \u2197</a>'
     },
     'foley': {
-      name: 'Jeffery Foley',
+      name: 'Jeffrey Foley',
       role: 'Lead Advisor',
       org: 'CEO, Loral Mountain',
       portrait: 'assets/archives/go-foley.jpg',
