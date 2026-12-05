@@ -9,6 +9,10 @@
 "use strict";
 const $=id=>document.getElementById(id);
 const ST=window.STORY,S=ST.scenes,PH=ST.photos||{};
+// ST.audio: a folder of recorded narration, one file per scene (01.mp3, 02.mp3, ...), made with
+// tools/tts-elevenlabs.pl. When present it replaces the browser's voice: it sounds natural everywhere
+// and plays on iPhones as ordinary media. One <audio> element is reused so a single tap unlocks it.
+const VOICEFILE=ST.audio?new Audio():null;if(VOICEFILE){VOICEFILE.preload="auto";VOICEFILE.setAttribute("playsinline","")}
 const LAYS=[...document.querySelectorAll("svg.map .lay")].map(g=>g.id.slice(2));
 
 /* ---------- drawing a scene ---------- */
@@ -71,13 +75,18 @@ if(hasTTS){pickVoices();speechSynthesis.addEventListener&&speechSynthesis.addEve
 const IOS=IS_IOS;
 let heard=false,keep=null;   // keep: Safari quietly drops a line it no longer holds a reference to
 // Cancelling when nothing is playing can swallow Safari's next line, so cancel only when needed.
-function stopTalk(){talkTok++;clearTimeout(talkTimer);if(hasTTS&&(speechSynthesis.speaking||speechSynthesis.pending))speechSynthesis.cancel()}
+function stopTalk(){talkTok++;clearTimeout(talkTimer);if(VOICEFILE)VOICEFILE.pause();if(hasTTS&&(speechSynthesis.speaking||speechSynthesis.pending))speechSynthesis.cancel()}
 function audNote(show){let n=document.getElementById("audnote");
   if(!n){if(!show)return;n=document.createElement("p");n.id="audnote";n.className="audnote";
     n.textContent="No sound? On an iPhone or iPad, turn off Silent mode and turn the volume up, then press Play again. The words for each scene are shown above.";
     document.querySelector(".ctrl").after(n)}
   n.hidden=!show}
 function say(text,done,who){stopTalk();const tok=talkTok,w=who==="f"?"f":"m";
+  // Recorded narration: play this scene's file; move on when it ends (or fails, so the film never stalls).
+  if(VOICEFILE&&voiceOn&&text.trim()){const fin=()=>{if(tok===talkTok)done()};
+    VOICEFILE.onended=fin;VOICEFILE.onerror=fin;VOICEFILE.src=ST.audio+String(at+1).padStart(2,"0")+".mp3";
+    talkTimer=setTimeout(fin,(text.split(/\s+/).length/1.5+12)*1000);
+    const p=VOICEFILE.play();if(p&&p.catch)p.catch(fin);heard=true;return}
   // Safari often has no voice list yet when Play is pressed: ask again, else speak in the device's default voice.
   if(hasTTS&&!voices[w])pickVoices();
   let voice=IOS?null:voices[w];   // iPhone/iPad: the phone's own voice, the most reliable there
@@ -103,11 +112,14 @@ function say(text,done,who){stopTalk();const tok=talkTok,w=who==="f"?"f":"m";
 
 /* ---------- music: an original score, synthesized in the browser ---------- */
 const AC=window.AudioContext||window.webkitAudioContext;
-let ac=null,musicOn=!!AC&&!IOS,bus,verb,padG,padF,pads=[],nb=null,talking=false;
+// iPhone/iPad: music stays off for films narrated by the device's voice (the two clashed there), but a film with
+// recorded narration (ST.audio) plays its score and sound effects like everywhere else.
+let ac=null,musicOn=!!AC&&(!IOS||!!ST.audio),bus,fxBus,verb,padG,padF,pads=[],nb=null,talking=false;
 const KEY=ST.key||0;   // transposes the whole score, so each film has its own key
 const mtof=m=>440*Math.pow(2,(m+KEY-69)/12);
 function initAudio(){if(ac||!AC)return;ac=new AC();const master=ac.createGain();master.gain.value=.85;master.connect(ac.destination);
   bus=ac.createGain();bus.gain.value=0;bus.connect(master);
+  fxBus=ac.createGain();fxBus.gain.value=.8;fxBus.connect(master);   // sound effects: not ducked under the narrator
   verb=ac.createConvolver();const L=Math.floor(ac.sampleRate*3),ir=ac.createBuffer(2,L,ac.sampleRate);
   for(let c=0;c<2;c++){const d=ir.getChannelData(c);for(let i=0;i<L;i++)d[i]=(Math.random()*2-1)*Math.pow(1-i/L,2.4)}
   verb.buffer=ir;const vg=ac.createGain();vg.gain.value=.32;verb.connect(vg);vg.connect(bus);
@@ -115,6 +127,50 @@ function initAudio(){if(ac||!AC)return;ac=new AC();const master=ac.createGain();
   for(let i=0;i<8;i++){const o=ac.createOscillator();o.type="sawtooth";o.detune.value=i%2?9:-9;const g=ac.createGain();g.gain.value=.038;o.connect(g);g.connect(padF);o.start();pads.push(o)}
   nb=ac.createBuffer(1,ac.sampleRate,ac.sampleRate);const nd=nb.getChannelData(0);for(let i=0;i<nd.length;i++)nd[i]=Math.random()*2-1}
 function noise(){const s=ac.createBufferSource();s.buffer=nb;s.loop=true;return s}
+
+/* ---------- sound effects: a scene may list them as fx:["cannon","ring",...]; all synthesized here ---------- */
+function fxOut(node,wet){node.connect(fxBus);if(wet){const g=ac.createGain();g.gain.value=wet;node.connect(g);g.connect(verb)}}
+function fxNoise(at,dur,type,freq,q,peak,attack){const n=noise(),f=ac.createBiquadFilter(),g=ac.createGain();f.type=type;f.frequency.value=freq;if(q)f.Q.value=q;
+  g.gain.setValueAtTime(.0001,at);g.gain.exponentialRampToValueAtTime(peak,at+(attack||.01));g.gain.exponentialRampToValueAtTime(.0001,at+dur);
+  n.connect(f);f.connect(g);n.start(at);n.stop(at+dur+.05);return g}
+function boom(at,v,hz){const o=ac.createOscillator(),g=ac.createGain();o.type="sine";o.frequency.setValueAtTime(hz*2.2,at);o.frequency.exponentialRampToValueAtTime(hz,at+.35);
+  env(g,at,.9*v,.008,1.6);o.connect(g);fxOut(g,.5);o.start(at);o.stop(at+1.8);fxOut(fxNoise(at,1.1,"lowpass",420,0,.55*v,.005),.6)}
+function tone(at,hz,len,v,type){const o=ac.createOscillator(),g=ac.createGain();o.type=type||"sine";o.frequency.value=hz;
+  g.gain.setValueAtTime(.0001,at);g.gain.exponentialRampToValueAtTime(v,at+.006);g.gain.setValueAtTime(v,at+len);g.gain.exponentialRampToValueAtTime(.0001,at+len+.02);
+  o.connect(g);fxOut(g,.15);o.start(at);o.stop(at+len+.05)}
+const FX={
+  timpani:t=>{boom(t,1,62);boom(t+.18,.6,62)},
+  cannon:t=>{[0,1.3,2.9].forEach((d,i)=>boom(t+d,.85-i*.2,48))},
+  flag:t=>{[0,.7].forEach(d=>fxOut(fxNoise(t+d,.5,"bandpass",700,.8,.12,.15)))},
+  plugs:t=>{[0,.32,.5,1.25].forEach(d=>fxOut(fxNoise(t+d,.04,"bandpass",2600,2,.5,.002)))},
+  ring:t=>{[1.6,3.4].forEach(d=>[1975,2490].forEach(hz=>{for(let k=0;k<18;k++)tone(t+d+k*.05,hz,.022,.035,"triangle")}))},
+  telegraph:t=>{const u=.085;let x=t;[1,1,1,0,3,1,3,1].forEach(s=>{if(s){tone(x,760,s*u,.06,"sine");x+=s*u+u}else x+=2*u})},
+  static:t=>{fxOut(fxNoise(t,3.4,"bandpass",1900,.6,.07,.3));for(let k=0;k<14;k++)fxOut(fxNoise(t+Math.random()*3,.03,"highpass",3000,0,.12,.002))},
+  rotor:t=>{const n=noise(),f=ac.createBiquadFilter(),g=ac.createGain(),am=ac.createGain(),l=ac.createOscillator(),lg=ac.createGain();
+    f.type="lowpass";f.frequency.value=260;l.type="square";l.frequency.value=16;lg.gain.value=.5;l.connect(lg);lg.connect(am.gain);am.gain.value=.5;
+    g.gain.setValueAtTime(.0001,t);g.gain.exponentialRampToValueAtTime(.5,t+1.2);g.gain.exponentialRampToValueAtTime(.0001,t+4.2);
+    n.connect(f);f.connect(am);am.connect(g);fxOut(g);n.start(t);l.start(t);n.stop(t+4.3);l.stop(t+4.3)},
+  beeps:t=>{[0,.55,1.1,1.65].forEach(d=>tone(t+1.4+d,1320,.12,.05))},
+  data:t=>{for(let k=0;k<30;k++)tone(t+k*.055,1800+Math.random()*2600,.028,.03,"square")},
+  door:t=>{boom(t+.2,1.1,38);fxOut(fxNoise(t+.2,3,"lowpass",160,0,.4,.01),.9);fxOut(fxNoise(t+.18,.05,"bandpass",900,1,.3,.003))},
+  swell:t=>{fxOut(fxNoise(t,2.6,"highpass",5200,0,.22,2.3),.6)},
+  projector:t=>{for(let k=0;k<96;k++)fxOut(fxNoise(t+k/24,.018,"highpass",2400,0,.06,.002))},
+  page:t=>{fxOut(fxNoise(t+.2,.35,"highpass",1500,0,.12,.08));fxOut(fxNoise(t+.75,.3,"highpass",1700,0,.1,.08))}
+};
+function playFx(list){if(!ac||!musicOn||!list)return;const t=ac.currentTime+.08;list.forEach((n,k)=>{if(FX[n])FX[n](t+k*.05)})}
+// ST.sfx: a folder of recorded sound effects, one per scene that has sfx:"..." (NN.mp3, made with
+// tools/sfx-elevenlabs.pl). They load when Play is pressed and replace the synthesized effects scene by scene.
+const SFXBUF={};let sfxLoading=false;
+function loadSfx(){if(sfxLoading||!ST.sfx||!ac)return;sfxLoading=true;
+  S.forEach((s,i)=>{if(!s.sfx)return;const n=String(i+1).padStart(2,"0");
+    fetch(ST.sfx+n+".mp3").then(r=>r.ok?r.arrayBuffer():Promise.reject()).then(b=>new Promise((ok,no)=>ac.decodeAudioData(b,ok,no)))
+      .then(buf=>{SFXBUF[i]=buf}).catch(()=>{})})}
+function sceneFx(i,s){if(!ac||!musicOn)return;
+  const rec=()=>{const src=ac.createBufferSource(),g=ac.createGain();src.buffer=SFXBUF[i];g.gain.value=.7;src.connect(g);g.connect(fxBus);src.start(ac.currentTime+.05)};
+  if(ST.sfx&&s.sfx){if(SFXBUF[i]){rec();return}
+    // still loading (first scene, slow network): wait up to 1.5 s, then fall back to the synthesized effect
+    let n=0;const iv=setInterval(()=>{if(at!==i||!playing){clearInterval(iv);return}if(SFXBUF[i]){clearInterval(iv);rec()}else if(++n>15){clearInterval(iv);playFx(s.fx)}},100);return}
+  playFx(s.fx)}
 function send(n,wet){n.connect(bus);if(wet){const g=ac.createGain();g.gain.value=wet;n.connect(g);g.connect(verb)}}
 function env(g,at,pk,a,d){g.gain.setValueAtTime(.0001,at);g.gain.exponentialRampToValueAtTime(pk,at+a);g.gain.exponentialRampToValueAtTime(.0001,at+a+d)}
 function snare(at,v){const n=noise(),f=ac.createBiquadFilter(),g=ac.createGain();f.type="highpass";f.frequency.value=1500;env(g,at,.26*v,.003,.14);n.connect(f);f.connect(g);send(g,.45);n.start(at);n.stop(at+.2)}
@@ -171,6 +227,7 @@ function report(ev){const msg={museumFilm:ev,title:document.title.split(" · ")[
 function go(i){at=Math.max(0,Math.min(S.length-1,i));draw(at);seen.add(at);tok++;const my=tok;clearTimeout(timer);
   if(!playing){stopTalk();talking=false;return}
   const s=S[at];let waited=false,spoken=false;
+  sceneFx(at,s);
   const fin=()=>{if(my!==tok||!playing||!waited||!spoken)return;if(at+1<S.length)go(at+1);else{if(!ended){ended=true;report("complete")}setPlaying(false);if(REC)document.documentElement.classList.add("rec-done")}};
   const minMs=(voiceOn?s.min:Math.max(s.min,s.cap.replace(/<[^>]+>/g,"").split(/\s+/).length/2.6))*1000;
   timer=setTimeout(()=>{waited=true;fin()},minMs);
@@ -178,22 +235,22 @@ function go(i){at=Math.max(0,Math.min(S.length-1,i));draw(at);seen.add(at);tok++
 function setPlaying(on){playing=on;$("play").textContent=on?"❚❚ Pause":"▶ Play";
   if(on&&!started){started=true;report("start")}
   if(on){if(window.iosAudio)iosAudio(true);   // iPhone: play even in Silent mode where allowed
-    if(musicOn)initAudio();if(ac&&ac.state!=="running")ac.resume();if(at>=S.length-1)at=0;go(at)}
+    if(musicOn)initAudio();if(ac&&ac.state!=="running")ac.resume();loadSfx();if(at>=S.length-1)at=0;go(at)}
   else{tok++;clearTimeout(timer);stopTalk();talking=false;if(window.iosAudio)iosAudio(false)}}
 $("play").onclick=()=>setPlaying(!playing);
 // iPhone/iPad: a film shown inside a museum page (an iframe) can be silent there, so Play opens the film
 // itself full screen, where its sound works; the visitor presses Play once more on that page.
 let FRAMED=false;try{FRAMED=window.self!==window.top}catch(e){FRAMED=true}
-if(IOS&&FRAMED){$("play").textContent="▶ Play with sound";$("play").setAttribute("aria-label","Open the film full screen to play it with sound");
+if(IOS&&FRAMED&&!VOICEFILE){$("play").textContent="▶ Play with sound";$("play").setAttribute("aria-label","Open the film full screen to play it with sound");
   $("play").onclick=()=>{try{window.top.location.href=location.href.split("#")[0]}catch(e){window.open(location.href.split("#")[0],"_blank")}}}
 $("prev").onclick=()=>go(at-1);
 $("next").onclick=()=>go(at+1);
-$("stage").addEventListener("click",()=>{if(IOS&&FRAMED){$("play").click();return}if(!playing)setPlaying(true)});
+$("stage").addEventListener("click",()=>{if(IOS&&FRAMED&&!VOICEFILE){$("play").click();return}if(!playing)setPlaying(true)});
 const dots=$("dots");S.forEach((s,i)=>{const d=document.createElement("i");d.title="Scene "+(i+1);d.onclick=()=>go(i);dots.appendChild(d)});
 const musB=$("mus"),narB=$("nar");if(!AC)musB.style.display="none";if(!hasTTS)narB.style.display="none";
-if(IOS){musB.style.display="none";narB.style.display="none"}   // iPhone/iPad: just Play
+if(IOS){narB.style.display="none";if(!VOICEFILE)musB.style.display="none"}   // iPhone/iPad: just Play (and Music, for recorded films)
 musB.setAttribute("aria-pressed",musicOn);
-musB.onclick=()=>{musicOn=!musicOn;musB.setAttribute("aria-pressed",musicOn);if(musicOn){initAudio();if(ac&&ac.state!=="running")ac.resume()}};
+musB.onclick=()=>{musicOn=!musicOn;musB.setAttribute("aria-pressed",musicOn);if(musicOn){initAudio();if(ac&&ac.state!=="running")ac.resume();loadSfx()}};
 narB.setAttribute("aria-pressed",voiceOn);
 narB.onclick=()=>{voiceOn=!voiceOn;store.set("narr-on",voiceOn);narB.setAttribute("aria-pressed",voiceOn);if(!voiceOn)stopTalk();if(playing)go(at)};
 // Stop when the visitor leaves: another tab, another museum room, or scrolled away.
