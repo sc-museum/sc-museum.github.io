@@ -75,8 +75,13 @@
   }
   function setTitle(room){
     if (!room) return;
+    // Same room name the floor plan and analytics use ("Desert Shield & Desert Storm Annex"),
+    // falling back to the room's heading.
+    var rid = room.id.replace(/^room-/, '');
+    var dir = DIRECTORY.filter(function(d){ return d.go === rid && !d.sub; })[0];
+    var tile = document.querySelector('.map-room[data-goto="' + rid + '"]:not([data-avsub])');
     var h = roomHeading(room);
-    var name = h ? h.textContent.replace(/\s+/g, ' ').trim() : '';
+    var name = ((dir && dir.t) || (tile && tile.getAttribute('data-roomname')) || (h ? h.textContent : '')).replace(/\s+/g, ' ').trim();
     document.title = (room.id === 'room-lobby' || !name) ? BASE_TITLE : name + ' — ' + SITE_TITLE;
   }
   function setAddress(id){
@@ -135,6 +140,9 @@
     var room = target.closest('.room');
     if (!room) return;
     var panel = target.closest('.subpanel');
+    // Reveal a card in another month's calendar, or inside a folded section.
+    if (window.museumShowMonth) window.museumShowMonth(target);
+    for (var dt = target.parentElement; dt; dt = dt.parentElement){ if (dt.tagName === 'DETAILS') dt.open = true; }
     goto(room.id.replace(/^room-/, ''), panel ? panel.id.replace(/^sub-/, '') : null, {fromHash: true, focusEl: target});
     setTimeout(function(){ target.scrollIntoView({block:'start', behavior:'instant'}); }, 0);
   }
@@ -368,6 +376,36 @@
     // every month has a list; if one is ever missing, show the last one on the page
     var shown = current || lists[lists.length - 1];
     lists.forEach(function(l){ l.hidden = l !== shown; });
+
+    // Month picker: every month's anniversaries can be read, not only this month's.
+    var NAMES = ['January','February','March','April','May','June','July','August','September','October','November','December'];
+    var pick = document.createElement('div');
+    pick.className = 'tmh-pick';
+    pick.setAttribute('role', 'group');
+    pick.setAttribute('aria-label', 'Choose a month');
+    function showMonth(list){
+      lists.forEach(function(l){ l.hidden = l !== list; });
+      pick.querySelectorAll('button').forEach(function(b){ b.setAttribute('aria-pressed', b._list === list ? 'true' : 'false'); });
+    }
+    lists.slice().sort(function(a, b){ return a.getAttribute('data-month') - b.getAttribute('data-month'); }).forEach(function(l){
+      var n = +l.getAttribute('data-month');
+      var b = document.createElement('button');
+      b.type = 'button';
+      b.textContent = NAMES[n - 1].slice(0, 3);
+      b.setAttribute('aria-label', NAMES[n - 1] + (n === m ? ' (this month)' : ''));
+      b.setAttribute('data-month', n);
+      if (n === m) b.classList.add('now');
+      b._list = l;
+      b.addEventListener('click', function(){ showMonth(l); });
+      pick.appendChild(b);
+    });
+    lists[0].parentNode.insertBefore(pick, lists[0]);
+    showMonth(shown);
+    // Site search and deep links can open any month's card.
+    window.museumShowMonth = function(el){
+      var l = el && el.closest && el.closest('.tmh-month[data-month]');
+      if (l) showMonth(l);
+    };
     if (!current) return;
     current.querySelectorAll('.co[data-month="' + MON + '"][data-day="' + d + '"]').forEach(function(c){
       c.classList.add('today');

@@ -185,7 +185,7 @@ p{margin:0 0 14px; font-size:15.5px;}
 }
 @media (max-width:640px){
   .hero-3d{margin-top:30px; perspective:900px;}
-  .h3d-plaque{font-size:12px; letter-spacing:1.5px; padding:7px 12px;}
+  .h3d-plaque{font-size:12px; letter-spacing:.5px; padding:7px 10px; white-space:normal; width:max-content; max-width:calc(100% - 24px); text-align:center; box-sizing:border-box;}
 }
 .hero-photo .cap{
   position:absolute; left:0; bottom:0; right:0;

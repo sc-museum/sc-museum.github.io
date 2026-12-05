@@ -198,4 +198,5 @@ if(REC){document.documentElement.classList.add("rec");const ov=document.createEl
   document.addEventListener("click",function once(){ov.remove();document.removeEventListener("click",once,true);if(!playing)setPlaying(true)},true)}
 // #scene=N opens the story at scene N (1 = the title), paused
 const sm=location.hash.match(/scene=(\d+)/);at=sm?Math.max(0,Math.min(S.length-1,+sm[1]-1)):0;draw(at);
+if(window.addTranscript)addTranscript(S.map(s=>s.say));
 })();

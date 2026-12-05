@@ -47,6 +47,7 @@
 <link rel="stylesheet" href="css/engage.css">
 <link rel="stylesheet" href="css/lobby.css">
 <link rel="stylesheet" href="css/films.css">
+<link rel="stylesheet" href="css/wayfinding.css">
 </head>
 <body>
 <a class="skip-link" href="#main">Skip to museum content</a>
@@ -78,8 +79,8 @@
             <span class="nav-col-k">Annexes</span>
             <button data-goto="civil-war">Civil War Annex</button>
             <button data-goto="weather">Weather Annex</button>
-            <button data-goto="wired">Wire Annex</button>
-            <button data-goto="wireless">Radio Annex</button>
+            <button data-goto="wired">Wired Annex</button>
+            <button data-goto="wireless">Wireless Radio Annex</button>
             <button data-goto="aviation">Aviation Annex</button>
             <button data-goto="codes">Codes Annex</button>
             <button data-goto="satellites">Satellite Annex</button>
@@ -496,7 +497,7 @@
         <h3>Film of the Week</h3>
         <p class="lede">Each week the Auditorium shows one of the museum's narrated films, made for its annexes. Press Play; sound starts only when you do.</p>
         <div class="fw-head"><div class="fw-kicker" id="fw-kicker">This week</div><div class="fw-title" id="fw-title">Museum Films</div><p class="fw-dek" id="fw-dek"></p><button type="button" class="fw-go" id="fw-go" data-goto="lobby">See it in its annex →</button></div>
-        <div class="fw-frame"><iframe id="fw-player" data-fit scrolling="no" title="Film of the Week" style="display:block;width:100%;height:860px;border:0;"></iframe></div>
+        <div class="fw-frame"><iframe id="fw-player" data-fit scrolling="no" loading="lazy" title="Film of the Week" style="display:block;width:100%;height:860px;border:0;"></iframe></div>
         <p class="fw-next" id="fw-next"></p>
       </div>
       <div class="section">
@@ -5450,6 +5451,8 @@
 <script src="js/map-pop.js"></script>
 <script src="js/contact.js"></script>
 <script src="js/tour-guide.js"></script>
+<script src="js/wayfinding.js"></script>
+<script src="js/search.js"></script>
 <script src="js/analytics.js"></script>
 </body>
 </html>

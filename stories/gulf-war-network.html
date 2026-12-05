@@ -260,6 +260,7 @@
 </div>
 
 <script src="ios-audio.js?v=6"></script>
+<script src="transcript.js?v=1"></script>
 <script>
 (function(){
 "use strict";
@@ -460,6 +461,7 @@ if("IntersectionObserver" in window)new IntersectionObserver(es=>{es.forEach(e=>
 try{if(window.self!==window.top){$("note").style.display="none";$("back").style.display="none";document.querySelector(".wrap").style.padding="0 0 8px"}}catch(e){}
 // #scene=N opens the story at scene N (1 = the title), paused
 const sm=location.hash.match(/scene=(\d+)/);at=sm?Math.max(0,Math.min(S.length-1,+sm[1]-1)):0;draw(at);
+if(window.addTranscript)addTranscript(S.map(s=>s.say));
 })();
 </script>
 </body>

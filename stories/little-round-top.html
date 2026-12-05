@@ -301,6 +301,7 @@
 </div>
 
 <script src="ios-audio.js?v=6"></script>
+<script src="transcript.js?v=1"></script>
 <script>
 (function(){
 const $=id=>document.getElementById(id);
@@ -548,6 +549,7 @@ if("IntersectionObserver" in window)new IntersectionObserver(es=>{es.forEach(e=>
 try{if(window.self!==window.top){document.querySelector(".note").style.display="none";document.querySelector(".wrap").style.padding="0 0 8px"}}catch(e){}
 document.querySelector(".stage").addEventListener("click",()=>{if(!playing){pb.click()}});
 requestAnimationFrame(tick);
+if(window.addTranscript)addTranscript(NARR);
 })();
 </script>
 </body>
