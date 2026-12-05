@@ -96,3 +96,8 @@ body.passport-open{overflow:hidden;}
   .passport-cert .pc-k, .passport-cert .pc-d, .passport-cert .pc-f{color:#555;}
 }
 .sr-only{position:absolute; width:1px; height:1px; overflow:hidden; clip:rect(0 0 0 0); white-space:nowrap;}
+
+/* Wall of Service entry with a portrait */
+.wall-list li.has-photo{display:grid; grid-template-columns:56px 1fr; gap:10px; align-items:start;}
+.wall-list li.has-photo img{width:56px; height:70px; object-fit:cover; border:1px solid var(--hair);}
+@media (min-width:520px){ .wall-list li.has-photo{grid-column:span 2;} }
