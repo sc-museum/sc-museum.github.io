@@ -80,7 +80,11 @@ function audNote(show){let n=document.getElementById("audnote");
 function say(text,done,who){stopTalk();const tok=talkTok,w=who==="f"?"f":"m";
   // Safari often has no voice list yet when Play is pressed: ask again, else speak in the device's default voice.
   if(hasTTS&&!voices[w])pickVoices();
-  const voice=IOS?null:voices[w];   // iPhone/iPad: the phone's own voice, the most reliable there
+  let voice=IOS?null:voices[w];   // iPhone/iPad: the phone's own voice, the most reliable there
+  // ST.smooth: a film that must sound polished (the museum's commercial) takes any natural voice the
+  // browser has, of either gender, before a plain one; failing that, Google's US voice in Chrome.
+  if(ST.smooth&&voice&&!NAT.test(voice.name)&&hasTTS){const vs=speechSynthesis.getVoices().filter(v=>/^en/i.test(v.lang)&&!JUNK.test(v.name));
+    voice=vs.filter(v=>NAT.test(v.name)).sort((a,b)=>(MRANK.some(r=>r.test(b.name))?1:0)-(MRANK.some(r=>r.test(a.name))?1:0))[0]||vs.find(v=>/Google US English/i.test(v.name))||voice}
   if(!voiceOn||!hasTTS||!text.trim()){setTimeout(()=>{if(tok===talkTok)done()},0);return}
   const nat=!!voice&&NAT.test(voice.name);
   // One line per scene, at the voice's own pitch. Only Google's online voices (Chrome) are cut into sentences,
@@ -132,7 +136,7 @@ const SONG={title:{ch:[[40,52,55,59]],l:.5,c:500},tension:{ch:[[40,52,55,58],[40
   battle:{ch:[[40,52,55,59],[36,52,55,60],[38,50,54,57],[35,51,54,59]],l:.6,c:2200},held:{ch:[[40,52,56,59]],l:.65,c:2600},
   elegy:{ch:[[40,52,55,59],[45,52,57,60],[36,52,55,60],[47,54,59,62]],l:.42,c:800},
   calm:{ch:[[40,52,56,59],[45,52,57,61],[42,54,57,61],[47,54,59,63]],l:.4,c:1200},resolve:{ch:[[40,52,56,59],[45,57,61,64],[47,59,63,66],[40,52,56,64]],l:.5,c:1600},end:{ch:[[40,52,56,59]],l:.45,c:1100}};
-const STEP=60/100/4;let nextAt=0,stepN=0,lastPart="",at=0,playing=false;
+const STEP=60/(ST.tempo||100)/4;let nextAt=0,stepN=0,lastPart="",at=0,playing=false;   // ST.tempo: a film may set its own beats a minute (100 by default)
 // Morse for "SC" (Signal Corps): ... -.-.  as steps (1 = dit, 3 = dah)
 const MORSE=[1,0,1,0,1,0,0,0,3,0,0,0,1,0,3,0,0,0,1,0,0,0,0,0,0,0,0,0,0,0,0,0];
 function enter(p,t){if(p==="alarm"){brass(t,[64,67,70,76],1,1.3);cymbal(t,1);drum(t,mtof(28),1,1.8)}

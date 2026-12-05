@@ -15,6 +15,8 @@ sub esc { my $s = shift; $s =~ s/&(?!amp;|lt;|gt;|quot;|#)/&amp;/g; $s =~ s/"/&q
 
 for my $f (sort glob 'stories/*.html') {
   open my $h, '<:raw', $f or die "$f: $!"; local $/; my $s = <$h>; close $h;
+  # Pages with hand-written sharing tags, and pages kept out of search (test pages), are left alone.
+  next if $s =~ /<!-- film-meta: manual/ || $s =~ /<meta name="robots" content="noindex/i;
   my ($title) = $s =~ m{<title>(.*?)</title>}s or next;
   $title =~ s/\s*·\s*Signal &amp; Cyber Corps Museum Society\s*$//;
   my $plain = $title; $plain =~ s/&amp;/&/g;
