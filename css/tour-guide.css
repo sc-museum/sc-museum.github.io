@@ -56,9 +56,9 @@
 .tg-panel.tg-playing .tg-avatar{box-shadow:0 0 0 2px var(--gold); animation:tg-pulse 1.6s ease-in-out infinite;}
 @keyframes tg-pulse{50%{box-shadow:0 0 0 5px rgba(201,162,39,0.25);}}
 .tg-who{flex:1; min-width:0;}
-.tg-role{font-family:var(--mono); font-size:10.5px; letter-spacing:1.2px; text-transform:uppercase; color:var(--gold);}
+.tg-role{font-family:var(--mono); font-size:12.5px; letter-spacing:1.2px; text-transform:uppercase; color:var(--gold);}
 .tg-where{font-family:var(--serif); font-size:16px; font-weight:600; white-space:nowrap; overflow:hidden; text-overflow:ellipsis;}
-.tg-step{font-family:var(--mono); font-size:11px; color:var(--muted); white-space:nowrap;}
+.tg-step{font-family:var(--mono); font-size:13px; color:var(--muted); white-space:nowrap;}
 .tg-icon{
   background:none; border:none; color:var(--muted); cursor:pointer;
   width:32px; height:32px; font-size:18px; line-height:1; border-radius:2px; flex:none;
@@ -103,7 +103,7 @@
   padding:6px 8px; font-family:var(--sans); font-size:13px; border-radius:2px;
 }
 .tg-settings input[type=checkbox]{accent-color:var(--gold); width:16px; height:16px;}
-.tg-hint{margin:0; font-size:12px; color:var(--muted);}
+.tg-hint{margin:0; font-size:13px; color:var(--muted);}
 
 .tg-nav{
   display:block; width:100%; border:none; border-top:1px solid var(--hair);

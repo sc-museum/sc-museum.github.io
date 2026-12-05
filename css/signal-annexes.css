@@ -1,13 +1,13 @@
 /* Civil War Signal Annex and Satellite Annex */
 .sat-tl{border-left:2px solid var(--gold);margin:24px 0 0 8px;padding-left:24px;display:grid;gap:22px}
 .sat-card{position:relative}.sat-card:before{content:"";position:absolute;left:-32px;top:6px;width:14px;height:14px;border-radius:50%;background:var(--gold)}
-.sat-yr{font-size:12px;font-weight:600;letter-spacing:.12em;text-transform:uppercase;color:var(--gold);margin-bottom:6px}
+.sat-yr{font-size:13px;font-weight:600;letter-spacing:.12em;text-transform:uppercase;color:var(--gold);margin-bottom:6px}
 .sat-card h3{margin:0 0 6px;font-size:1.25rem}.sat-card p{margin:0;line-height:1.65;max-width:68ch}.sat-card p + p{margin-top:8px}
 .sat-src{font-size:13px;color:var(--muted);max-width:68ch;margin:28px 0 0}
 .sat-h{font-family:var(--serif);font-size:1.5rem;margin:34px 0 0}
 #room-civil-war .sy{max-width:980px;margin:0 auto;padding:28px 16px 56px}
 #room-civil-war .sy h1{font-family:Spectral,Georgia,serif;font-size:clamp(1.9rem,4vw,2.6rem);margin:0 0 6px}
-#room-civil-war .sy .kick{font:600 12px/1 "IBM Plex Mono",monospace;letter-spacing:.14em;text-transform:uppercase;color:var(--gold);margin:0 0 10px}
+#room-civil-war .sy .kick{font:600 13px/1 "IBM Plex Mono",monospace;letter-spacing:.14em;text-transform:uppercase;color:var(--gold);margin:0 0 10px}
 #room-civil-war .sy .dek{color:var(--muted);max-width:62ch;margin:0 0 22px}
 #room-civil-war .tabs{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:16px}
 #room-civil-war .tabs button,#room-civil-war .btn,#room-civil-war .mode button{font:600 14px/1 "IBM Plex Sans",sans-serif;border:1px solid var(--line);background:var(--panel);color:var(--ink);padding:11px 16px;border-radius:6px;cursor:pointer;min-height:44px}
@@ -57,7 +57,7 @@
 #room-civil-war .sy .tabs{display:none}
 /* "Try the code" row under the story */
 #room-civil-war .cw-try{display:flex;flex-wrap:wrap;align-items:center;gap:8px;margin:30px 0 8px;padding:16px 18px;border:1px solid var(--hair);border-left:3px solid var(--gold);background:var(--panel)}
-#room-civil-war .cw-try span{font:500 11px/1 "IBM Plex Mono",monospace;letter-spacing:.14em;text-transform:uppercase;color:var(--gold);margin-right:6px}
+#room-civil-war .cw-try span{font:500 13px/1 "IBM Plex Mono",monospace;letter-spacing:.14em;text-transform:uppercase;color:var(--gold);margin-right:6px}
 #room-civil-war .cw-try button{font:600 13px/1 "IBM Plex Sans",sans-serif;background:var(--gold);color:#10200f;border:1px solid var(--gold);border-radius:2px;padding:10px 14px;cursor:pointer}
 #room-civil-war .cw-try button:hover{background:var(--gold-bright)}
 
@@ -72,7 +72,7 @@
 #room-weather .wx-yr{font:600 13px/1 var(--mono); fill:var(--gold-bright); text-anchor:middle; letter-spacing:.06em;}
 #room-weather .wx-node.wx-mil .wx-yr{fill:var(--white);}
 #room-weather .wx-lbl{font:13px/1 var(--sans); fill:var(--white); text-anchor:middle;}
-#room-weather .wx-lane{font:500 11px/1 var(--mono); fill:var(--muted); letter-spacing:.12em; text-transform:uppercase;}
+#room-weather .wx-lane{font:500 13px/1 var(--mono); fill:var(--muted); letter-spacing:.12em; text-transform:uppercase;}
 #room-weather .wx-link{background:none; border:0; padding:0; font:inherit; color:var(--gold-bright); text-decoration:underline; cursor:pointer;}
 
 #room-weather .wx-game{display:grid; grid-template-columns:minmax(0,1.35fr) minmax(0,1fr); gap:22px; margin-top:16px; align-items:start;}
@@ -83,15 +83,15 @@
 #room-weather .wx-grat{stroke:#d8c9a3; stroke-width:1;}
 #room-weather .wx-water{font:italic 13px Spectral, Georgia, serif; fill:#8a7a55; text-anchor:middle;}
 #room-weather .wx-iso{fill:none; stroke:#7a5a2a; stroke-width:1.4; opacity:.75;}
-#room-weather .wx-isolbl{font:11px var(--mono); fill:#7a5a2a;}
+#room-weather .wx-isolbl{font:13px var(--mono); fill:#7a5a2a;}
 #room-weather .wx-L{font:700 30px Spectral, Georgia, serif; fill:#b0362f; text-anchor:middle;}
 #room-weather .wx-arrow{stroke:#24324a; stroke-width:2;}
 #room-weather .wx-head{fill:#24324a;}
 #room-weather .wx-dot{fill:#fff; stroke:#24324a; stroke-width:2;}
 #room-weather .wx-dot.rain{fill:#24324a;}
 #room-weather .wx-drop{stroke:#2f6db0; stroke-width:2;}
-#room-weather .wx-name{font:600 12px var(--sans); fill:#1d1d1d;}
-#room-weather .wx-read{font:11px var(--mono); fill:#4b4535;}
+#room-weather .wx-name{font:600 13px var(--sans); fill:#1d1d1d;}
+#room-weather .wx-read{font:13px var(--mono); fill:#4b4535;}
 #room-weather .wx-name.end, #room-weather .wx-read.end{text-anchor:end;}
 #room-weather .wx-st.hit .wx-dot{stroke:#b0362f; stroke-width:4;}
 #room-weather .wx-st.hit .wx-name{fill:#b0362f;}
@@ -104,7 +104,7 @@
 #room-weather .k-wind{height:2px; background:var(--white); position:relative;}
 #room-weather .k-wind::after{content:""; position:absolute; right:0; top:-4px; border:5px solid transparent; border-left:7px solid var(--white); border-right:0;}
 #room-weather .k-rain{width:12px !important; height:12px; border-radius:50%; background:var(--white); margin-left:5px; margin-right:11px !important;}
-#room-weather .wx-step{font:500 11px/1 var(--mono); letter-spacing:.12em; text-transform:uppercase; color:var(--gold); margin:0 0 8px;}
+#room-weather .wx-step{font:500 13px/1 var(--mono); letter-spacing:.12em; text-transform:uppercase; color:var(--gold); margin:0 0 8px;}
 #room-weather .wx-q{font-family:var(--serif); font-size:18px; line-height:1.4; margin:0 0 14px;}
 #room-weather .wx-choices{display:grid; gap:8px;}
 #room-weather .wx-choice{text-align:left; font:500 14px/1.3 var(--sans); padding:11px 14px; background:var(--ink); color:var(--white); border:1px solid var(--hair); border-radius:3px; cursor:pointer;}
@@ -121,11 +121,11 @@
 #room-aviation .av-chapters{display:flex; flex-wrap:wrap; gap:6px; margin:0 0 30px; padding-bottom:20px; border-bottom:1px solid var(--hair);}
 #room-aviation .av-chapters a{display:flex; flex-direction:column; gap:2px; text-decoration:none; color:var(--white); font:500 13px/1.25 var(--sans);
   padding:8px 12px; border:1px solid var(--hair); background:var(--panel); border-radius:2px;}
-#room-aviation .av-chapters a span{font:11px var(--mono); color:var(--gold); letter-spacing:.04em;}
+#room-aviation .av-chapters a span{font:13px var(--mono); color:var(--gold); letter-spacing:.04em;}
 #room-aviation .av-chapters a:hover, #room-aviation .av-chapters a:focus-visible{border-color:var(--gold); color:var(--gold-bright);}
 #room-aviation .av-ch{scroll-margin-top:110px; margin-top:40px;}
 #room-aviation .av-ch > .sat-h{margin-top:4px;}
-#room-aviation .av-kicker{font:500 11px/1 var(--mono); letter-spacing:.14em; text-transform:uppercase; color:var(--gold);}
+#room-aviation .av-kicker{font:500 13px/1 var(--mono); letter-spacing:.14em; text-transform:uppercase; color:var(--gold);}
 #room-aviation .av-ch .profile, #room-aviation .av-ch .figure{margin-top:26px;}
 #room-aviation .av-sub{margin-top:30px;}
 #room-aviation .av-note{max-width:68ch; margin:0 0 22px; padding:16px 20px; background:var(--panel); border:1px solid var(--hair); border-left:3px solid var(--gold);}
@@ -140,7 +140,7 @@
 #room-aviation .av-photo > a{display:block; background:#111;}
 #room-aviation .av-photo img{display:block; width:100%; height:260px; object-fit:contain; filter:grayscale(.15);}
 #room-aviation .av-photo figcaption{padding:10px 12px 12px; font-size:12.5px; line-height:1.45; color:var(--muted);}
-#room-aviation .av-credit{display:block; margin-top:6px; font-size:11px; opacity:.85;}
+#room-aviation .av-credit{display:block; margin-top:6px; font-size:13px; opacity:.85;}
 #room-aviation .av-credit a{color:inherit; text-decoration:underline;}
 #room-aviation .av-photos:has(> .av-photo:only-child){max-width:360px;}
 @media (max-width:560px){ #room-aviation .av-photo img{height:auto; max-height:320px;} }
@@ -148,7 +148,7 @@
 /* Auditorium: This Month in History (review batches october-2026 and months-2026-27) */
 .tmh{--g:#e0bc4a;--g2:#c9a227;--cr:#a53344;--pn:#132a1e;--hr:#2a4a37;--tx:#f4f3ee;--mu:#a9bdb0;display:grid;gap:16px;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));margin:14px 0 0;font-family:'Spectral',Georgia,serif}
 .tmh .banner{grid-column:1/-1;position:relative;overflow:hidden;border:1px solid var(--g2);border-radius:6px;padding:16px 18px;background:linear-gradient(115deg,#1b3a29,#0f2a1c 55%,#2a1b20);color:var(--tx)}
-.tmh .banner b{display:block;font-family:'IBM Plex Mono',monospace;font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:var(--g);margin-bottom:4px}
+.tmh .banner b{display:block;font-family:'IBM Plex Mono',monospace;font-size:13px;letter-spacing:.14em;text-transform:uppercase;color:var(--g);margin-bottom:4px}
 .tmh .banner span{font-size:20px;line-height:1.25}
 .tmh .co{position:relative;overflow:hidden;display:flex;flex-direction:column;gap:10px;padding:18px 18px 16px 18px;border-radius:8px;color:var(--tx);background:linear-gradient(160deg,#1d3f2d 0%,#132a1e 60%,#0f2418 100%);border:1px solid var(--g2);box-shadow:0 0 0 1px rgba(224,188,74,.18),0 8px 26px rgba(0,0,0,.45),0 0 22px rgba(224,188,74,.12);transition:transform .25s ease,box-shadow .25s ease}
 .tmh .co:hover,.tmh .co:focus-within{transform:translateY(-3px);box-shadow:0 0 0 1px rgba(224,188,74,.5),0 12px 30px rgba(0,0,0,.5),0 0 34px rgba(224,188,74,.28)}
@@ -159,29 +159,29 @@
 @keyframes tmhpulse{0%,100%{box-shadow:0 0 0 1px rgba(224,188,74,.4),0 8px 26px rgba(0,0,0,.45),0 0 18px rgba(224,188,74,.25)}50%{box-shadow:0 0 0 2px rgba(224,188,74,.8),0 8px 26px rgba(0,0,0,.45),0 0 40px rgba(224,188,74,.55)}}
 .tmh .top{display:flex;align-items:center;gap:14px}
 .tmh .dt{flex:none;width:68px;text-align:center;border-radius:8px;background:linear-gradient(180deg,var(--g),var(--g2));color:#241d10;padding:6px 0 7px;box-shadow:inset 0 -3px 0 rgba(0,0,0,.18)}
-.tmh .dt i{display:block;font:600 10px/1 'IBM Plex Mono',monospace;letter-spacing:.16em;text-transform:uppercase;font-style:normal}
+.tmh .dt i{display:block;font:600 12px/1 'IBM Plex Mono',monospace;letter-spacing:.16em;text-transform:uppercase;font-style:normal}
 .tmh .dt strong{display:block;font:700 30px/1.05 'Spectral',serif}
-.tmh .dt em{display:block;font:500 10.5px/1 'IBM Plex Mono',monospace;font-style:normal;letter-spacing:.06em;opacity:.8}
+.tmh .dt em{display:block;font:500 12.5px/1 'IBM Plex Mono',monospace;font-style:normal;letter-spacing:.06em;opacity:.8}
 .tmh .ic{margin-left:auto;width:56px;height:56px;flex:none;color:var(--g)}
-.tmh .tag{display:inline-block;align-self:flex-start;font:600 10.5px/1 'IBM Plex Mono',monospace;letter-spacing:.14em;text-transform:uppercase;color:#fff;background:var(--cr);padding:5px 8px;border-radius:3px}
+.tmh .tag{display:inline-block;align-self:flex-start;font:600 12.5px/1 'IBM Plex Mono',monospace;letter-spacing:.14em;text-transform:uppercase;color:#fff;background:var(--cr);padding:5px 8px;border-radius:3px}
 .tmh .co.today .tag{background:var(--g);color:#241d10}
 .tmh h4{margin:0;font:600 21px/1.2 'Spectral',serif;color:var(--tx)}
 .tmh p{margin:0;font:400 15.5px/1.55 'Spectral',serif;color:#e7e6df}
 .tmh .go{margin-top:auto;align-self:flex-start;font:600 12.5px/1 'IBM Plex Sans',sans-serif;color:var(--g);background:transparent;border:1px solid var(--g2);border-radius:999px;padding:8px 14px;cursor:pointer;text-decoration:none}
 .tmh .go:hover,.tmh .go:focus-visible{background:var(--g);color:#241d10;outline:none}
 .tmh .also{grid-column:1/-1;border:1px dashed var(--hr);border-radius:6px;padding:12px 16px;color:var(--mu);font:400 14.5px/1.5 'Spectral',serif}
-.tmh .also b{color:var(--g);font:600 11px/1 'IBM Plex Mono',monospace;letter-spacing:.14em;text-transform:uppercase;margin-right:8px}
+.tmh .also b{color:var(--g);font:600 13px/1 'IBM Plex Mono',monospace;letter-spacing:.14em;text-transform:uppercase;margin-right:8px}
 @media (prefers-reduced-motion:reduce){.tmh .co::before{animation:none;display:none}.tmh .co.today{animation:none}.tmh .co{transition:none}}
 
 #room-auditorium .tmh-month{margin-top:14px;}
 #room-auditorium .tmh-month[hidden]{display:none;}
-#room-auditorium .tmh-label{font:600 11px/1 "IBM Plex Mono",monospace; letter-spacing:.16em; text-transform:uppercase; color:#e0bc4a;}
+#room-auditorium .tmh-label{font:600 13px/1 "IBM Plex Mono",monospace; letter-spacing:.16em; text-transform:uppercase; color:#e0bc4a;}
 
 /* ---------- Aviation Annex: Western Front chapter (review batch signal-aviation-wwi-2026-10) ---------- */
 #room-aviation .wf{--pur:#e0782b; --obs:#2f8f9d; --bom:#c0392b; --train:#7a6fb0; --wf-accent:#f08a3c;}
 #room-aviation .wf-prose p{max-width:68ch; line-height:1.65;}
 #room-aviation .wf-h{font-family:var(--serif); font-size:1.5rem; margin:38px 0 0; color:var(--white);}
-#room-aviation .wf-kick{font:500 11px/1 var(--mono); letter-spacing:.14em; text-transform:uppercase; color:var(--wf-accent); margin:8px 0 12px;}
+#room-aviation .wf-kick{font:500 13px/1 var(--mono); letter-spacing:.14em; text-transform:uppercase; color:var(--wf-accent); margin:8px 0 12px;}
 #room-aviation .wf .muted{color:var(--muted); max-width:68ch; margin:0 0 14px;}
 #room-aviation .wf .cap{font-size:13px; color:var(--muted); font-style:italic; margin:0;}
 #room-aviation .wf .grid2{display:grid; grid-template-columns:repeat(auto-fit,minmax(min(100%,400px),1fr)); gap:16px;}
@@ -196,7 +196,7 @@
 #room-aviation .wf .ins{grid-template-columns:96px 1fr; gap:14px; align-items:start;}
 #room-aviation .wf .ins svg{width:96px; height:96px;}
 #room-aviation .wf .ins .unit{font-family:var(--serif); font-size:18px; font-weight:600; line-height:1.15; color:var(--white); margin-bottom:6px;}
-#room-aviation .wf .ins .nick{font:12px var(--mono); color:var(--wf-accent); text-transform:uppercase; letter-spacing:.06em; margin-bottom:2px;}
+#room-aviation .wf .ins .nick{font:13px var(--mono); color:var(--wf-accent); text-transform:uppercase; letter-spacing:.06em; margin-bottom:2px;}
 #room-aviation .wf .mapwrap{display:grid; gap:12px;}
 #room-aviation .wf .phases{display:flex; flex-wrap:wrap; gap:6px;}
 #room-aviation .wf .phases button{font:600 13px var(--sans); background:transparent; color:var(--white); border:1px solid var(--hair); border-radius:3px; padding:8px 12px; cursor:pointer;}
@@ -216,7 +216,7 @@
 #room-aviation .wf .legend .dot::before{width:9px; height:9px; border-radius:50%;}
 
 /* Fort Gordon, Then and Now */
-#room-fort-gordon .fg-kicker{display:block; font:500 11px/1.3 var(--mono); letter-spacing:.14em; text-transform:uppercase; color:var(--gold);}
+#room-fort-gordon .fg-kicker{display:block; font:500 13px/1.3 var(--mono); letter-spacing:.14em; text-transform:uppercase; color:var(--gold);}
 #room-fort-gordon .section > .sat-h{margin-top:8px;}
 #room-fort-gordon .prose{margin-top:14px;}
 #room-fort-gordon .prose p{line-height:1.65;}
@@ -228,7 +228,7 @@
 #room-fort-gordon .fg-photo > a{display:block; background:#111;}
 #room-fort-gordon .fg-photo img{display:block; width:100%; height:auto; filter:grayscale(.15);}
 #room-fort-gordon .fg-photo figcaption{padding:10px 12px 12px; font-size:12.5px; line-height:1.45; color:var(--muted);}
-#room-fort-gordon .fg-credit{display:block; margin-top:6px; font-size:11px; opacity:.85;}
+#room-fort-gordon .fg-credit{display:block; margin-top:6px; font-size:13px; opacity:.85;}
 #room-fort-gordon .fg-credit a{color:inherit; text-decoration:underline;}
 /* map of the sites */
 #room-fort-gordon .fg-map-wrap{display:grid; grid-template-columns:minmax(0,340px) minmax(0,1fr); gap:22px; align-items:start; margin-top:16px;}
@@ -236,12 +236,12 @@
 #room-fort-gordon .fg-map svg{display:block; width:100%; height:auto;}
 #room-fort-gordon .fg-land{fill:var(--panel-2); stroke:var(--gold); stroke-width:1.5; stroke-linejoin:round;}
 #room-fort-gordon .fg-river, #room-fort-gordon .fg-state{font:500 9px var(--mono); letter-spacing:.14em; fill:var(--muted);}
-#room-fort-gordon .fg-state{font-size:11px; letter-spacing:.3em; opacity:.55;}
+#room-fort-gordon .fg-state{font-size:13px; letter-spacing:.3em; opacity:.55;}
 #room-fort-gordon .fg-city{font:italic 13px var(--serif); fill:var(--white);}
 #room-fort-gordon .fg-lead line{stroke:var(--muted); stroke-width:1;}
 #room-fort-gordon .fg-dot circle{fill:var(--white);}
 #room-fort-gordon .fg-pin circle{fill:var(--paper); stroke:var(--ink); stroke-width:2;}
-#room-fort-gordon .fg-pin text{font:600 12px var(--mono); text-anchor:middle; fill:var(--paper-ink);}
+#room-fort-gordon .fg-pin text{font:600 13px var(--mono); text-anchor:middle; fill:var(--paper-ink);}
 #room-fort-gordon .fg-pin.fg-p3 circle{fill:var(--crimson);}
 #room-fort-gordon .fg-pin.fg-p3 text{fill:var(--white);}
 #room-fort-gordon .fg-pin.fg-p4 circle{fill:var(--panel); stroke:var(--muted);}
@@ -250,16 +250,16 @@
 #room-fort-gordon .fg-pin.fg-p5 text{fill:var(--ink);}
 #room-fort-gordon .fg-legend{list-style:none; margin:0; padding:0; display:grid; gap:12px; counter-reset:fg;}
 #room-fort-gordon .fg-legend li{counter-increment:fg; position:relative; padding-left:36px; font-size:14px; line-height:1.5;}
-#room-fort-gordon .fg-legend li::before{content:counter(fg); position:absolute; left:0; top:0; width:24px; height:24px; border-radius:50%; display:grid; place-items:center; font:600 12px var(--mono); background:var(--paper); color:var(--paper-ink);}
+#room-fort-gordon .fg-legend li::before{content:counter(fg); position:absolute; left:0; top:0; width:24px; height:24px; border-radius:50%; display:grid; place-items:center; font:600 13px var(--mono); background:var(--paper); color:var(--paper-ink);}
 #room-fort-gordon .fg-legend li.fg-p3::before{background:var(--crimson); color:var(--white);}
 #room-fort-gordon .fg-legend li.fg-p4::before{background:var(--panel); color:var(--muted); box-shadow:inset 0 0 0 1px var(--muted);}
 #room-fort-gordon .fg-legend li.fg-p5::before{background:var(--gold); color:var(--ink);}
-#room-fort-gordon .fg-yr{font:500 11px var(--mono); letter-spacing:.06em; color:var(--gold); white-space:nowrap;}
+#room-fort-gordon .fg-yr{font:500 13px var(--mono); letter-spacing:.06em; color:var(--gold); white-space:nowrap;}
 #room-fort-gordon .fg-nt{display:block; color:var(--muted); font-size:13px;}
 @media (max-width:640px){ #room-fort-gordon .fg-map-wrap{grid-template-columns:1fr;} #room-fort-gordon .fg-map{max-width:340px;} }
 /* renaming timeline: filled dots mark the dates the name itself changed */
 #room-fort-gordon .sat-card:not(.fg-name):before{background:var(--ink); box-shadow:inset 0 0 0 2px var(--gold);}
-#room-fort-gordon .fg-tag{display:inline-block; margin-left:8px; padding:2px 6px; border:1px solid var(--hair); border-radius:3px; font:500 10px/1.3 var(--mono); letter-spacing:.08em; color:var(--muted);}
+#room-fort-gordon .fg-tag{display:inline-block; margin-left:8px; padding:2px 6px; border:1px solid var(--hair); border-radius:3px; font:500 12px/1.3 var(--mono); letter-spacing:.08em; color:var(--muted);}
 /* featured panels and name tiles */
 #room-fort-gordon .fg-feature{display:grid; grid-template-columns:repeat(auto-fit,minmax(260px,1fr)); gap:14px; margin-top:14px;}
 #room-fort-gordon .fg-blowout, #room-fort-gordon .fg-tile{display:grid; gap:5px; align-content:start; text-align:left; cursor:pointer; font-family:var(--sans); color:var(--white); background:var(--panel); border:1px solid var(--hair); border-radius:3px; padding:16px 18px;}
@@ -271,7 +271,7 @@
 #room-fort-gordon .fg-tiles{display:grid; grid-template-columns:repeat(auto-fill,minmax(230px,1fr)); gap:12px;}
 #room-fort-gordon .fg-tile b{font-family:var(--serif); font-size:18px; font-weight:600; line-height:1.2;}
 #room-fort-gordon .fg-tile span{font-size:13.5px;}
-#room-fort-gordon .fg-tile small{font:400 11px/1.4 var(--mono); color:var(--muted);}
+#room-fort-gordon .fg-tile small{font:400 13px/1.4 var(--mono); color:var(--muted);}
 #room-fort-gordon .fg-tile.fg-gone{border-style:dashed;}
 #room-fort-gordon .fg-blowout:hover, #room-fort-gordon .fg-tile:hover{border-color:var(--gold); background:var(--panel-2);}
 /* pop-up panels */
@@ -281,18 +281,18 @@
 #room-fort-gordon .fg-dlg::backdrop{background:rgba(5,12,8,.72);}
 #room-fort-gordon .fg-dlg-in{flex:1; min-width:0; overflow-y:auto; padding:22px clamp(18px,4vw,32px) 26px;}
 #room-fort-gordon .fg-dlg-in > * + *{margin-top:12px;}
-#room-fort-gordon .fg-x{float:right; margin:0 0 8px 12px; background:none; border:1px solid var(--hair); border-radius:3px; padding:7px 10px; cursor:pointer; color:var(--white); font:500 11px/1 var(--mono); letter-spacing:.1em; text-transform:uppercase;}
+#room-fort-gordon .fg-x{float:right; margin:0 0 8px 12px; background:none; border:1px solid var(--hair); border-radius:3px; padding:7px 10px; cursor:pointer; color:var(--white); font:500 13px/1 var(--mono); letter-spacing:.1em; text-transform:uppercase;}
 #room-fort-gordon .fg-x:hover{border-color:var(--gold);}
 #room-fort-gordon .fg-dlg h2{font-family:var(--serif); font-size:clamp(1.5rem,4vw,1.9rem); line-height:1.15; margin-bottom:0;}
 #room-fort-gordon .fg-dlg h3{font-family:var(--serif); font-size:1.15rem; margin-top:22px; margin-bottom:0; color:var(--gold-bright);}
 #room-fort-gordon .fg-dlg p{margin-bottom:0; line-height:1.65; max-width:64ch;}
 #room-fort-gordon .fg-who{font-size:15px; font-weight:600; margin-top:4px;}
 #room-fort-gordon .fg-facts{display:grid; grid-template-columns:auto 1fr; gap:6px 16px; margin-bottom:0; padding:14px 0; border-top:1px solid var(--hair); border-bottom:1px solid var(--hair); font-size:14px;}
-#room-fort-gordon .fg-facts dt{font:500 11px/1.9 var(--mono); letter-spacing:.1em; text-transform:uppercase; color:var(--muted);}
+#room-fort-gordon .fg-facts dt{font:500 13px/1.9 var(--mono); letter-spacing:.1em; text-transform:uppercase; color:var(--muted);}
 #room-fort-gordon .fg-facts dd{margin:0;}
 #room-fort-gordon .fg-quote{margin:18px 0 0; padding:2px 0 2px 16px; border-left:3px solid var(--gold); font-family:var(--serif); font-style:italic; font-size:1.1rem; line-height:1.5;}
 #room-fort-gordon .fg-quote cite{display:block; margin-top:6px; font:normal 12px/1.5 var(--sans); color:var(--muted);}
-#room-fort-gordon .fg-src{margin-top:20px; padding-top:12px; border-top:1px solid var(--hair); font-size:12px; color:var(--muted);}
+#room-fort-gordon .fg-src{margin-top:20px; padding-top:12px; border-top:1px solid var(--hair); font-size:13px; color:var(--muted);}
 #room-fort-gordon .fg-src a{color:var(--gold-bright);}
 /* Gallery VI: the cruiser's war */
 #room-fort-gordon .fg-cols{display:grid; grid-template-columns:repeat(auto-fit,minmax(240px,1fr)); gap:14px; margin-top:14px;}
@@ -340,7 +340,7 @@
 #room-fort-gordon .fg-reader-page{background:#07110c; border:1px solid var(--hair); display:grid; place-items:center; min-height:200px;}
 #room-fort-gordon .fg-reader-page img{display:block; max-width:100%; max-height:min(66vh,760px); width:auto; height:auto;}
 #room-fort-gordon .fg-reader-bar{display:flex; align-items:center; justify-content:space-between; gap:12px;}
-#room-fort-gordon .fg-reader-label{font:500 12px/1.4 var(--mono); letter-spacing:.06em; color:var(--paper-2); text-align:center;}
+#room-fort-gordon .fg-reader-label{font:500 13px/1.4 var(--mono); letter-spacing:.06em; color:var(--paper-2); text-align:center;}
 #room-fort-gordon .fg-rbtn{background:var(--panel-2); border:1px solid var(--hair); color:var(--white); font-family:var(--sans); font-size:13px; padding:9px 16px; border-radius:2px; cursor:pointer; min-height:38px; white-space:nowrap;}
 #room-fort-gordon .fg-rbtn:hover{border-color:var(--gold);}
 #room-fort-gordon .fg-rbtn:disabled{opacity:.4; cursor:default; border-color:var(--hair);}

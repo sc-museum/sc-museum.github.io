@@ -64,11 +64,46 @@
   });
 
   // ---- room navigation ----
-  function goto(id, avsub){
+  // Each room gets its own address (#aviation), browser-tab title and history
+  // entry, so Back returns to the previous room and a room's link can be shared.
+  // opts.fromHash: the address already names this place (deep link, Back/Forward).
+  // opts.initial: the first room shown on load; leave focus alone.
+  var BASE_TITLE = document.title;
+  var SITE_TITLE = 'Signal & Cyber Corps Museum Society';
+  function roomHeading(room){
+    return room.querySelector('h1.room-title') || room.querySelector('h1') || room.querySelector('h2');
+  }
+  function setTitle(room){
+    if (!room) return;
+    var h = roomHeading(room);
+    var name = h ? h.textContent.replace(/\s+/g, ' ').trim() : '';
+    document.title = (room.id === 'room-lobby' || !name) ? BASE_TITLE : name + ' — ' + SITE_TITLE;
+  }
+  function setAddress(id){
+    var want = (id === 'lobby') ? '' : '#' + id;
+    if (location.hash === want || (!want && !location.hash)) return;
+    try { history.pushState(null, '', location.pathname + location.search + want); } catch (e) {}
+  }
+  function focusRoom(room, el){
+    var h = el || roomHeading(room);
+    if (!h) return;
+    // Leave focus where it is while the visitor is working the guided-tour panel.
+    var a = document.activeElement;
+    if (a && a.closest && a.closest('.tg-panel, .tg-launch, [class*="tg-"]')) return;
+    if (!h.hasAttribute('tabindex')) h.setAttribute('tabindex', '-1');
+    try { h.focus({preventScroll: true}); } catch (e) { h.focus(); }
+  }
+  function goto(id, avsub, opts){
+    opts = opts || {};
     var roomId = (id === 'map') ? 'lobby' : id;
-    document.querySelectorAll('.room').forEach(function(r){ r.classList.remove('active'); });
     var target = document.getElementById('room-'+roomId);
-    if (target){ target.classList.add('active'); }
+    if (!target) return;
+    var changed = !target.classList.contains('active');
+    document.querySelectorAll('.room').forEach(function(r){ r.classList.remove('active'); });
+    target.classList.add('active');
+    setTitle(target);
+    if (!opts.fromHash && !opts.initial) setAddress(id === 'map' ? 'map' : roomId);
+    if ((changed || opts.focusEl) && !opts.initial && id !== 'map') focusRoom(target, opts.focusEl);
     document.querySelectorAll('.topbar-nav button').forEach(function(b){
       b.classList.toggle('active', b.getAttribute('data-goto') === id && !b.hasAttribute('data-avsub'));
     });
@@ -92,18 +127,21 @@
   // opens the room holding that section (and its tab, if any) and scrolls to it.
   function gotoHash(){
     var id = decodeURIComponent(location.hash.slice(1));
-    if (!id) return;
+    if (!id){ goto('lobby', null, {fromHash: true}); return; } // Back to the Lobby
+    if (id === 'map'){ goto('map', null, {fromHash: true}); return; }
     var target = document.getElementById(id);
-    if (!target && document.getElementById('room-' + id)){ goto(id); return; }
+    if (!target && document.getElementById('room-' + id)){ goto(id, null, {fromHash: true}); return; }
     if (!target) return;
     var room = target.closest('.room');
     if (!room) return;
     var panel = target.closest('.subpanel');
-    goto(room.id.replace(/^room-/, ''), panel ? panel.id.replace(/^sub-/, '') : null);
+    goto(room.id.replace(/^room-/, ''), panel ? panel.id.replace(/^sub-/, '') : null, {fromHash: true, focusEl: target});
     setTimeout(function(){ target.scrollIntoView({block:'start', behavior:'instant'}); }, 0);
   }
+  // Back/Forward between the entries goto() pushes also fires hashchange,
+  // since their #fragments differ.
   window.addEventListener('hashchange', gotoHash);
-  setTimeout(gotoHash, 0); // after the rest of this script has wired up the tabs
+  setTimeout(function(){ if (location.hash) gotoHash(); }, 0); // after the rest of this script has wired up the tabs
 
   // Anything that navigates must work from the keyboard too. Buttons and links
   // already do; the masthead and the SVG floor plan are neither, so give them
@@ -792,7 +830,7 @@
     window.addEventListener('resize', fit);
   });
 
-  goto('lobby');
+  goto('lobby', null, {initial: true});
 })();
 
 

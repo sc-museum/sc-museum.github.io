@@ -10,7 +10,7 @@ dialog.map-pop[open]{display:flex; flex-direction:column;}
 dialog.map-pop::backdrop{background:rgba(5,12,8,.82);}
 .map-pop-head{flex:none; display:flex; align-items:center; gap:12px; padding:10px 14px; border-bottom:1px solid #2a4a37;}
 .map-pop-title{flex:1; min-width:0; font-family:'Spectral', Georgia, serif; font-weight:600; font-size:17px; line-height:1.25; color:#f4ecd6;}
-.map-pop-x{flex:none; background:none; border:1px solid #2a4a37; border-radius:3px; padding:8px 10px; cursor:pointer; color:#f4f3ee; font:500 11px/1 'IBM Plex Mono', monospace; letter-spacing:.1em; text-transform:uppercase;}
+.map-pop-x{flex:none; background:none; border:1px solid #2a4a37; border-radius:3px; padding:8px 10px; cursor:pointer; color:#f4f3ee; font:500 13px/1 'IBM Plex Mono', monospace; letter-spacing:.1em; text-transform:uppercase;}
 .map-pop-x:hover{border-color:#a53344; background:#a53344;}
 .map-pop-body{flex:1; min-height:0; overflow:auto; padding:14px;}
 .map-pop-body > [data-map-pop]{margin:0;}

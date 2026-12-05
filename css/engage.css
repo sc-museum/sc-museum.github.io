@@ -4,15 +4,15 @@
 /* ---- foot of every room ---- */
 .engage-foot{display:grid; gap:14px; margin:34px 0 0; padding:20px 0 0; border-top:1px solid var(--hair);}
 .share-bar{display:flex; flex-wrap:wrap; align-items:center; gap:6px;}
-.share-k{font-family:var(--mono); font-size:11px; letter-spacing:1.2px; text-transform:uppercase; color:var(--gold); margin-right:6px;}
+.share-k{font-family:var(--mono); font-size:13px; letter-spacing:1.2px; text-transform:uppercase; color:var(--gold); margin-right:6px;}
 .share-btn{display:inline-flex; align-items:center; min-height:36px; padding:6px 12px; background:var(--panel); border:1px solid var(--hair); color:var(--paper-2); font:500 12.5px var(--sans); border-radius:2px; text-decoration:none; cursor:pointer;}
 .share-btn:hover, .share-btn:focus-visible{border-color:var(--gold); color:var(--gold-bright); outline:none;}
-.share-status{font-family:var(--mono); font-size:11.5px; color:var(--gold-bright); overflow-wrap:anywhere;}
+.share-status{font-family:var(--mono); font-size:13px; color:var(--gold-bright); overflow-wrap:anywhere;}
 
 /* ---- The Signal Dispatch ---- */
 .dispatch{background:var(--panel); border:1px solid var(--hair); border-left:3px solid var(--gold); padding:16px 18px; max-width:660px;}
 .dispatch.compact{padding:12px 14px;}
-.dispatch-k{font-family:var(--mono); font-size:11px; letter-spacing:1.5px; text-transform:uppercase; color:var(--gold); margin:0 0 4px;}
+.dispatch-k{font-family:var(--mono); font-size:13px; letter-spacing:1.5px; text-transform:uppercase; color:var(--gold); margin:0 0 4px;}
 .dispatch-h{font-family:var(--serif); font-size:21px; font-weight:600; color:var(--paper); margin:0 0 4px;}
 .dispatch-d{font-size:14px; color:var(--paper-2); margin:0 0 10px;}
 .dispatch.compact .dispatch-d{font-size:13.5px; margin-bottom:8px;}
@@ -24,7 +24,7 @@
 .dispatch-btn:hover{background:var(--gold-bright);}
 .dispatch-btn.ghost{background:transparent; color:var(--gold-bright);}
 .dispatch-btn:disabled{opacity:.5; cursor:default;}
-.dispatch-fine{font-size:12px; color:var(--muted); margin:8px 0 0;}
+.dispatch-fine{font-size:13px; color:var(--muted); margin:8px 0 0;}
 .dispatch-status{font-size:13.5px; color:var(--muted); margin:6px 0 0; min-height:1em;}
 .dispatch-status.ok{color:var(--gold-bright);}
 .dispatch-status.bad{color:#f0a3ad;}
@@ -62,7 +62,7 @@
 .passport{position:fixed; inset:0; z-index:140; background:rgba(5,12,8,.92); overflow:auto; padding:56px 16px 40px;}
 .passport-inner{max-width:760px; margin:0 auto; background:var(--panel); border:1px solid var(--hair); border-top:3px solid var(--gold); padding:26px 26px 24px; box-shadow:0 18px 50px rgba(0,0,0,.6);}
 .passport-close{position:fixed; top:12px; right:16px; width:36px; height:36px; border-radius:50%; background:var(--panel); border:1px solid var(--gold); color:var(--gold-bright); font-size:20px; line-height:1; cursor:pointer;}
-.passport-k{font-family:var(--mono); font-size:11px; letter-spacing:1.5px; text-transform:uppercase; color:var(--gold); margin:0 0 4px;}
+.passport-k{font-family:var(--mono); font-size:13px; letter-spacing:1.5px; text-transform:uppercase; color:var(--gold); margin:0 0 4px;}
 .passport h2{font-family:var(--serif); font-size:26px; margin:0 0 6px; color:var(--paper);}
 .passport-d{font-size:14px; color:var(--muted); margin:0 0 14px;}
 .passport-d a{color:var(--gold-bright);}
@@ -75,12 +75,12 @@
 .passport-reward{display:grid; gap:14px; border-top:1px solid var(--hair); padding-top:16px;}
 .passport-cert{border:4px double var(--gold); background:var(--ink); padding:22px 18px; text-align:center;}
 .passport-cert p{margin:0;}
-.passport-cert .pc-k{font-family:var(--mono); font-size:11px; letter-spacing:2px; text-transform:uppercase; color:var(--gold);}
+.passport-cert .pc-k{font-family:var(--mono); font-size:13px; letter-spacing:2px; text-transform:uppercase; color:var(--gold);}
 .passport-cert .pc-t{font-family:var(--serif); font-size:28px; font-weight:700; color:var(--paper); margin:6px 0 10px;}
 .passport-cert .pc-s{font-size:14px; color:var(--paper-2); max-width:460px; margin:0 auto;}
 .passport-cert .pc-n{font-family:var(--serif); font-size:26px; font-style:italic; color:var(--gold-bright); margin:6px 0;}
-.passport-cert .pc-d{font-family:var(--mono); font-size:12px; color:var(--muted); margin-top:12px;}
-.passport-cert .pc-f{font-size:11px; color:var(--muted); margin-top:8px;}
+.passport-cert .pc-d{font-family:var(--mono); font-size:13px; color:var(--muted); margin-top:12px;}
+.passport-cert .pc-f{font-size:13px; color:var(--muted); margin-top:8px;}
 .passport-coin{width:220px; height:220px; justify-self:center;}
 body.passport-open{overflow:hidden;}
 @media print{
