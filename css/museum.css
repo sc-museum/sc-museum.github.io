@@ -893,3 +893,15 @@ a.cover:hover, a.cover:focus-visible{border-color:var(--gold);}
   .people-grid .person:has(> .go-portrait) > .go-portrait{grid-row:1 / span 6; margin:0;}
   .people-grid .person:has(> .go-portrait) > :not(.go-portrait){grid-column:2;}
 }
+
+/* Hall of Honor (Honor Roll): the Society's highest recognition */
+.hoh-head{border-top:3px solid var(--gold); padding-top:18px;}
+.hoh-k{margin:0 0 4px; font-family:var(--mono); font-size:13px; letter-spacing:1.4px; text-transform:uppercase; color:var(--gold);}
+.hoh-head h3{font-size:28px; margin-bottom:10px;}
+.hoh-criteria{background:var(--panel); border:1px solid var(--hair); padding:16px 20px; margin:6px 0 26px; max-width:680px;}
+.hoh-criteria h4{margin:0 0 8px; font-family:var(--serif); font-size:18px; color:var(--paper);}
+.hoh-criteria ul{margin:0; padding-left:20px; display:grid; gap:8px; font-size:15px; color:var(--paper-2);}
+.hoh-criteria b{color:var(--gold-bright);}
+.hoh-pending{background:var(--panel); border:1px dashed var(--hair); padding:18px 20px; color:var(--muted); font-size:15px; max-width:680px;}
+.hoh-nominate{margin-top:26px; display:flex; flex-wrap:wrap; align-items:center; gap:12px 18px;}
+.hoh-nominate p{margin:0; color:var(--paper-2);}

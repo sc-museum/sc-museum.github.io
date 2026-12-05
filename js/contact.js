@@ -81,6 +81,9 @@
 (function () {
   [].forEach.call(document.querySelectorAll('[data-contact-jump]'), function (b) {
     b.addEventListener('click', function () {
+      // data-contact-topic="<checkbox id>" ticks that topic, e.g. a Hall of Honor nomination.
+      var t = document.getElementById(b.getAttribute('data-contact-topic') || '');
+      if (t) t.checked = true;
       if (location.hash === '#write-to-us') history.replaceState(null, '', location.pathname + location.search);
       location.hash = 'write-to-us';
     });

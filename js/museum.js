@@ -30,7 +30,7 @@
     {n:'17', t:'Combat Camera & Video', d:'Signal Corps film and photography, from Dr. Seuss to The Longest Day.', go:'combat-camera'},
     {n:'18', t:'Fireside Chats', d:'First-person recollections from Signal and Cyber veterans.', go:'fireside'},
     {n:'19', t:'Donor Spotlight', d:'The Campaign Circle, Signal Champions, and the donors who keep the doors open.', go:'donor-spotlight'},
-    {n:'20', t:'Honor Roll', d:'Staff, board, advisors, distinguished members, Hall of Fame.', go:'people'},
+    {n:'20', t:'Honor Roll', d:'Staff, board, advisors, the Hall of Honor, Distinguished and Notable Members, and the Wall of Service.', go:'people'},
     {n:'21', t:'Support the Museum', d:'Sponsorship tiers and easy ways to help.', go:'give'},
     {n:'22', t:'Timeline', d:'Where the museum started, and where it is today.', go:'timeline'},
     {n:'23', t:'News & Announcements', d:'Heritage magazine issues and the museum\u2019s YouTube channel.', go:'news'},

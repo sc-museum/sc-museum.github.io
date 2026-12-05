@@ -152,7 +152,7 @@ window.ROOM_GAMES = {
       { "left": "Board of Directors", "right": "The volunteers who govern the Society" },
       { "left": "Council of Advisors", "right": "Bring the Signal Corps, cyber industry and Augusta community to the table" },
       { "left": "Distinguished Members", "right": "Members whose service or support shaped Signal and Cyber history" },
-      { "left": "Hall of Fame", "right": "Inductees: Signal Corps veterans whose service shaped American film" }
+      { "left": "Hall of Honor", "right": "The Society's highest recognition, chosen each year by the Board" }
     ]
   },
   "give": {
