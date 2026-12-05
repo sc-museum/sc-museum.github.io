@@ -722,7 +722,7 @@
       role: 'Lead Advisor',
       org: 'CEO, Loral Mountain',
       portrait: 'assets/archives/go-foley.jpg',
-      note: 'Brigadier General, US Army (retired). The Army’s <strong>34th Chief of Signal</strong> and Commanding General of the U.S. Army Signal Center and Fort Gordon — the post this museum keeps the history of. He was the <strong>first leader of the museum’s Council of Advisors</strong> and one of its <strong>founders</strong>.',
+      note: 'Brigadier General, US Army (retired). The Army’s <strong>34th Chief of Signal</strong> and Commanding General of the U.S. Army Signal Center and Fort Gordon — the post this museum keeps the history of. He was the <strong>first leader of the museum’s Council of Advisors</strong> and a <strong>co-founder</strong> of the Society, with Welton Chase, Jr. and Amy Tuschen.',
       own: 'In his own words',
       paras: [
         'As a certified leadership coach, Jeff works with business leaders who want to achieve greater results by creating positive and lasting change in behavior for themselves and the people they lead. In his latest book "BRAVE Business Leadership" he shares his proven methodology for growing competent, confident leaders that produce winning cultures leading to greater results. ',
@@ -748,7 +748,7 @@
         'He holds a Master of Science in telecommunications from the University of Colorado-Boulder, a Master of Science in national resource strategy from the National Defense University, and a Bachelor of Science in electrical engineering from Widener University. He received a Federal Top 100 Information Technology Award in 2016, and in 2018 the Secretary of Commerce appointed him to the Board of Directors of the First Responder Network Authority (FirstNet).',
         'He has served as a board member of The Flag and General Officer’s Network (TFGON); board advisor to the Wireless Security Institute at Idaho National Laboratory and to the Cyber Security Forum Initiative (CSFI); a council member of Skyworx Innovation Xchange; Commander of the Military Order of the World Wars (Augusta Chapter); and President of the Augusta West Rotary Club. He is a member of the National Association of Corporate Directors, the American Legion and the Armed Forces Communications and Electronics Association (AFCEA), and a life member of the Association of the United States Army, the 101st Airborne Division (Air Assault) Association, the Military Officers Association of America, the Veterans of Foreign Wars, the Military Order of the World Wars, the Signal Corps Regimental Association and the 1st Signal Brigade Association. He is an Elder at Our Redeemer Lutheran Church, an aviation enthusiast, a UAS operator and a licensed private pilot.'
       ],
-      note: 'Brigadier General, US Army (retired). The museum’s <strong>first Chairman of the Board</strong> and one of its <strong>founders</strong>. His full list of commands is on the Board of Directors card.',
+      note: 'Brigadier General, US Army (retired). The museum’s <strong>first Chairman of the Board</strong> and a <strong>co-founder</strong> of the Society, with Jeffrey W. Foley and Amy Tuschen. His full list of commands is on the Board of Directors card.',
       src: 'Portrait: official general officer photo, 2017, courtesy of Welton Chase, Jr. &#183; Biography: official biography (2020) and Cisco profile &#183; <a href="https://www.dvidshub.net/image/4863889/department-army-general-officer-retirement-ceremony" target="_blank" rel="noopener">Retirement ceremony, Oct. 26, 2018 (DVIDS) ↗</a> &#183; <a href="https://www.signalandcybercorpsmuseum.org/en/bod-single-page-layout/1welton-chase-jr" target="_blank" rel="noopener">Profile at signalandcybercorpsmuseum.org ↗</a> &#183; <a href="https://www.linkedin.com/in/wechase/" target="_blank" rel="noopener">LinkedIn ↗</a>'
     },
     'tuschen': {
@@ -756,7 +756,7 @@
       role: 'Executive Director',
       org: 'Signal &amp; Cyber Corps Museum Society',
       portrait: 'assets/bio_tuschen.png',
-      note: 'She was the museum’s <strong>first Executive Director</strong> and one of its <strong>founders</strong>.',
+      note: 'She was the museum’s <strong>first Executive Director</strong> and a <strong>co-founder</strong> of the Society, with Welton Chase, Jr. and Jeffrey W. Foley.',
       own: 'In her own words',
       paras: [
         'As the Executive Director of Fort Gordon Historical Museum Society (FGHMS), I lead the efforts to fund and support the future Signal and Cyber Corps Museum, a historical and educational asset for the Augusta, GA area. I manage the non-profit’s operations, and finances, planning our Virtual Museum, and ensuring its preservation and accessibility. I also leverage my extensive network and experience in the IT, Information Assurance (IA), and Cyber fields to promote the museum’s mission and relevance to the current and future generations of military and civilian professionals.',
