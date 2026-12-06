@@ -340,6 +340,7 @@
   function stopVoice(){
     st.token++;
     clearTimeout(st.timer);
+    if (window.MuseumVoice) MuseumVoice.stop();
     if (synth) synth.cancel();
   }
 
@@ -357,6 +358,12 @@
       }
       else afterItem();
     };
+    // a studio recording of this piece, when the museum has one (js/museum-voice.js); "Calm" plays it as recorded
+    if (settings.sound && window.MuseumVoice && MuseumVoice.has(text)){
+      document.dispatchEvent(new CustomEvent('museum-guide-speak'));
+      MuseumVoice.play(text, done, settings.rate / 0.9);
+      return;
+    }
     if (canSpeak()){
       var u = new SpeechSynthesisUtterance(speakable(text));
       var v = currentVoice();
@@ -481,6 +488,32 @@
     walkTo(at, true, at === 0 ? null :
       'Let us start the tour right here, in ' + st.stops[at].name + '. When we finish this room, I will walk you on to the next one.');
   }
+
+  // Every piece the guide can read, for tools/voice-library.pl: each tour stop with its intro, and every
+  // tab of every room. It walks the rooms (without speaking) and returns to where the visitor was.
+  window.MuseumTourLines = function(){
+    var out = [], seen = {}, back = activeRoom();
+    var add = function(t){ chunk(t).forEach(function(c){ if (!seen[c]){ seen[c] = 1; out.push(c); } }); };
+    var stops = tourStops(), save = {mode: st.mode, stops: st.stops, stop: st.stop};
+    st.mode = 'tour'; st.stops = stops;
+    stops.forEach(function(stop, n){
+      navigate(stop.go); st.stop = n;
+      add(n === 0 ? 'Welcome to the virtual museum of the Signal and Cyber Corps Museum Society. I will be your guide today. We will walk through the museum one room at a time, and I will read each exhibit to you as we go. You can pause me, skip ahead, or wander into any room on your own whenever you like.'
+        : (n === 1 ? 'Let us begin. Our first stop is ' : 'Next, we walk to ') + stop.name + '.');
+      add('Let us start the tour right here, in ' + stop.name + '. When we finish this room, I will walk you on to the next one.');
+      var room = activeRoom(), tabs = room ? room.querySelectorAll('.subnav button[data-sub]') : [];
+      var first = room && room.querySelector('.subnav button[data-sub].active');
+      (tabs.length ? Array.prototype.slice.call(tabs) : [null]).forEach(function(b){
+        if (b) b.click();
+        buildRoomQueue('');
+        st.queue.forEach(function(q){ add(q.text); });
+      });
+      if (first) first.click();
+    });
+    st.mode = save.mode; st.stops = save.stops; st.stop = save.stop; st.queue = [];
+    if (back) navigate(back.id.replace(/^room-/, ''));
+    return out;
+  };
 
   // ---------- opening and closing ----------
   function openGuide(mode, fromStart){

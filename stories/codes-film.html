@@ -197,7 +197,7 @@
 </div>
 
 <script>
-window.STORY={key:1,
+window.STORY={sfx:"audio/codes-film/sfx/",key:1,
 photos:{
   friedman:{src:"../assets/archives/cd-friedman.jpg",cap:"William F. Friedman on the steps of a Washington building in 1921, the year he joined the Signal Corps as a civilian cryptologist.",credit:"Library of Congress, Harris &amp; Ewing Collection, LC-DIG-hec-32171 · public domain",top:true},
   choctaw:{src:"../assets/archives/cd-choctaw.jpg",cap:"The commander of the 142nd Infantry's report of January 23, 1919, on using Choctaw soldiers on the regiment's telephones in October 1918.",credit:"National Archives, NAID 301642 · public domain",fit:true},
@@ -207,50 +207,52 @@ photos:{
   plaque:{src:"../assets/archives/cd-plaque.jpg",cap:"Lt. Gen. Stephen G. Fogarty, Ron Pontius and Command Sgt. Maj. Sheryl D. Lyon unveil the plaque dedicating Fortitude Hall as Army Cyber Command's headquarters at Fort Gordon, Sept. 3, 2020.",credit:"U.S. Army photo by William Roche · public domain"}
 },
 scenes:[
- {part:"title",lay:["disk"],card:'<div class="k">SIGNAL &amp; CYBER CORPS MUSEUM SOCIETY</div><h1>Code Makers and Code Breakers</h1><p>How the Army keeps a message secret, from the cipher disk to the cyber force</p><div class="rule"></div>',
+ {part:"title",sfx:"A mechanical cipher machine, keys clacking and rotors clicking|4",lay:["disk"],card:'<div class="k">SIGNAL &amp; CYBER CORPS MUSEUM SOCIETY</div><h1>Code Makers and Code Breakers</h1><p>How the Army keeps a message secret, from the cipher disk to the cyber force</p><div class="rule"></div>',
   cap:"An animated story from the Coding and Encryption Annex.",
   say:"Code makers and code breakers. How the Army keeps a message secret.",min:6},
- {part:"tension",date:"CIVIL WAR",lay:["band","flag","disk"],
+ {part:"tension",sfx:"Signal flags snapping in the wind on a hilltop|3",date:"CIVIL WAR",lay:["band","flag","disk"],
   cap:"Every message an army sends can be overheard. In the Civil War the Signal Corps developed a <b>cipher disk</b> of two concentric disks so Confederate observers could not read its flag signals. The Army's historian records that the enemy apparently never broke it.",
   say:"Every message an army sends can be overheard. A flag can be read from the next hill. In the Civil War the Signal Corps developed a cipher disk of two concentric disks so that Confederate observers could not read its flag signals. The Army's historian records that the enemy apparently never broke it.",min:11},
- {part:"build",date:"JUNE 10, 1917",lay:["band","book"],photo:["friedman","inset"],
+ {part:"build",sfx:"Typewriters clacking in a busy 1917 office, paper shuffling|4",date:"JUNE 10, 1917",lay:["band","book"],photo:["friedman","inset"],
   cap:"On <b>June 10, 1917</b>, two months after the United States entered World War I, the Army set up its Code and Cipher Section, <b>MI-8</b>. At Riverbank Laboratories in Illinois, <b>William F. Friedman</b> taught three six-week codebreaking courses for Army officers.",
   say:"On June tenth 1917 the Army set up its Code and Cipher Section, known as M I eight. At Riverbank Laboratories in Illinois William Friedman taught three six-week courses in codebreaking for Army officers.",min:10},
- {part:"march",date:"OCTOBER 26, 1918",lay:["band","phone","t18"],photo:["choctaw","right"],
+ {part:"march",sfx:"A World War One field telephone crank ringing, distant artillery|4",date:"OCTOBER 26, 1918",lay:["band","phone","t18"],photo:["choctaw","right"],
   cap:"In the <b>Meuse-Argonne</b> campaign, Choctaw soldiers of the 142nd Infantry Regiment, 36th Division, passed messages in their own language: <b>the first code talkers</b>. The attack that followed took the Germans by surprise.",
   say:"On October twenty-sixth 1918 in the Meuse-Argonne campaign Choctaw soldiers of the one hundred forty-second Infantry passed messages in their own language. The attack that followed took the Germans by surprise.",min:10},
- {part:"drive",date:"1926 – 1928",lay:["band","rotor"],stat:["1 flaw","the Enigma never enciphered a letter as itself"],
+ {part:"drive",sfx:"Enigma machine key presses with rotors stepping and a lamp buzzing|4",date:"1926 – 1928",lay:["band","rotor"],stat:["1 flaw","the Enigma never enciphered a letter as itself"],
   cap:"Germany's <b>Enigma</b>: adopted by the German Navy in 1926 and the German Army in 1928. A key press sent current through a plugboard, three wired rotors and a reflector to light one lamp. An NSA mathematician put its possible settings at about <b>one hundred thousand billion billion</b>.",
   say:"Germany adopted the Enigma, its Navy in 1926 and its Army in 1928. Each key press sent a current through a plugboard and three wired rotors to light one lamp. One rotor turned with every key press so the same letter came out differently each time. But the Enigma could never encipher a letter as itself.",min:12},
- {part:"build",date:"APRIL 1930",lay:["band","sheet"],photo:["sis","inset"],stat:[3,"first junior cryptanalysts hired"],
+ {part:"build",sfx:"A pencil scratching on paper and pages turning in a quiet office|3",date:"APRIL 1930",lay:["band","sheet"],photo:["sis","inset"],stat:[3,"first junior cryptanalysts hired"],
   cap:"The Chief Signal Officer set up the <b>Signal Intelligence Service</b> to control all Army cryptology, with Friedman as its chief. In April 1930 he hired its first three junior cryptanalysts: <b>Frank Rowlett, Abraham Sinkov and Solomon Kullback</b>.",
   say:"The Chief Signal Officer set up the Signal Intelligence Service to control all Army cryptology with Friedman as its chief. In April 1930 he hired its first three junior cryptanalysts. Frank Rowlett. Abraham Sinkov. And Solomon Kullback.",min:10},
- {part:"battle",lay:["rotor"],panel:'<div class="k">1932 – 1943 · POLAND · BLETCHLEY PARK · DAYTON</div><h2>Breaking the Enigma</h2><ul><li><b>DEC. 1932</b><span>Polish mathematicians Marian Rejewski, Henryk Zygalski and Jerzy Różycki work out the wiring</span></li><li><b>JULY 1939</b><span>They share the secret with French and British codebreakers</span></li><li><b>AUG. 1940</b><span>The first working Bombes, designed by Alan Turing, Gordon Welchman and Harold Keen, arrive at Bletchley Park</span></li><li><b>MAY 1943</b><span>Adam and Eve, the first two Bombes built in Dayton, Ohio, are finished about May 1</span></li><li><b>121 BOMBES</b><span>built in Dayton, run by about 600 Navy WAVES and 200 sailors</span></li></ul>',
+ {part:"battle",sfx:"A tense ticking clock in a silent room|4",lay:["rotor"],panel:'<div class="k">1932 – 1943 · POLAND · BLETCHLEY PARK · DAYTON</div><h2>Breaking the Enigma</h2><ul><li><b>DEC. 1932</b><span>Polish mathematicians Marian Rejewski, Henryk Zygalski and Jerzy Różycki work out the wiring</span></li><li><b>JULY 1939</b><span>They share the secret with French and British codebreakers</span></li><li><b>AUG. 1940</b><span>The first working Bombes, designed by Alan Turing, Gordon Welchman and Harold Keen, arrive at Bletchley Park</span></li><li><b>MAY 1943</b><span>Adam and Eve, the first two Bombes built in Dayton, Ohio, are finished about May 1</span></li><li><b>121 BOMBES</b><span>built in Dayton, run by about 600 Navy WAVES and 200 sailors</span></li></ul>',
   cap:"Polish mathematicians read the Enigma from <b>1932</b>; at Bletchley Park the <b>Bombe</b> searched for each day's settings; Dayton, Ohio, built <b>121</b> Bombes; engineer <b>Joseph Desch</b> led the design.",
   say:"In December 1932 three Polish mathematicians worked out the Enigma's wiring. In July 1939 they shared the secret with French and British codebreakers. At Bletchley Park a machine called the Bombe searched for each day's settings. Then in Dayton Ohio the Americans built one hundred twenty-one Bombes, run by about six hundred Navy WAVES and two hundred sailors.",min:14},
- {part:"alarm",date:"SEPTEMBER 27, 1940",lay:["band","purple"],
+ {part:"alarm",sfx:"A teletype machine printing rapidly|4",date:"SEPTEMBER 27, 1940",lay:["band","purple"],
   cap:"Under Friedman's direction and Rowlett's daily lead, the Service broke Japan's diplomatic cipher machine, <b>Purple</b>. The key insight came from <b>Genevieve Grotjan</b>; engineer <b>Leo Rosen</b> built a working copy. The first translations were handed in on September 27, 1940. The intelligence was codenamed <b>MAGIC</b>.",
   say:"In September 1940 the Signal Intelligence Service broke the Japanese diplomatic cipher machine the Americans called Purple. The key insight came from Genevieve Grotjan. Leo Rosen built a working copy of a machine no American had seen. The intelligence was codenamed Magic.",min:11},
- {part:"resolve",date:"JUNE 1941",lay:["band","sigaba"],photo:["sigaba","inset"],stat:["10,000+","SIGABA machines held by war's end"],
+ {part:"resolve",sfx:"A heavy cipher machine with rotors stepping irregularly, mechanical clatter|4",date:"JUNE 1941",lay:["band","sigaba"],photo:["sigaba","inset"],stat:["10,000+","SIGABA machines held by war's end"],
   cap:"Friedman and Rowlett designed <b>SIGABA</b>, whose rotors stepped irregularly. The Army fielded its first <b>459</b> in June 1941 and held more than <b>10,000</b> by the end of the war. The National Security Agency calls it the only machine system of World War II that no enemy broke.",
   say:"Friedman and Rowlett also designed a cipher machine whose rotors stepped irregularly. It was called SIGABA. The Army fielded its first four hundred fifty-nine in June 1941 and held more than ten thousand by the end of the war. The National Security Agency calls it the only machine system of World War Two that no enemy broke.",min:12},
- {part:"march",date:"1941 – 1944",lay:["band","phone","t44"],photo:["comanche","right"],stat:[17,"Comanche code talkers"],
+ {part:"march",sfx:"World War Two field radio static and squelch, no voices|4",date:"1941 – 1944",lay:["band","phone","t44"],photo:["comanche","right"],stat:[17,"Comanche code talkers"],
   cap:"Seventeen Comanche soldiers of the <b>4th Signal Company</b>, 4th Infantry Division, built a code from their language. Thirteen landed at <b>Utah Beach</b> on D-Day.",
   say:"In the next war the code talkers came back. Seventeen Comanche soldiers of the fourth Signal Company built a code from their own language. Thirteen of them landed at Utah Beach on D-Day.",min:9},
- {part:"wire",date:"1976 – 2024",lay:["bits","lock"],stat:[3,"post-quantum standards, August 2024"],
+ {part:"wire",sfx:"An early computer room humming with soft digital chirps|4",date:"1976 – 2024",lay:["bits","lock"],stat:[3,"post-quantum standards, August 2024"],
   cap:"After the war the rotors gave way to <b>mathematics run on computers</b>. The method is published and tested, and only the key stays secret: public-key cryptography in 1976, the Data Encryption Standard in 1977, the Advanced Encryption Standard in 2001, and in 2024 the first three standards built to withstand a <b>quantum computer</b>.",
   say:"After the war the rotors gave way to mathematics run on computers. The method is published and tested by anyone who cares to attack it. Only the key stays secret. In 2024 came the first three encryption standards designed to withstand a quantum computer.",min:11},
- {part:"held",date:"SEPTEMBER 3, 2020 · FORT GORDON",photo:["plaque","full"],
+ {part:"held",sfx:"A modern operations center, keyboards typing, soft electronic beeps|4",date:"SEPTEMBER 3, 2020 · FORT GORDON",photo:["plaque","full"],
   cap:"The Army established the <b>Cyber branch</b> on September 1, 2014, with its home at Fort Gordon. On September 3, 2020, Army Cyber Command dedicated its headquarters there, <b>Fortitude Hall</b>.",
   say:"Protecting information and the networks that carry it is the daily work of the soldiers trained at Fort Gordon. The Army established the Cyber branch there on September first 2014. In 2020 Army Cyber Command dedicated its headquarters at Fort Gordon, Fortitude Hall.",min:11},
- {part:"end",lay:["disk"],card:'<div class="k">SIGNAL &amp; CYBER CORPS MUSEUM SOCIETY</div><h1>Secure Our Story</h1><p>From two concentric disks of letters to the cyber force at Fort Gordon.</p><div class="rule"></div>',
+ {part:"end",sfx:"A deep cinematic boom with a digital shimmer|4",lay:["disk"],card:'<div class="k">SIGNAL &amp; CYBER CORPS MUSEUM SOCIETY</div><h1>Secure Our Story</h1><p>From two concentric disks of letters to the cyber force at Fort Gordon.</p><div class="rule"></div>',
   cap:"Signal &amp; Cyber Corps Museum Society · Secure Our Story",
   say:"From two concentric disks of letters to the cyber force at Fort Gordon. Signal and Cyber Corps Museum Society. Secure our story.",min:7}
 ]};
 </script>
+<script src="../audio/voice/index.js?v=2"></script>
+<script src="../js/museum-voice.js?v=1"></script>
 <script src="ios-audio.js?v=6"></script>
 <script src="transcript.js?v=1"></script>
-<script src="story-player.js?v=11"></script>
+<script src="story-player.js?v=13"></script>
 <script src="../js/analytics.js"></script>
 </body>
 </html>

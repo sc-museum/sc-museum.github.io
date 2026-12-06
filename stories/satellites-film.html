@@ -128,7 +128,7 @@
 </div>
 
 <script>
-window.STORY={key:7,
+window.STORY={sfx:"audio/satellites-film/sfx/",key:7,
 photos:{
   diana:{src:"../assets/archives/sat-diana.jpg",cap:"Project Diana used this SCR-271 antenna at the Signal Corps laboratories, Belmar, N.J.",credit:"U.S. Army Signal Corps photo, National Archives; reproduced in Getting the Message Through (CMH) · public domain",top:true},
   launch:{src:"../assets/archives/sat-launch.jpg",cap:"The Atlas 10B missile that carried SCORE on Launch Complex 11 at Cape Canaveral, December 18, 1958.",credit:"NASA · public domain"},
@@ -138,50 +138,52 @@ photos:{
   dscs:{src:"../assets/nara/sat-dscs-1987.jpg",cap:"A Defense Satellite Communications System facility with two AN/GSC-52 earth terminals at Falcon Air Force Station, Colorado, November 1987.",credit:"National Archives, photo 330-CFD-DF-ST-89-05403 · U.S. Air Force photo by Staff Sgt. Scott Stewart · public domain"}
 },
 scenes:[
- {part:"title",card:'<div class="k">SIGNAL &amp; CYBER CORPS MUSEUM SOCIETY</div><h1>Signals from Space</h1><p>The Signal Corps takes communications into space, 1946–2007</p><div class="rule"></div>',
+ {part:"title",sfx:"Deep space ambience with a soft radio beacon beeping|4",card:'<div class="k">SIGNAL &amp; CYBER CORPS MUSEUM SOCIETY</div><h1>Signals from Space</h1><p>The Signal Corps takes communications into space, 1946–2007</p><div class="rule"></div>',
   cap:"An animated story from the Satellite Annex.",
   say:"Signals from Space. How the Signal Corps took communications into space.",min:6},
- {part:"tension",date:"JAN 10, 1946",lay:["diana"],photo:["diana","right"],stat:["2.5 sec","until the echo came back from the Moon"],
+ {part:"tension",sfx:"A radar pulse ping and its faint returning echo|4",date:"JAN 10, 1946",lay:["diana"],photo:["diana","right"],stat:["2.5 sec","until the echo came back from the Moon"],
   cap:"<b>Project Diana.</b> Signal Corps engineers at Evans Signal Laboratory in New Jersey aim a radar at the rising Moon. About 2.5 seconds later the echo comes back.",
   say:"On January tenth 1946 Signal Corps engineers at Evans Signal Laboratory in New Jersey aimed a radar at the rising Moon and waited. About two and a half seconds later the echo came back. Army historians cite Project Diana as showing that communication through space was feasible.",min:12},
- {part:"build",date:"DEC 18, 1958",lay:["diana","score"],photo:["launch","inset"],
+ {part:"build",sfx:"A rocket launch roar rising into the sky|5",date:"DEC 18, 1958",lay:["diana","score"],photo:["launch","inset"],
   cap:"An Air Force <b>Atlas</b> rocket places <b>SCORE</b>, Signal Communications by Orbiting Relay Equipment, in orbit. Signal Corps laboratories at Fort Monmouth built its communications package for the Advanced Research Projects Agency.",
   say:"On December eighteenth 1958 an Air Force Atlas rocket placed SCORE in orbit. The name stands for Signal Communications by Orbiting Relay Equipment. Signal Corps laboratories at Fort Monmouth in New Jersey built its communications package for the Advanced Research Projects Agency.",min:12},
- {part:"held",date:"DEC 1958 – JAN 1959",lay:["diana","score"],photo:["release","right"],stat:[12,"days the experiment ran"],
+ {part:"held",sfx:"An old reel-to-reel tape recorder starting, with crackly playback hiss, no voices|4",date:"DEC 1958 – JAN 1959",lay:["diana","score"],photo:["release","right"],stat:[12,"days the experiment ran"],
   cap:"A tape recorder aboard carries <b>President Eisenhower's Christmas greeting</b>. The experiment runs about 12 days before the batteries fail; SCORE re-enters the atmosphere on <b>January 21, 1959</b>. It is credited as the first communications satellite.",
   say:"A tape recorder aboard carried President Eisenhower's Christmas greeting. The experiment ran about twelve days before the batteries failed and SCORE came back into the atmosphere on January twenty-first 1959. It is credited as the first communications satellite.",min:12},
- {part:"drive",date:"OCT 4, 1960",lay:["score","courier"],stat:[[0,67000],"words a minute relayed"],
+ {part:"drive",sfx:"Rocket engine ignition and liftoff rumble|5",date:"OCT 4, 1960",lay:["score","courier"],stat:[[0,67000],"words a minute relayed"],
   cap:"<b>Courier 1B</b>, which Army historians describe as the Army's own, stores voice and telegraph messages and relays them at about 67,000 words a minute, working with ground stations at <b>Fort Monmouth</b> and in <b>Puerto Rico</b>.",
   say:"Courier 1B was launched on October fourth 1960. Army historians describe it as the Army's own military communications satellite. It stored voice and telegraph messages and relayed them at about sixty-seven thousand words a minute. It worked with ground stations at Fort Monmouth and in Puerto Rico.",min:12},
- {part:"held",panel:'<div class="k">COURIER 1B · 1960</div><h2>A message in storage</h2><ul><li><b>51 INCHES</b><span>across, a sphere</span></li><li><b>19,200</b><span>solar cells covering it</span></li><li><b>773,693 WORDS</b><span>the text of the King James Bible, relayed in a single 14-minute pass</span></li><li><b>17 DAYS</b><span>until its communications failed</span></li></ul>',
+ {part:"held",sfx:"Satellite telemetry beeps in the silence of space|4",panel:'<div class="k">COURIER 1B · 1960</div><h2>A message in storage</h2><ul><li><b>51 INCHES</b><span>across, a sphere</span></li><li><b>19,200</b><span>solar cells covering it</span></li><li><b>773,693 WORDS</b><span>the text of the King James Bible, relayed in a single 14-minute pass</span></li><li><b>17 DAYS</b><span>until its communications failed</span></li></ul>',
   cap:"In a single <b>14-minute</b> pass Courier 1B relays the text of the King James Bible, <b>773,693</b> words. Its communications fail after <b>17 days</b>.",
   say:"Courier 1B was a fifty-one inch sphere covered in nineteen thousand two hundred solar cells. In a single fourteen minute pass it relayed the text of the King James Bible. That is seven hundred seventy-three thousand six hundred ninety-three words. Its communications failed after seventeen days.",min:14},
- {part:"march",date:"1960 – 1988",lay:["score","courier","agency"],photo:["phulam","inset"],
+ {part:"march",sfx:"A 1960s control room with teletypes and beeping consoles|4",date:"1960 – 1988",lay:["score","courier","agency"],photo:["phulam","inset"],
   cap:"In <b>September 1960</b> the Army sets up the <b>Advent Management Agency</b> at Fort Monmouth. By mid-1962 it becomes the <b>U.S. Army Satellite Communications Agency</b>, handling ground terminals for all the military services, until October 1988.",
   say:"In September 1960 the Army set up an Advent Management Agency at Fort Monmouth. It was the first United States military agency to manage satellite communications. By the middle of 1962 it became the United States Army Satellite Communications Agency, which handled ground terminals for all the military services. The agency was disestablished in October 1988 and its duties passed to three program offices.",min:14},
- {part:"resolve",date:"JULY 1969",lay:["courier","agency","apollo"],stat:["4","services in one joint effort"],
+ {part:"resolve",sfx:"Mission control radio static with short beep tones, no voices|4",date:"JULY 1969",lay:["courier","agency","apollo"],stat:["4","services in one joint effort"],
   cap:"<b>Apollo 11</b> comes home. The Army Satellite Communications Agency leads the Army, Navy, Air Force and Marines in using tactical satellite terminals as the recovery force's first line of communications. <b>TACSAT I</b>, launched February 1969, carries the splashdown voice link through the Army-developed <b>AN/TRC-156</b> terminal.",
   say:"In July 1969 Apollo 11 returned from the Moon. The Army Satellite Communications Agency led a joint effort of the Army, Navy, Air Force and Marines. Tactical satellite terminals were the recovery force's first line of communications. TACSAT One, an experimental satellite launched that February, carried the re-entry and splashdown voice link through the Army-developed A N T R C one fifty-six terminal.",min:15},
- {part:"build",date:"1973 – 1976",lay:["score","courier","school"],
+ {part:"build",sfx:"Moving trucks, doors slamming, engines starting|4",date:"1973 – 1976",lay:["score","courier","school"],
   cap:"In <b>April 1973</b> the Army announces that the Signal School will move from Fort Monmouth to <b>Fort Gordon</b>. When the last Monmouth class graduates in <b>June 1976</b>, the school's training focuses on satellite and computerized systems for worldwide communications.",
   say:"In April 1973 the Army announced that the Signal School would move from Fort Monmouth to Fort Gordon. When the last Monmouth class graduated in June 1976 the school's training focused on operating, repairing, managing and engineering satellite and computerized systems for worldwide communications.",min:13},
- {part:"calm",date:"1990s – TODAY",photo:["vincent","full"],
+ {part:"calm",sfx:"A classroom of radios and electronic equipment humming|4",date:"1990s – TODAY",photo:["vincent","full"],
   cap:"In the 1990s Fort Gordon becomes the Defense Department's main training site for most <b>satellite operators and maintainers</b>. The Signal School's course list today includes <b>25S</b>, Satellite Communication Systems Specialist.",
   say:"In the nineteen nineties Fort Gordon became the Defense Department's main training site for most satellite operators and maintainers. Today the Signal School's course list includes twenty-five S, Satellite Communication Systems Specialist.",min:11},
- {part:"drive",date:"MAY 1, 1995",photo:["dscs","full"],
+ {part:"drive",sfx:"A satellite dish motor turning with electronic tracking beeps|4",date:"MAY 1, 1995",photo:["dscs","full"],
   cap:"The Army creates the <b>1st Satellite Control Battalion</b>, its first battalion with an operational mission tied to space systems, to plan and control the networks and payloads of <b>Defense Satellite Communications System</b> satellites.",
   say:"On May first 1995 the Army created the First Satellite Control Battalion. It was the Army's first battalion with an operational mission tied to space systems. Its job was to plan and control the networks and payloads of Defense Satellite Communications System satellites.",min:12},
- {part:"resolve",date:"2004 – 2007",lay:["school","dscs","wgs"],stat:["12×","the capacity of a legacy DSCS satellite"],
+ {part:"resolve",sfx:"A military generator humming with radio static, no voices|4",date:"2004 – 2007",lay:["school","dscs","wgs"],stat:["12×","the capacity of a legacy DSCS satellite"],
   cap:"The <b>Joint Network Node</b> begins fielding in <b>2004</b>, giving battalion-level and higher units satellite connectivity. The first <b>Wideband Global SATCOM</b> satellite launches on <b>October 10, 2007</b>; one WGS satellite offers 12 times the capacity of a legacy DSCS satellite.",
   say:"On the tactical side the Joint Network Node began fielding in 2004 to give battalion-level and higher units satellite connectivity. The first Wideband Global SATCOM satellite launched on October tenth 2007. Army historians report that one W G S satellite offers twelve times the capacity of a legacy D S C S satellite.",min:13},
- {part:"end",card:'<div class="k">SIGNAL &amp; CYBER CORPS MUSEUM SOCIETY</div><h1>Secure Our Story</h1><p>From a radar echo off the Moon to Soldiers training on satellite systems at Fort Gordon.</p><div class="rule"></div>',
+ {part:"end",sfx:"A cinematic whoosh rising into space with a shimmering tone|4",card:'<div class="k">SIGNAL &amp; CYBER CORPS MUSEUM SOCIETY</div><h1>Secure Our Story</h1><p>From a radar echo off the Moon to Soldiers training on satellite systems at Fort Gordon.</p><div class="rule"></div>',
   cap:"Signal &amp; Cyber Corps Museum Society · Secure Our Story",
   say:"From a radar echo off the Moon to Soldiers training on satellite systems at Fort Gordon. Signal and Cyber Corps Museum Society. Secure our story.",min:7}
 ]};
 </script>
+<script src="../audio/voice/index.js?v=2"></script>
+<script src="../js/museum-voice.js?v=1"></script>
 <script src="ios-audio.js?v=6"></script>
 <script src="transcript.js?v=1"></script>
-<script src="story-player.js?v=11"></script>
+<script src="story-player.js?v=13"></script>
 <script src="../js/analytics.js"></script>
 </body>
 </html>

@@ -87,7 +87,7 @@
 </div>
 
 <script>
-window.STORY={key:2,tempo:120,smooth:true,audio:"audio/museum-launch/",sfx:"audio/museum-launch/sfx/",
+window.STORY={key:2,tempo:126,mix:{talk:.5,idle:.9},smooth:true,audio:"audio/museum-launch/",sfx:"audio/museum-launch/sfx/",
 photos:{
   elk:{src:"../assets/nara/cw-elk-mountain.jpg",cap:"A Signal Corps station on Elk Mountain, above the Antietam battlefield, 1862.",credit:"National Archives · public domain",fit:true},
   hello:{src:"../assets/archives/hg-arrival.jpg",cap:"Signal Corps telephone operators arrive in France, March 1918.",credit:"National Archives · public domain",fit:true},
@@ -108,7 +108,7 @@ scenes:[
  {part:"tension",v:"m",fx:["cannon","flag"],sfx:"Distant Civil War cannon fire echoing across a valley, a signal flag snapping in the wind|5",date:"1862 · ANTIETAM",photo:["elk","full"],
   cap:"From signal flags on a mountaintop above Antietam,",
   say:"From signal flags on a mountaintop above Antietam,",min:6},
- {part:"build",v:"m",fx:["plugs","ring"],sfx:"An antique telephone switchboard: cord plugs clicking into jacks, then an old telephone bell ringing|5",date:"1918 · FRANCE",photo:["hello","full"],
+ {part:"drive",v:"m",fx:["plugs","ring"],sfx:"An antique telephone switchboard: cord plugs clicking into jacks, then an old telephone bell ringing|5",date:"1918 · FRANCE",photo:["hello","full"],
   cap:"to the women who ran the Army’s switchboards in France,",
   say:"to the women who ran the Army's switchboards in France,",min:6},
  {part:"drive",v:"m",fx:["static","telegraph"],sfx:"Crackling World War II field radio static with faint Morse code beeps|5",date:"ABOUT 1941",photo:["comanche","full"],
@@ -117,44 +117,46 @@ scenes:[
  {part:"battle",v:"m",fx:["rotor","beeps"],sfx:"A military helicopter passing overhead in the desert, with electronic satellite communication beeps|5",date:"1991 · DESERT STORM",photo:["dish","full"],
   cap:"to the satellite terminals of Desert Storm,",
   say:"to the satellite terminals of Desert Storm,",min:6},
- {part:"march",v:"m",fx:["data"],sfx:"Quiet modern operations center: soft keyboard typing and gentle digital data chirps|4",date:"FORT GORDON · TODAY",photo:["cyber","full"],
+ {part:"drive",v:"m",fx:["data"],sfx:"Quiet modern operations center: soft keyboard typing and gentle digital data chirps|4",date:"FORT GORDON · TODAY",photo:["cyber","full"],
   cap:"and the <b>Cyber Corps</b> that stands watch today at Fort Gordon.",
   say:"and the Cyber Corps that stands watch today at Fort Gordon.",min:7},
  {part:"held",v:"m",fx:["swell","timpani"],sfx:"Cinematic orchestral cymbal swell building into a powerful timpani hit|4",lay:["flags"],card:'<div class="k">TWO REGIMENTS · ONE MUSEUM</div><h1>Signal and Cyber</h1><p>The Society represents the Signal Regiment and the Cyber Regiment</p><div class="rule"></div>',
   cap:"One museum for two regiments: the <b>Signal Regiment</b> and the <b>Cyber Regiment</b>.",
   say:"One museum, for two regiments. The Signal Regiment, and the Cyber Regiment.",min:7},
  {part:"elegy",v:"m",fx:["door"],sfx:"A heavy wooden museum door closing with a deep echoing thud in an empty hall|4",lay:["flags"],dim:true,card:'<div class="k">2021</div><h1>The doors closed</h1><p>The Signal Corps Museum at Fort Gordon closed, and its collection went into storage.</p><div class="rule"></div>',
-  cap:"In 2021 the Signal Corps Museum at Fort Gordon closed, and its collection went into storage.",
-  say:"In 2021, the Signal Corps Museum at Fort Gordon closed, and its collection went into storage. But this story could not wait.",min:9},
+  cap:"In 2021 the Signal Corps Museum at Fort Gordon closed, and its collection went into storage. But these stories cannot wait to be told.",
+  say:"In 2021, the Signal Corps Museum at Fort Gordon closed, and its collection went into storage. But these stories cannot wait to be told.",min:10},
  {part:"resolve",v:"m",fx:["swell"],sfx:"A bright, hopeful cinematic shimmering riser|3",date:"NOW OPEN ONLINE",photo:["lobby","full"],stat:[23,"rooms and annexes, free to everyone"],
   cap:"Today the <b>Signal &amp; Cyber Corps Virtual Museum</b> is open to the world: twenty-three rooms and annexes, free, on any phone or computer.",
   say:"Today, the Signal and Cyber Corps Virtual Museum is open to the world. Twenty-three rooms and annexes, free, on any phone or computer.",min:10},
  {part:"drive",v:"m",fx:["projector"],sfx:"A vintage 16mm film projector running, steady mechanical clatter|4",date:"FILMS",photo:["film","full"],stat:[21,"films, narrated and from the National Archives"],
   cap:"Narrated films, and rare footage from the <b>National Archives</b>, each shown in a frame drawn for its time.",
   say:"Narrated films, and rare footage from the National Archives, each shown in a frame drawn for its time.",min:9},
- {part:"build",v:"m",fx:["page"],sfx:"Pages of an old leather-bound book turning slowly|3",date:"LINEAGE AND HONORS",photo:["unit","full"],stat:[171,"Signal units with their official lineage"],
+ {part:"march",v:"m",fx:["page"],sfx:"Pages of an old leather-bound book turning slowly|3",date:"LINEAGE AND HONORS",photo:["unit","full"],stat:[171,"Signal units with their official lineage"],
   cap:"The official lineage and honors of <b>171 Signal units</b>, so every soldier can find the history of the unit they served in.",
   say:"The official lineage and honors of one hundred seventy-one Signal units, so every soldier can find the history of the unit they served in.",min:10},
- {part:"march",v:"m",fx:["page"],sfx:"Calendar pages flipping quickly|3",date:"EVERY DAY",photo:["calendar","full"],stat:[184,"dated stories in the calendar"],
+ {part:"drive",v:"m",fx:["page"],sfx:"Calendar pages flipping quickly|3",date:"EVERY DAY",photo:["calendar","full"],stat:[184,"dated stories in the calendar"],
   cap:"A story from Signal history for every day of the year, and a guided tour that reads each room aloud.",
   say:"A story from Signal history for every day of the year, and a guided tour that reads each room aloud.",min:9},
  {part:"held",v:"m",fx:["swell","timpani"],sfx:"Solemn cinematic cymbal swell into a deep timpani hit|4",date:"HONOR",photo:["hall","full"],
   cap:"An <b>Honor Roll</b>, a <b>Wall of Service</b> where every veteran can add a name, and the new <b>Hall of Honor</b>, the Society’s highest recognition.",
   say:"An Honor Roll. A Wall of Service, where every veteran can add a name. And the new Hall of Honor, the Society's highest recognition.",min:10},
  {part:"march",v:"m",sfx:"Soldiers marching in step on pavement, boots in cadence|4",date:"THE REGIMENT",photo:["notable","full"],
-  cap:"From Albert J. Myer, who founded the Corps in 1860, to the soldiers serving now: the people who built the Regiment.",
-  say:"From Albert Myer, who founded the Corps in 1860, to the soldiers serving now, it honors the people who built the Regiment.",min:8},
+  cap:"From Albert J. Myer, who founded the Signal Corps in 1860, to the soldiers serving now, it honors all who have served to build both regiments.",
+  say:"From Albert Myer, who founded the Signal Corps in 1860, to the soldiers serving now, it honors all who have served to build both regiments.",min:9},
  {part:"resolve",v:"m",fx:["swell"],sfx:"Inspiring cinematic orchestral swell rising to a peak|5",lay:["home"],card:'<div class="k">TOGETHER</div><h1>Bring the collection home</h1><p>A new museum outside the gates of Fort Gordon</p><div class="rule"></div>',
   cap:"The Society is raising the funds to build a new home for the collection outside the gates of Fort Gordon. With the Cyber Center of Excellence, the Signal and Cyber Schools, and every soldier who has served in the Regiment, we will bring it home.",
   say:"The Society is raising the funds to build a new home for the collection, outside the gates of Fort Gordon. With the Cyber Center of Excellence, the Signal and Cyber Schools, and every soldier who has served in the Regiment, we will bring it home.",min:14},
- {part:"end",v:"m",fx:["timpani"],sfx:"One final powerful timpani hit with a long orchestral reverb tail|4",lay:["net"],card:'<div class="k">SIGNAL &amp; CYBER CORPS MUSEUM SOCIETY</div><h1>Help us secure this story</h1><p>Visit the museum: sc-museum.github.io</p><div class="rule"></div>',
-  cap:"Visit the museum at <b>sc-museum.github.io</b>, and help us secure this story.",
-  say:"Visit the museum today. The Signal and Cyber Corps Museum Society. Help us secure this story.",min:10}
+ {part:"end",v:"m",fx:["timpani"],sfx:"One final powerful timpani hit with a long orchestral reverb tail|4",lay:["net"],card:'<div class="k">SIGNAL &amp; CYBER CORPS MUSEUM SOCIETY</div><h1>Help us secure the story</h1><p>of these two American regiments · sc-museum.github.io</p><div class="rule"></div>',
+  cap:"Visit the museum at <b>sc-museum.github.io</b>, and help us secure the story of these two American regiments.",
+  say:"Visit the museum today. The Signal and Cyber Corps Museum Society. Help us secure the story of these two American regiments.",min:11}
 ]};
 </script>
+<script src="../audio/voice/index.js?v=2"></script>
+<script src="../js/museum-voice.js?v=1"></script>
 <script src="ios-audio.js?v=6"></script>
 <script src="transcript.js?v=1"></script>
-<script src="story-player.js?v=11"></script>
+<script src="story-player.js?v=13"></script>
 <script src="../js/analytics.js"></script>
 </body>
 </html>

@@ -84,6 +84,7 @@
   }
   function quiet() {
     cur.token++; cur.done = null; cur.owner = null; clearTimeout(cur.timer); clearInterval(cur.watch);
+    if (window.MuseumVoice) MuseumVoice.stop();
     if (synth && (synth.speaking || synth.pending)) synth.cancel();   // Safari can swallow the next line after a needless cancel
   }
 
@@ -91,6 +92,13 @@
     quiet();
     var token = cur.token;
     cur.owner = owner || null; cur.done = done || null;
+    // a studio recording of this line, when the museum has one (js/museum-voice.js)
+    if (enabled && text && window.MuseumVoice && MuseumVoice.has(text)) {
+      document.dispatchEvent(new CustomEvent('museum-narrator-speak'));   // the Guided Tour pauses
+      if (owner) cur.watch = setInterval(function () { if (!owner.getClientRects().length) { quiet(); halts.forEach(function (f) { f(owner); }); } }, 700);
+      MuseumVoice.play(text, function () { finish(token); });
+      return;
+    }
     if (!canSpeak() || !text) { setTimeout(function () { finish(token); }, 0); return; }
     if (window.iosAudio) iosAudio(true);   // iPhone/iPad: play as media so Silent mode and Safari don't mute the voice
     document.dispatchEvent(new CustomEvent('museum-narrator-speak'));   // the Guided Tour pauses
@@ -124,7 +132,7 @@
     var b = document.createElement('button');
     b.type = 'button'; b.className = 'narr-btn' + (cls ? ' ' + cls : '');
     b.innerHTML = '<span aria-hidden="true">&#128483;</span> Narration';
-    if (!synth) b.hidden = true;
+    if (!synth && !window.MuseumVoice) b.hidden = true;
     b.addEventListener('click', function () { enabled = !enabled; put('narr-on', enabled); if (!enabled) quiet(); sync(); });
     buttons.push(b); sync();
     return b;
@@ -136,7 +144,7 @@
 
   window.MuseumNarrator = {
     say: say, stop: stop, button: button,
-    on: function () { return canSpeak(); },
+    on: function () { return canSpeak() || (enabled && !!window.MuseumVoice && Object.keys(window.MUSEUM_VOICE_FILES || {}).length > 0); },
     // f(owner) runs when the narrator is cut off from outside (Guided Tour, or the animation left the screen)
     onHalt: function (f) { halts.push(f); }
   };

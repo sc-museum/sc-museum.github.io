@@ -12,6 +12,8 @@ const ST=window.STORY,S=ST.scenes,PH=ST.photos||{};
 // ST.audio: a folder of recorded narration, one file per scene (01.mp3, 02.mp3, ...), made with
 // tools/tts-elevenlabs.pl. When present it replaces the browser's voice: it sounds natural everywhere
 // and plays on iPhones as ordinary media. One <audio> element is reused so a single tap unlocks it.
+// LIB: this film's lines are in the museum's recorded voice library
+const LIB=!!window.MuseumVoice&&S.some(s=>s.say&&MuseumVoice.has(s.say));
 const VOICEFILE=ST.audio?new Audio():null;if(VOICEFILE){VOICEFILE.preload="auto";VOICEFILE.setAttribute("playsinline","")}
 const LAYS=[...document.querySelectorAll("svg.map .lay")].map(g=>g.id.slice(2));
 
@@ -75,7 +77,7 @@ if(hasTTS){pickVoices();speechSynthesis.addEventListener&&speechSynthesis.addEve
 const IOS=IS_IOS;
 let heard=false,keep=null;   // keep: Safari quietly drops a line it no longer holds a reference to
 // Cancelling when nothing is playing can swallow Safari's next line, so cancel only when needed.
-function stopTalk(){talkTok++;clearTimeout(talkTimer);if(VOICEFILE)VOICEFILE.pause();if(hasTTS&&(speechSynthesis.speaking||speechSynthesis.pending))speechSynthesis.cancel()}
+function stopTalk(){talkTok++;clearTimeout(talkTimer);if(LIB)MuseumVoice.stop();if(VOICEFILE)VOICEFILE.pause();if(hasTTS&&(speechSynthesis.speaking||speechSynthesis.pending))speechSynthesis.cancel()}
 function audNote(show){let n=document.getElementById("audnote");
   if(!n){if(!show)return;n=document.createElement("p");n.id="audnote";n.className="audnote";
     n.textContent="No sound? On an iPhone or iPad, turn off Silent mode and turn the volume up, then press Play again. The words for each scene are shown above.";
@@ -87,6 +89,8 @@ function say(text,done,who){stopTalk();const tok=talkTok,w=who==="f"?"f":"m";
     VOICEFILE.onended=fin;VOICEFILE.onerror=fin;VOICEFILE.src=ST.audio+String(at+1).padStart(2,"0")+".mp3";
     talkTimer=setTimeout(fin,(text.split(/\s+/).length/1.5+12)*1000);
     const p=VOICEFILE.play();if(p&&p.catch)p.catch(fin);heard=true;return}
+  // The museum's voice library (js/museum-voice.js): a studio recording of this exact line, when there is one.
+  if(LIB&&voiceOn&&MuseumVoice.has(text)){heard=true;MuseumVoice.play(text,()=>{if(tok===talkTok)done()});return}
   // Safari often has no voice list yet when Play is pressed: ask again, else speak in the device's default voice.
   if(hasTTS&&!voices[w])pickVoices();
   let voice=IOS?null:voices[w];   // iPhone/iPad: the phone's own voice, the most reliable there
@@ -114,8 +118,10 @@ function say(text,done,who){stopTalk();const tok=talkTok,w=who==="f"?"f":"m";
 const AC=window.AudioContext||window.webkitAudioContext;
 // iPhone/iPad: music stays off for films narrated by the device's voice (the two clashed there), but a film with
 // recorded narration (ST.audio) plays its score and sound effects like everywhere else.
-let ac=null,musicOn=!!AC&&(!IOS||!!ST.audio),bus,fxBus,verb,padG,padF,pads=[],nb=null,talking=false;
+let ac=null,musicOn=!!AC&&(!IOS||!!ST.audio||LIB),bus,fxBus,verb,padG,padF,pads=[],nb=null,talking=false;
 const KEY=ST.key||0;   // transposes the whole score, so each film has its own key
+// ST.mix: music level under the narrator (talk) and between lines (idle); a film can lift its score for drama
+const MIX=Object.assign({talk:.3,idle:.6},ST.mix||{});
 const mtof=m=>440*Math.pow(2,(m+KEY-69)/12);
 function initAudio(){if(ac||!AC)return;ac=new AC();const master=ac.createGain();master.gain.value=.85;master.connect(ac.destination);
   bus=ac.createGain();bus.gain.value=0;bus.connect(master);
@@ -214,7 +220,7 @@ function step(t,n){const p=S[at].part,Sg=SONG[p]||SONG.build,b=n%16,bar=Math.flo
    case"calm":if(n%4===0)pulse(t,r+24+[0,4,7,11][(n/4)%4],.35);if(b===0)drum(t,mtof(28),.4,1.2);break;
    case"resolve":if(b===0)drum(t,mtof(28),.6,1.6);if(n%4===0)pulse(t,r+24+[0,7,12,16][(n/4)%4],.3);break;
    case"end":if(b===0&&bar%2===0)drum(t,mtof(28),.5,2);break}}
-setInterval(()=>{if(!ac)return;const live=playing&&musicOn;bus.gain.setTargetAtTime(live?(talking?.3:.6):0,ac.currentTime,.25);
+setInterval(()=>{if(!ac)return;const live=playing&&musicOn;bus.gain.setTargetAtTime(live?(talking?MIX.talk:MIX.idle):0,ac.currentTime,.25);
   if(!live){padG.gain.setTargetAtTime(0,ac.currentTime,.3);nextAt=0;lastPart="";return}
   if(nextAt<ac.currentTime)nextAt=ac.currentTime+.05;while(nextAt<ac.currentTime+.15){step(nextAt,stepN);nextAt+=STEP;stepN++}},30);
 
@@ -241,14 +247,14 @@ $("play").onclick=()=>setPlaying(!playing);
 // iPhone/iPad: a film shown inside a museum page (an iframe) can be silent there, so Play opens the film
 // itself full screen, where its sound works; the visitor presses Play once more on that page.
 let FRAMED=false;try{FRAMED=window.self!==window.top}catch(e){FRAMED=true}
-if(IOS&&FRAMED&&!VOICEFILE){$("play").textContent="▶ Play with sound";$("play").setAttribute("aria-label","Open the film full screen to play it with sound");
+if(IOS&&FRAMED&&!VOICEFILE&&!LIB){$("play").textContent="▶ Play with sound";$("play").setAttribute("aria-label","Open the film full screen to play it with sound");
   $("play").onclick=()=>{try{window.top.location.href=location.href.split("#")[0]}catch(e){window.open(location.href.split("#")[0],"_blank")}}}
 $("prev").onclick=()=>go(at-1);
 $("next").onclick=()=>go(at+1);
-$("stage").addEventListener("click",()=>{if(IOS&&FRAMED&&!VOICEFILE){$("play").click();return}if(!playing)setPlaying(true)});
+$("stage").addEventListener("click",()=>{if(IOS&&FRAMED&&!VOICEFILE&&!LIB){$("play").click();return}if(!playing)setPlaying(true)});
 const dots=$("dots");S.forEach((s,i)=>{const d=document.createElement("i");d.title="Scene "+(i+1);d.onclick=()=>go(i);dots.appendChild(d)});
 const musB=$("mus"),narB=$("nar");if(!AC)musB.style.display="none";if(!hasTTS)narB.style.display="none";
-if(IOS){narB.style.display="none";if(!VOICEFILE)musB.style.display="none"}   // iPhone/iPad: just Play (and Music, for recorded films)
+if(IOS){narB.style.display="none";if(!VOICEFILE&&!LIB)musB.style.display="none"}   // iPhone/iPad: just Play (and Music, for recorded films)
 musB.setAttribute("aria-pressed",musicOn);
 musB.onclick=()=>{musicOn=!musicOn;musB.setAttribute("aria-pressed",musicOn);if(musicOn){initAudio();if(ac&&ac.state!=="running")ac.resume();loadSfx()}};
 narB.setAttribute("aria-pressed",voiceOn);

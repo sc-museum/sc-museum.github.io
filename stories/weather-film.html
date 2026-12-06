@@ -174,7 +174,7 @@
 </div>
 
 <script>
-window.STORY={key:2,
+window.STORY={sfx:"audio/weather-film/sfx/",key:2,
 photos:{
   map:{src:"../assets/archives/wx-map.jpg",cap:"A daily weather map from the Signal Service's Division of Telegrams and Reports, signed by Albert J. Myer as Chief Signal Officer, plotting readings telegraphed on the morning of August 26, 1871.",credit:"U.S. Army Signal Service, 1871 (Countway Library copy via Internet Archive) · public domain",fit:true},
   greely:{src:"../assets/archives/wx-greely.jpg",cap:"Six survivors of the Lady Franklin Bay Expedition aboard the relief ship USS Thetis, July 1884. Lt. Adolphus Greely is seated at right, beside Sgt. David L. Brainard.",credit:"National Archives, 111-SC-96236 · public domain"},
@@ -184,50 +184,52 @@ photos:{
   sonde:{src:"../assets/archives/wx-radiosonde.jpg",cap:"A balloon-borne ML-141-(B) radiosonde, addressed for return to the Signal Supply Officer at the Dayton Signal Depot. Radiosondes radioed wind, pressure, temperature and humidity readings to the ground.",credit:"U.S. Air Force photo, National Museum of the U.S. Air Force · public domain"}
 },
 scenes:[
- {part:"title",card:'<div class="k">SIGNAL &amp; CYBER CORPS MUSEUM SOCIETY</div><h1>Weather by Wire</h1><p>The Signal Corps as the nation\'s weather service, 1870–1891, and after</p><div class="rule"></div>',
+ {part:"title",sfx:"Distant thunder rolling as rain begins to fall|4",card:'<div class="k">SIGNAL &amp; CYBER CORPS MUSEUM SOCIETY</div><h1>Weather by Wire</h1><p>The Signal Corps as the nation\'s weather service, 1870–1891, and after</p><div class="rule"></div>',
   cap:"An animated story from the Weather Annex.",
   say:"Weather by Wire. The Signal Corps as the nation's weather service.",min:6},
- {part:"calm",date:"1814",lay:["diary"],
+ {part:"calm",sfx:"A quill pen scratching on paper, a clock ticking|3",date:"1814",lay:["diary"],
   cap:"The Army records weather long before it has a weather service. In <b>1814</b> the Surgeon General has Army post and hospital surgeons keep <b>weather diaries</b>, to understand how weather and disease are connected. The National Archives calls this the first nationwide federal weather system.",
   say:"The Army was recording the weather long before it had a weather service. In 1814 the Surgeon General had Army post and hospital surgeons keep weather diaries. The doctors wanted to understand how weather and disease were connected. The National Archives calls this the first nationwide federal weather system.",min:10},
- {part:"alarm",date:"1870",lay:["storm"],flash:true,
+ {part:"alarm",sfx:"A violent storm on a great lake, howling wind and crashing waves|5",date:"1870",lay:["storm"],flash:true,
   cap:"In <b>1870</b> freak storms kill several people on the Great Lakes. A law approved <b>February 9, 1870</b>, written by Wisconsin congressman <b>Halbert Paine</b>, directs the War Department to take weather observations at military posts and share them by telegraph.",
   say:"In 1870 a series of freak storms killed several people on the Great Lakes. Congress answered with a law approved on February ninth, 1870. It directed the War Department to take weather observations at military posts and share them by telegraph. Its author, Wisconsin congressman Halbert Paine, argued that military discipline would give the quickest, most regular and most accurate reports.",min:12},
- {part:"wire",date:"15 MARCH 1870",lay:["net"],stat:[[25,60],"regular stations: 25 in 1870, 60 the next year"],
+ {part:"wire",sfx:"A Victorian telegraph sounder clicking Morse code|4",date:"15 MARCH 1870",lay:["net"],stat:[[25,60],"regular stations: 25 in 1870, 60 the next year"],
   cap:"On <b>March 15, 1870</b>, the job goes to the Chief Signal Officer, <b>Albert J. Myer</b>. Soldiers take observations and telegraph their reports. There are <b>25</b> regular stations in 1870 and <b>60</b> the next year, one of them in <b>Augusta, Georgia</b>.",
   say:"On March fifteenth, 1870 the job went to the Chief Signal Officer, Albert J. Myer, and the Signal Corps became the nation's weather service. Myer trained signalmen to run it. Soldiers took observations across the country and sent their reports by telegraph. There were twenty-five regular stations in 1870 and sixty the next year. One of them was in Augusta, Georgia.",min:13},
- {part:"held",photo:["map","full"],
+ {part:"held",sfx:"A large paper map being unfolded on a table|3",photo:["map","full"],
   cap:"A Signal Service daily weather map for the morning of <b>August 26, 1871</b>, signed by Albert J. Myer.",
   say:"This daily weather map is signed by Myer as Chief Signal Officer. It plots readings telegraphed from stations across the country on the morning of August twenty-sixth, 1871.",min:9},
- {part:"build",date:"1874 – 1880s",lay:["net","smith"],stat:["Nearly all","of the Signal Corps' effort goes to weather in the 1880s"],
+ {part:"build",sfx:"A wind vane creaking in a gentle breeze|3",date:"1874 – 1880s",lay:["net","smith"],stat:["Nearly all","of the Signal Corps' effort goes to weather in the 1880s"],
   cap:"The Smithsonian's volunteer weather observers, gathered since <b>1848</b>, are handed over to the Signal Service in <b>February 1874</b>. By Myer's death in <b>1880</b> the service is world renowned.",
   say:"The Smithsonian had gathered weather reports from volunteer observers since 1848. In February 1874 those observers were handed over to the Signal Service. By the time Myer died in 1880 the service was world renowned. In the eighteen eighties weather work took up nearly all of the Signal Corps' effort.",min:12},
- {part:"tension",date:"1881 · THE ARCTIC",lay:["polar"],photo:["greely","inset"],
+ {part:"tension",sfx:"An Arctic blizzard, howling wind and cracking ice|5",date:"1881 · THE ARCTIC",lay:["polar"],photo:["greely","inset"],
   cap:"In <b>1881</b> Lt. <b>Adolphus Greely</b> leads a Signal Corps party to the Arctic for the <b>First International Polar Year</b>. Their station at Lady Franklin Bay, which the Army also calls Fort Conger, is the northernmost polar site that year.",
   say:"In 1881 Lieutenant Adolphus Greely led a Signal Corps party to the Arctic to take part in the First International Polar Year. Their station at Lady Franklin Bay, which the Army also calls Fort Conger, was the northernmost polar site that year.",min:11},
- {part:"march",date:"1890 – 1891",lay:["net","fork"],photo:["card","inset"],stat:["about 500","observation stations by 1891"],
+ {part:"march",sfx:"A pen signing a document at a wooden desk|3",date:"1890 – 1891",lay:["net","fork"],photo:["card","inset"],stat:["about 500","observation stations by 1891"],
   cap:"President <b>Benjamin Harrison</b> signs a law on <b>October 1, 1890</b>, creating the civilian <b>Weather Bureau</b> in the Department of Agriculture. The network moves over on <b>July 1, 1891</b>, with Greely supervising the handover. The Signal Corps keeps military weather work.",
   say:"In 1890 Congress decided the weather service should be civilian. President Benjamin Harrison signed the law on October first, 1890 creating the Weather Bureau in the Department of Agriculture. The network moved to the new bureau on July first, 1891. By then it ran about five hundred observation stations. Greely supervised the handover, and the Signal Corps kept responsibility for military weather work.",min:14},
- {part:"drive",date:"1917 – 1918 · FRANCE",lay:["france"],photo:["gievres","inset"],stat:["about 500","weathermen trained by the end of the war"],
+ {part:"drive",sfx:"A World War One biplane engine with distant artillery|4",date:"1917 – 1918 · FRANCE",lay:["france"],photo:["gievres","inset"],stat:["about 500","weathermen trained by the end of the war"],
   cap:"The Army needs forecasts for aviators, artillery and gas attacks. In <b>September 1917</b> Maj. <b>William R. Blair</b> goes to France to organize a Signal Corps <b>Meteorological Service</b>. The first American weather station there opens in <b>May 1918</b>; by October there are <b>22</b>.",
   say:"In World War One the Army needed weather forecasts for aviators, artillery and gas attacks. In September 1917 Major William R. Blair went to France to organize a Signal Corps Meteorological Service. The first American weather station in France opened in May 1918. By October there were twenty-two. By the end of the war the Army had trained about five hundred weathermen.",min:13},
- {part:"build",date:"1919 – 1947",lay:["air"],photo:["ops","inset"],
+ {part:"build",sfx:"A weather balloon released with a rush of wind|4",date:"1919 – 1947",lay:["air"],photo:["ops","inset"],
   cap:"Capt. Randolph “Pinkie” Williams argues for a permanent military weather service. On <b>July 1, 1937</b>, the Meteorological Section moves to the <b>Army Air Corps</b>; the Signal Corps keeps developing and supplying weather equipment. In <b>1947</b> Air Force Weather takes over support for both the Air Force and the Army.",
   say:"After the war most of the trained weathermen left the Army. Captain Randolph Williams, called Pinkie, argued for a permanent military weather service. On July first, 1937 the Meteorological Section moved from the Signal Corps to the Army Air Corps. The Signal Corps kept the job of developing and supplying weather equipment. In 1947 Air Force Weather took over weather support for both the Air Force and the Army.",min:13},
- {part:"resolve",date:"1940s – 1960",lay:["sat"],photo:["sonde","inset"],stat:[[0,78],"days TIROS-1 worked, sending back nearly 23,000 cloud pictures"],
+ {part:"resolve",sfx:"A radar sweep beeping on an old scope|4",date:"1940s – 1960",lay:["sat"],photo:["sonde","inset"],stat:[[0,78],"days TIROS-1 worked, sending back nearly 23,000 cloud pictures"],
   cap:"In the 1940s Signal Corps laboratories use <b>radar</b> to track storms. On <b>April 1, 1960</b>, the first <b>TIROS</b> weather satellite goes up with Signal Corps instruments, including its television cameras, and Fort Monmouth hosts one of its two ground stations.",
   say:"The Signal Corps kept building the instruments. In the nineteen forties its laboratories used radar to track storms. On April first, 1960 the first Tiros weather satellite was launched, carrying Signal Corps instruments, including the television cameras. Fort Monmouth hosted one of its two ground stations. Tiros One worked for seventy-eight days and sent back nearly twenty-three thousand cloud pictures. It showed for the first time that satellites could survey the world's weather.",min:14},
- {part:"held",panel:'<div class="k">WHAT BECAME OF THE WEATHER BUREAU</div><h2>From signalmen to your phone</h2><ul><li><b>1890–91</b><span>Weather Bureau, Department of Agriculture</span></li><li><b>1940</b><span>Moves to the Department of Commerce</span></li><li><b>1965</b><span>Part of the Environmental Science Services Administration</span></li><li><b>1970</b><span>Joins NOAA: the National Weather Service is its direct successor</span></li></ul>',
+ {part:"held",sfx:"Light rain on a window with distant thunder|4",panel:'<div class="k">WHAT BECAME OF THE WEATHER BUREAU</div><h2>From signalmen to your phone</h2><ul><li><b>1890–91</b><span>Weather Bureau, Department of Agriculture</span></li><li><b>1940</b><span>Moves to the Department of Commerce</span></li><li><b>1965</b><span>Part of the Environmental Science Services Administration</span></li><li><b>1970</b><span>Joins NOAA: the National Weather Service is its direct successor</span></li></ul>',
   cap:"The Weather Bureau stays civilian: to <b>Commerce</b> in 1940, <b>ESSA</b> in 1965 and <b>NOAA</b> in 1970. The <b>National Weather Service</b> is its direct successor.",
   say:"The Weather Bureau stayed civilian. It moved to the Department of Commerce in 1940 and became part of the Environmental Science Services Administration in 1965. In 1970 it joined the new National Oceanic and Atmospheric Administration. The National Weather Service is its direct successor. So the forecast on your phone traces back to Army signalmen taking observations in 1870.",min:13},
- {part:"end",card:'<div class="k">SIGNAL &amp; CYBER CORPS MUSEUM SOCIETY</div><h1>Secure Our Story</h1><p>From Army surgeons\' weather diaries to the forecast on your phone.</p><div class="rule"></div>',
+ {part:"end",sfx:"Thunder rolling away into calm, birds starting to sing|5",card:'<div class="k">SIGNAL &amp; CYBER CORPS MUSEUM SOCIETY</div><h1>Secure Our Story</h1><p>From Army surgeons\' weather diaries to the forecast on your phone.</p><div class="rule"></div>',
   cap:"Signal &amp; Cyber Corps Museum Society · Secure Our Story",
   say:"From Army surgeons' weather diaries to the forecast on your phone. Signal and Cyber Corps Museum Society. Secure our story.",min:7}
 ]};
 </script>
+<script src="../audio/voice/index.js?v=2"></script>
+<script src="../js/museum-voice.js?v=1"></script>
 <script src="ios-audio.js?v=6"></script>
 <script src="transcript.js?v=1"></script>
-<script src="story-player.js?v=11"></script>
+<script src="story-player.js?v=13"></script>
 <script src="../js/analytics.js"></script>
 </body>
 </html>

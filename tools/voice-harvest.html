@@ -1,0 +1,53 @@
+<!doctype html>
+<meta charset="utf-8">
+<meta name="robots" content="noindex">
+<title>Voice library harvest</title>
+<!--
+  Lists every line the museum speaks, for tools/voice-library.pl. Open it from a local preview server
+  (perl preview-server.pl . 8781, then http://127.0.0.1:8781/tools/voice-harvest.html), or let
+  voice-library.pl run it in headless Edge. Output: one line per spoken line, "voice<TAB>source<TAB>text",
+  in the page's output block, followed by a line "#done".
+-->
+<pre id="out"></pre>
+<script>
+const FILMS = ['aviation-film','codes-film','gulf-war-network','little-round-top','satellites-film','weather-film',
+  'wired-900000-miles','wired-flying-telegraph','wired-great-war','wired-ode','wireless-film'];
+const out = [], seen = new Set();
+const add = (voice, src, t) => { t = String(t || '').replace(/\s+/g, ' ').trim(); if (!t || seen.has(t)) return; seen.add(t); out.push(voice + '\t' + src + '\t' + t.replace(/\t/g, ' ')); };
+const wait = ms => new Promise(r => setTimeout(r, ms));
+function frame(url) {
+  return new Promise(res => { const f = document.createElement('iframe'); f.style.cssText = 'width:1280px;height:900px';
+    f.onload = () => setTimeout(() => res(f), 1500); f.src = url; document.body.appendChild(f); });
+}
+(async () => {
+  try {
+    // 1. the museum: room animations (through the narrator) and the Guided Tour
+    const f = await frame('../index.html'), w = f.contentWindow, d = w.document;
+    if (w.MuseumNarrator) {
+      w.MuseumNarrator.on = () => true;
+      w.MuseumNarrator.say = (t) => add('m', 'animation', t);
+      ['#av-front .phases button[data-phase]', '.ds-map .ds-map-tabs button', '.fly-dot', '.wm-dot']
+        .forEach(sel => d.querySelectorAll(sel).forEach(b => { try { b.click(); } catch (e) {} }));
+    }
+    if (w.MuseumTourLines) w.MuseumTourLines().forEach(t => add('m', 'tour', t));
+    f.remove();
+    // 2. the narrated films (the launch commercial has its own recordings)
+    for (const name of FILMS) {
+      const g = await frame('../stories/' + name + '.html'), gw = g.contentWindow;
+      try {
+        if (gw.STORY) gw.STORY.scenes.forEach((s, i) => add(s.v || (i % 2 ? 'f' : 'm'), name, s.say));
+        else {
+          // films with their own player keep the lines inside a closed script: read them from the page source
+          const src = await (await fetch('../stories/' + name + '.html', {cache: 'no-store'})).text();
+          const unq = s => JSON.parse('"' + s.replace(/\\'/g, "'") + '"');
+          const narr = src.match(/const NARR=\[([\s\S]*?)\n\];/);
+          const strs = narr ? narr[1].match(/"(?:[^"\\]|\\.)*"/g) || [] : (src.match(/\bsay:"(?:[^"\\]|\\.)*"/g) || []).map(s => s.slice(4));
+          strs.forEach(s => add('m', name, unq(s.slice(1, -1))));
+        }
+      } catch (e) { out.push('#error\t' + name + '\t' + e.message); }
+      g.remove();
+    }
+  } catch (e) { out.push('#error\tharvest\t' + e.message); }
+  document.getElementById('out').textContent = out.join('\n') + '\n#done';
+})();
+</script>

@@ -259,6 +259,8 @@
 <p class="note" id="back"><a href="../index.html#room-desert-storm" target="_top">← Desert Shield &amp; Desert Storm Annex, Signal &amp; Cyber Corps Museum Society virtual museum</a></p>
 </div>
 
+<script src="../audio/voice/index.js?v=2"></script>
+<script src="../js/museum-voice.js?v=1"></script>
 <script src="ios-audio.js?v=6"></script>
 <script src="transcript.js?v=1"></script>
 <script>
@@ -366,8 +368,9 @@ const vs=speechSynthesis.getVoices().filter(v=>/^en(-|_|$)/i.test(v.lang));
     return(/Natural|Neural|Premium|Enhanced/i.test(n)?50:0)+(MALE.test(n)&&!FEMALE.test(n)?40:0)+(FEMALE.test(n)?-30:0)+(/Guy|Christopher|Davis|Roger|Andrew|Brian/i.test(n)?12:0)+(/Google UK English Male/i.test(n)?15:0)+(/en-US/i.test(v.lang)?6:/en-GB/i.test(v.lang)?5:0)};
   vs.sort((a,b)=>sc(b)-sc(a));return vs[0]||null}
 if(hasTTS){voice=pickVoice();speechSynthesis.addEventListener&&speechSynthesis.addEventListener("voiceschanged",()=>{voice=pickVoice()})}
-function stopTalk(){talkTok++;clearTimeout(talkTimer);if(hasTTS&&(speechSynthesis.speaking||speechSynthesis.pending))speechSynthesis.cancel()}
+function stopTalk(){talkTok++;clearTimeout(talkTimer);if(window.MuseumVoice)MuseumVoice.stop();if(hasTTS&&(speechSynthesis.speaking||speechSynthesis.pending))speechSynthesis.cancel()}
 function say(text,done){stopTalk();const tok=talkTok;
+  if(voiceOn&&window.MuseumVoice&&MuseumVoice.has(text)){MuseumVoice.play(text,()=>{if(tok===talkTok)done()});return}   // studio recording (js/museum-voice.js)
   if(hasTTS&&!voice)voice=pickVoice();   // Safari may not have its voice list yet: ask again, else speak in the default voice
   if(!voiceOn||!hasTTS){setTimeout(()=>{if(tok===talkTok)done()},0);return}
   const parts=text.match(/[^.!?:]+(?:[.!?:]+|$)\s*/g)||[text];let k=0;

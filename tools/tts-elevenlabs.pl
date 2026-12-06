@@ -28,7 +28,8 @@ if (($ARGV[0] // '') eq '--voices') {
   exit;
 }
 
-my ($film, $want) = @ARGV;
+my ($film, $want, $only) = @ARGV;   # $only: optional scene numbers to re-record, e.g. "8" or "8,9"
+my %only = map { $_ => 1 } split /,/, ($only // '');
 die "usage: perl tools/tts-elevenlabs.pl stories/<film>.html \"<voice name>\"\n" unless $film && $want;
 open my $f, '<:raw', $film or die "$film: $!"; local $/; my $html = <$f>; close $f;
 my @say; while ($html =~ /\bsay:"((?:[^"\\]|\\.)*)"/g) { my $t = $1; $t =~ s/\\(.)/$1/g; push @say, $t }
@@ -48,16 +49,18 @@ else {
 my $dir = "stories/audio/$name"; make_path($dir);
 sub js { my $s = shift; $s =~ s/\\/\\\\/g; $s =~ s/"/\\"/g; $s =~ s/\n/ /g; return "\"$s\"" }
 for my $i (0 .. $#say) {
+  next if %only && !$only{$i + 1};
   my $body = '{"text":' . js($say[$i])
     . ',"model_id":"eleven_multilingual_v2"'
     . ',"voice_settings":{"stability":0.45,"similarity_boost":0.8,"style":0.25,"use_speaker_boost":true}'
     . ($i > 0 ? ',"previous_text":' . js($say[$i-1]) : '')
     . ($i < $#say ? ',"next_text":' . js($say[$i+1]) : '') . '}';
   my ($bfh, $bfile) = tempfile(UNLINK => 1); binmode $bfh, ':raw'; print $bfh $body; close $bfh;
-  my $out = sprintf "%s/%02d.mp3", $dir, $i + 1;
+  my $final = sprintf "%s/%02d.mp3", $dir, $i + 1; my $out = "$final.part";   # replace the old file only on success
   my $code = curl('-o', qq{"$out"}, '-w', '"%{http_code}"', '-H', '"Content-Type: application/json"', '-H', '"Accept: audio/mpeg"',
     '--data-binary', qq{\@"$bfile"}, "https://api.elevenlabs.io/v1/text-to-speech/$vid?output_format=mp3_44100_128");
   if ($code ne '200') { open my $e, '<', $out; my $msg = do { local $/; <$e> } // ''; unlink $out; die "scene " . ($i + 1) . ": HTTP $code $msg\n" }
-  printf "%s  %6d bytes  %s\n", $out, -s $out, substr($say[$i], 0, 60);
+  rename $out, $final or die "cannot replace $final: $!\n";
+  printf "%s  %6d bytes  %s\n", $final, -s $final, substr($say[$i], 0, 60);
 }
 print "\nDone: ", scalar(@say), " files in $dir. Add  audio:\"audio/$name/\"  to window.STORY in $film.\n";

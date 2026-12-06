@@ -109,7 +109,7 @@
 </div>
 
 <script>
-window.STORY={key:0,
+window.STORY={sfx:"audio/wired-great-war/sfx/",key:0,
 photos:{
   b325:{src:"../assets/archives/wd-325th.jpg",cap:"Soldiers of the 325th Field Signal Battalion, the Black signal unit of the 92nd Division, run telephone wire through shell-torn ground in no man's land, France, 1918.",credit:"U.S. Army Signal Corps photo, National Archives · public domain"},
   menil:{src:"../assets/annex/wire-linemen-menil-la-tour-1918.jpg",cap:"Linemen string telephone wires to the front at Ménil-la-Tour, France, February 1918.",credit:"National Archives, photo 111-SC-7556 · public domain",top:true},
@@ -117,47 +117,49 @@ photos:{
   prau:{src:"../assets/annex/wire-lineman-prauthoy-1919.jpg",cap:"A lineman fixes wires into the telephone and telegraph office of Company B, 307th Field Signal Battalion, 82nd Division, at Prauthoy, France, January 1919.",credit:"National Archives, photo 111-SC-51977 · public domain"}
 },
 scenes:[
- {part:"title",card:'<div class="k">SIGNAL &amp; CYBER CORPS MUSEUM SOCIETY</div><h1>“Please Don\'t Rain”</h1><p>Signal Corps wire in the Great War, 1917–1918</p><div class="rule"></div>',
+ {part:"title",sfx:"Rain falling on a muddy trench, distant artillery|4",card:'<div class="k">SIGNAL &amp; CYBER CORPS MUSEUM SOCIETY</div><h1>“Please Don\'t Rain”</h1><p>Signal Corps wire in the Great War, 1917–1918</p><div class="rule"></div>',
   cap:"An animated story from the Wired Communications Annex.",
   say:"Please don't rain. Signal Corps wire in the Great War.",min:6},
- {part:"tension",date:"1917 · FRANCE",lay:["stakes","trench"],
+ {part:"tension",sfx:"Distant World War One artillery rumbling over an open field|4",date:"1917 · FRANCE",lay:["stakes","trench"],
   cap:"At the front, telephone lines run on <b>four-foot stakes</b> across the open ground, or along the <b>trench walls</b>.",
   say:"France, 1917. At the front, the Army's telephone lines run on four-foot stakes across the open ground, or along the walls of the trenches.",min:8},
- {part:"wire",date:"1917 · FRANCE",lay:["stakes","trench","buried"],
+ {part:"wire",sfx:"Shovels digging in heavy wet soil|3",date:"1917 · FRANCE",lay:["stakes","trench","buried"],
   cap:"The most important lines, the <b>trunk lines</b>, are buried.",
   say:"The most important lines, the trunk lines, are buried.",min:7},
- {part:"wire",date:"THE BREAST REEL",lay:["stakes","trench","reel"],stat:["½ mile","of light wire on a soldier's breast reel"],
+ {part:"wire",sfx:"A wire reel unspooling as a soldier walks through mud|4",date:"THE BREAST REEL",lay:["stakes","trench","reel"],stat:["½ mile","of light wire on a soldier's breast reel"],
   cap:"A soldier's <b>breast reel</b> holds about half a mile of light twisted-pair wire. The men nickname it <b>“please don't rain” wire</b>.",
   say:"Forward of the trenches, a soldier carries a breast reel, holding about half a mile of light twisted-pair wire. The men give it a nickname: please don't rain wire.",min:9},
- {part:"drive",date:"1918",lay:["stakes","trench","buried"],photo:["b325","right"],stat:[[0,20000],"miles of outpost wire used each month"],
+ {part:"drive",sfx:"Mallets hammering wire stakes into the ground|4",date:"1918",lay:["stakes","trench","buried"],photo:["b325","right"],stat:[[0,20000],"miles of outpost wire used each month"],
   cap:"The Army uses <b>twenty thousand miles</b> of outpost wire a month. Here soldiers of the <b>325th Field Signal Battalion</b>, the Black signal unit of the 92nd Division, run wire through no man's land.",
   say:"The Army goes through twenty thousand miles of outpost wire every month. Here, soldiers of the 325th Field Signal Battalion, the Black signal unit of the 92nd Division, run telephone wire through the shell-torn ground of no man's land.",min:11},
- {part:"battle",date:"9 OCTOBER 1918",lay:["stakes","trench","shell"],flash:true,dim:false,
+ {part:"battle",sfx:"Shells exploding nearby, distant machine-gun fire|4",date:"9 OCTOBER 1918",lay:["stakes","trench","shell"],flash:true,dim:false,
   cap:"Near Montrefagne, <b>Sgt. Clifton Burnett</b> “repeatedly repaired telephone wires when no linemen were available,” although four of the men working with him were wounded. He receives the <b>Distinguished Service Cross</b>.",
   say:"October ninth, 1918, near Montrefagne. The lines are cut again and again. Sergeant Clifton Burnett repeatedly repairs the telephone wires when no linemen are available, although four of the men working with him are wounded. He receives the Distinguished Service Cross.",min:12},
- {part:"build",date:"BY THE ARMISTICE",lay:["net"],photo:["menil","inset"],stat:["23,000","miles of wire strung, nearly"],
+ {part:"build",sfx:"A busy military telephone exchange, switchboard plugs and buzzers|4",date:"BY THE ARMISTICE",lay:["net"],photo:["menil","inset"],stat:["23,000","miles of wire strung, nearly"],
   cap:"Behind the front grows a telephone network for an army: by the Armistice, more than <b>1,700 miles</b> of permanent pole line and nearly <b>23,000 miles</b> of wire.",
   say:"Behind the front, the Signal Corps builds a telephone network for a whole army. By the Armistice, it has built more than seventeen hundred miles of permanent pole line, and strung nearly twenty-three thousand miles of wire.",min:10},
- {part:"calm",date:"PARIS · CHAUMONT · 75 TOWNS",lay:["net"],photo:["toul","full"],
+ {part:"calm",sfx:"1918 switchboard operators plugging cords, telephone bells ringing|4",date:"PARIS · CHAUMONT · 75 TOWNS",lay:["net"],photo:["toul","full"],
   cap:"Women telephone operators of the Signal Corps work the exchanges in Paris, Chaumont and seventy-five other French towns. Their story is in the Hello Girls room.",
   say:"At the switchboards are the Signal Corps' women telephone operators. They work the exchanges in Paris, in Chaumont, and in seventy-five other French towns.",min:9},
- {part:"calm",photo:["prau","full"],
+ {part:"calm",sfx:"Silence, then church bells ringing in the distance|4",photo:["prau","full"],
   cap:"January 1919: the war is over, and a lineman of the 82nd Division is still on the pole at Prauthoy.",
   say:"Even after the guns fall silent, the linemen are still on the poles, keeping the lines open.",min:7},
- {part:"resolve",trio:[
+ {part:"resolve",sfx:"A field telephone ringing|3",trio:[
    ['<svg viewBox="0 0 64 64"><circle cx="32" cy="32" r="26" fill="none" stroke="#d08a4e" stroke-width="3"/><path d="M32 32 L32 6 A26 26 0 0 1 38 6.7 Z" fill="#d08a4e"/></svg>',"4%","of the American Expeditionary Forces were Signal Corps"],
    ['<svg viewBox="0 0 64 64"><path d="M32 6 L38 24 L58 24 L42 36 L48 56 L32 44 L16 56 L22 36 L6 24 L26 24 Z" fill="none" stroke="#d08a4e" stroke-width="3" stroke-linejoin="round"/></svg>',"2,840","Signal Corps casualties"],
    ['<svg viewBox="0 0 64 64"><rect x="8" y="30" width="20" height="28" fill="none" stroke="#d08a4e" stroke-width="3"/><rect x="36" y="14" width="20" height="44" fill="none" stroke="#d08a4e" stroke-width="3"/><text x="18" y="50" font-size="16" fill="#d08a4e" text-anchor="middle" font-family="Barlow Condensed">2</text><text x="46" y="42" font-size="16" fill="#d08a4e" text-anchor="middle" font-family="Barlow Condensed">1</text></svg>',"2nd","only the Infantry lost more"]],
   cap:"The Signal Corps is only about <b>4 percent</b> of the American Expeditionary Forces, yet its <b>2,840 casualties</b> rank second only to the Infantry's.",
   say:"The Signal Corps is only about four percent of the American Expeditionary Forces. Yet its two thousand eight hundred and forty casualties rank second only to the Infantry's.",min:11},
- {part:"end",card:'<div class="k">SIGNAL &amp; CYBER CORPS MUSEUM SOCIETY</div><h1>Secure Our Story</h1><p>Twenty thousand miles of wire a month, and the soldiers who kept it whole.</p><div class="rule"></div>',
+ {part:"end",sfx:"A solemn timpani roll with a long reverb|4",card:'<div class="k">SIGNAL &amp; CYBER CORPS MUSEUM SOCIETY</div><h1>Secure Our Story</h1><p>Twenty thousand miles of wire a month, and the soldiers who kept it whole.</p><div class="rule"></div>',
   cap:"Signal &amp; Cyber Corps Museum Society · Secure Our Story",
   say:"Twenty thousand miles of wire a month, and the soldiers who kept it whole. Signal and Cyber Corps Museum Society. Secure our story.",min:7}
 ]};
 </script>
+<script src="../audio/voice/index.js?v=2"></script>
+<script src="../js/museum-voice.js?v=1"></script>
 <script src="ios-audio.js?v=6"></script>
 <script src="transcript.js?v=1"></script>
-<script src="story-player.js?v=11"></script>
+<script src="story-player.js?v=13"></script>
 <script src="../js/analytics.js"></script>
 </body>
 </html>

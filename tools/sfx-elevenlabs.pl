@@ -29,9 +29,10 @@ for my $i (0 .. $#scenes) {
   my ($text, $sec) = split /\|/, $p; $sec ||= 4;
   my $body = '{"text":' . js($text) . ',"duration_seconds":' . $sec . ',"prompt_influence":0.5}';
   my ($bfh, $bfile) = tempfile(UNLINK => 1); binmode $bfh, ':raw'; print $bfh $body; close $bfh;
-  my $out = sprintf "%s/%02d.mp3", $dir, $i + 1;
+  my $final = sprintf "%s/%02d.mp3", $dir, $i + 1; my $out = "$final.part";   # replace the old file only on success
   my $code = qx{curl -sS -H \@"$hfile" -o "$out" -w "%{http_code}" -H "Content-Type: application/json" --data-binary \@"$bfile" "https://api.elevenlabs.io/v1/sound-generation?output_format=mp3_44100_128"};
   if ($code ne '200') { open my $e, '<', $out; my $msg = do { local $/; <$e> } // ''; unlink $out; die "scene " . ($i + 1) . ": HTTP $code $msg\n" }
-  printf "%s  %6d bytes  %s\n", $out, -s $out, substr($text, 0, 60); $n++;
+  rename $out, $final or die "cannot replace $final: $!\n";
+  printf "%s  %6d bytes  %s\n", $final, -s $final, substr($text, 0, 60); $n++;
 }
 print "\nDone: $n sound effects in $dir. Add  sfx:\"audio/$name/sfx/\"  to window.STORY in $film.\n";
