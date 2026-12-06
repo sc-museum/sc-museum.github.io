@@ -1,5 +1,15 @@
 [
    {
+      "date" : "2026-12-06",
+      "headline" : "On this day in 1941: The Fourteen-Part Message",
+      "image" : "https://sc-museum.github.io/assets/archives/cd-friedman.jpg",
+      "key" : "12-06-1941",
+      "kind" : "day",
+      "room" : "https://sc-museum.github.io/#codes",
+      "tag" : "Codebreaking",
+      "text" : "Early in the afternoon of December 6, 1941, the Army's Signal Intelligence Service began receiving a long message in fourteen parts from Tokyo to the Japanese embassy in Washington. Japan held back the last part until the next morning; it broke off talks with the United States."
+   },
+   {
       "date" : "2026-12-05",
       "headline" : "December 6, 1907: Selfridge Goes Up in a Kite",
       "image" : "https://sc-museum.github.io/assets/archives/av-balloons.jpg",

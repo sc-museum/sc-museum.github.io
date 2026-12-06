@@ -6,7 +6,16 @@
 <atom:link href="https://sc-museum.github.io/feed.xml" rel="self" type="application/rss+xml"/>
 <description>A story a day from the history of the U.S. Army Signal Corps and Cyber Corps, from the Signal &amp; Cyber Corps Museum Society's virtual museum.</description>
 <language>en-us</language>
-<lastBuildDate>Sat, 05 Dec 2026 10:00:00 +0000</lastBuildDate>
+<lastBuildDate>Sun, 06 Dec 2026 10:00:00 +0000</lastBuildDate>
+<item>
+<title>On this day in 1941: The Fourteen-Part Message</title>
+<link>https://sc-museum.github.io/today/2026-12-06.html</link>
+<guid isPermaLink="false">sc-museum-today-2026-12-06</guid>
+<pubDate>Sun, 06 Dec 2026 10:00:00 +0000</pubDate>
+<description>Early in the afternoon of December 6, 1941, the Army's Signal Intelligence Service began receiving a long message in fourteen parts from Tokyo to the Japanese embassy in Washington. Japan held back the last part until the next morning; it broke off talks with the United States. #SignalCorps #ArmyHistory</description>
+<media:content url="https://sc-museum.github.io/assets/archives/cd-friedman.jpg" medium="image"/>
+<enclosure url="https://sc-museum.github.io/assets/archives/cd-friedman.jpg" type="image/jpeg" length="0"/>
+</item>
 <item>
 <title>December 6, 1907: Selfridge Goes Up in a Kite</title>
 <link>https://sc-museum.github.io/today/2026-12-05.html</link>
