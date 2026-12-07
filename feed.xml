@@ -6,7 +6,16 @@
 <atom:link href="https://sc-museum.github.io/feed.xml" rel="self" type="application/rss+xml"/>
 <description>A story a day from the history of the U.S. Army Signal Corps and Cyber Corps, from the Signal &amp; Cyber Corps Museum Society's virtual museum.</description>
 <language>en-us</language>
-<lastBuildDate>Sun, 06 Dec 2026 10:00:00 +0000</lastBuildDate>
+<lastBuildDate>Mon, 07 Dec 2026 10:00:00 +0000</lastBuildDate>
+<item>
+<title>On this day in 1911: Flying Begins in Augusta</title>
+<link>https://sc-museum.github.io/today/2026-12-07.html</link>
+<guid isPermaLink="false">sc-museum-today-2026-12-07</guid>
+<pubDate>Mon, 07 Dec 2026 10:00:00 +0000</pubDate>
+<description>On December 7, 1911, the Signal Corps aviation school began flying at Augusta, Georgia. Each officer made a flight in the Burgess-Wright, the first airplane put together after the trip south. The school stayed until April. #SignalCorps #ArmyHistory</description>
+<media:content url="https://sc-museum.github.io/assets/archives/av-balloons.jpg" medium="image"/>
+<enclosure url="https://sc-museum.github.io/assets/archives/av-balloons.jpg" type="image/jpeg" length="0"/>
+</item>
 <item>
 <title>On this day in 1941: The Fourteen-Part Message</title>
 <link>https://sc-museum.github.io/today/2026-12-06.html</link>
