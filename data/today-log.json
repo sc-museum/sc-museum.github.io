@@ -1,5 +1,15 @@
 [
    {
+      "date" : "2026-12-08",
+      "headline" : "On this day in 1912: A Flying School at North Island",
+      "image" : "https://sc-museum.github.io/assets/archives/av-balloons.jpg",
+      "key" : "12-08-1912",
+      "kind" : "day",
+      "room" : "https://sc-museum.github.io/#aviation",
+      "tag" : "Army Aviation",
+      "text" : "On December 8, 1912, the Signal Corps opened its own flying school on North Island in San Diego Bay. Within a year it became the Signal Corps Aviation School, the Army's main flight school."
+   },
+   {
       "date" : "2026-12-07",
       "headline" : "On this day in 1911: Flying Begins in Augusta",
       "image" : "https://sc-museum.github.io/assets/archives/av-balloons.jpg",

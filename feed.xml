@@ -6,7 +6,16 @@
 <atom:link href="https://sc-museum.github.io/feed.xml" rel="self" type="application/rss+xml"/>
 <description>A story a day from the history of the U.S. Army Signal Corps and Cyber Corps, from the Signal &amp; Cyber Corps Museum Society's virtual museum.</description>
 <language>en-us</language>
-<lastBuildDate>Mon, 07 Dec 2026 10:00:00 +0000</lastBuildDate>
+<lastBuildDate>Tue, 08 Dec 2026 10:00:00 +0000</lastBuildDate>
+<item>
+<title>On this day in 1912: A Flying School at North Island</title>
+<link>https://sc-museum.github.io/today/2026-12-08.html</link>
+<guid isPermaLink="false">sc-museum-today-2026-12-08</guid>
+<pubDate>Tue, 08 Dec 2026 10:00:00 +0000</pubDate>
+<description>On December 8, 1912, the Signal Corps opened its own flying school on North Island in San Diego Bay. Within a year it became the Signal Corps Aviation School, the Army's main flight school. #SignalCorps #ArmyHistory</description>
+<media:content url="https://sc-museum.github.io/assets/archives/av-balloons.jpg" medium="image"/>
+<enclosure url="https://sc-museum.github.io/assets/archives/av-balloons.jpg" type="image/jpeg" length="0"/>
+</item>
 <item>
 <title>On this day in 1911: Flying Begins in Augusta</title>
 <link>https://sc-museum.github.io/today/2026-12-07.html</link>
