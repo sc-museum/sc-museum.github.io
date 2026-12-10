@@ -17,6 +17,8 @@
       dek:'The museum’s tribute to the linemen, read with what the record says of them.'},
     'aviation': {src:'stories/aviation-film.html', title:'Signal Corps Wings', years:'1892–1918', room:'aviation', annex:'Aviation Annex', anchor:'aviation-film',
       dek:'How the Army learned to fly, from a balloon over Cuba to the winters in Augusta.'},
+    'victories': {src:'stories/first-victories.html', title:'The First Victories', years:'April 14, 1918', room:'aviation', annex:'Aviation Annex', anchor:'av-first-victories',
+      dek:'Two pilots of the 94th Aero Squadron bring down two German fighters over Toul. A 67-second animated short.'},
     'satellites': {src:'stories/satellites-film.html', title:'Signals from Space', years:'1946–2007', room:'satellites', annex:'Satellite Annex', anchor:'satellites-film',
       dek:'From Project Diana’s echo off the Moon to Wideband Global SATCOM.'},
     'weather': {src:'stories/weather-film.html', title:'Weather by Wire', years:'1814–1970', room:'weather', annex:'Weather Annex', anchor:'weather-film',
