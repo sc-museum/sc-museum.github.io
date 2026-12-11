@@ -1,5 +1,15 @@
 [
    {
+      "date" : "2026-12-10",
+      "headline" : "December 8, 1941: Amateur Radio Goes Silent",
+      "image" : "https://sc-museum.github.io/assets/archives/wl-campvail.jpg",
+      "key" : "12-08-1941",
+      "kind" : "week",
+      "room" : "https://sc-museum.github.io/#wireless",
+      "tag" : "World War II",
+      "text" : "On December 8, 1941, the day after Pearl Harbor, the government closed all amateur radio stations, as it had in World War I. The president created the Office of Censorship a few days later."
+   },
+   {
       "date" : "2026-12-09",
       "headline" : "On this day in 1941: Camp Gordon Opens for Business",
       "image" : "https://sc-museum.github.io/assets/nara/fg-signal-towers-banner-2003.jpg",
