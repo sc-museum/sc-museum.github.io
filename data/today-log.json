@@ -1,5 +1,15 @@
 [
    {
+      "date" : "2026-12-11",
+      "headline" : "December 13, 1913: The Signal Corps Aviation School",
+      "image" : "https://sc-museum.github.io/assets/archives/av-balloons.jpg",
+      "key" : "12-13-1913",
+      "kind" : "week",
+      "room" : "https://sc-museum.github.io/#aviation",
+      "tag" : "Army Aviation",
+      "text" : "On December 13, 1913, the Army's air school at San Diego officially became the Signal Corps Aviation School, part of the Army school system. The Army let its lease at College Park lapse."
+   },
+   {
       "date" : "2026-12-10",
       "headline" : "December 8, 1941: Amateur Radio Goes Silent",
       "image" : "https://sc-museum.github.io/assets/archives/wl-campvail.jpg",
