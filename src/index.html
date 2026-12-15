@@ -50,8 +50,42 @@
 <!-- @css css/films.css -->
 <!-- @css css/wayfinding.css -->
 <!-- @css css/battlefield-film.css -->
+<!-- @css css/entrance.css -->
 </head>
 <body>
+<div class="ent" id="entrance" role="dialog" aria-modal="true" aria-label="Museum entrance">
+  <div class="ent-out" aria-hidden="true"><img src="assets/building-front.jpg" width="1990" height="1118" alt="" fetchpriority="high"></div>
+  <div class="ent-close" aria-hidden="true">
+    <div class="ec-wall l"></div><div class="ec-wall r"></div>
+    <div class="ec-store">
+      <img class="ec-inside" src="assets/entry_hall_render.jpg" alt="">
+      <div class="ec-glass ec-transom"><img class="ec-refl" src="assets/building-front.jpg" alt=""><i></i><i></i><i></i></div>
+      <div class="ec-glass ec-side l"><img class="ec-refl" src="assets/building-front.jpg" alt=""></div>
+      <div class="ec-doorway">
+        <div class="ec-door l"><div class="ec-pane"><img class="ec-refl" src="assets/building-front.jpg" alt=""></div><span class="ec-closer"></span><span class="ec-wreath"></span><span class="ec-pull"></span></div>
+        <div class="ec-door r"><div class="ec-pane"><img class="ec-refl" src="assets/building-front.jpg" alt=""></div><span class="ec-closer"></span><span class="ec-wreath"></span><span class="ec-pull"></span></div>
+      </div>
+      <div class="ec-glass ec-side r"><img class="ec-refl" src="assets/building-front.jpg" alt=""></div>
+    </div>
+    <div class="ec-soffit"></div>
+    <div class="ec-floor"></div>
+    <div class="ent-glow"></div>
+  </div>
+  <div class="ent-ui">
+    <p>Welcome to the museum</p>
+    <small>Signal &amp; Cyber Corps Museum</small>
+    <button type="button" class="ent-enter">Step inside</button>
+  </div>
+  <p class="ent-credit">The museum to come: architect's rendering · Signal &amp; Cyber Corps Museum Society</p>
+  <button type="button" class="ent-skip">Skip the entrance</button>
+</div>
+<script>/* Doors show once per session, only when the visit starts at the Lobby */
+(function(){var e=document.getElementById('entrance'),h=location.hash.replace('#',''),s;
+try{s=sessionStorage.getItem('ent-seen')}catch(x){}
+if(s||/[?&]nodoors\b/.test(location.search)||(h&&h!=='lobby')){e.parentNode.removeChild(e);}
+else{document.documentElement.className+=' ent-on';
+/* Christmas wreaths on the doors, 1-25 December */
+var d=new Date();if(d.getMonth()===11&&d.getDate()<=25)e.className+=' ent-xmas';}})();</script>
 <a class="skip-link" href="#main">Skip to museum content</a>
 
 <header class="topbar">
@@ -182,6 +216,7 @@
 <!-- @js js/wayfinding.js -->
 <!-- @js js/search.js -->
 <!-- @js js/battlefield-film.js -->
+<!-- @js js/entrance.js -->
 <!-- @js js/analytics.js -->
 </body>
 </html>
