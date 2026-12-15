@@ -534,7 +534,10 @@
       return mapRoomText(r).indexOf(q) !== -1;
     });
     if (!matches.length){
-      mapResults.innerHTML = '<div class="none">No rooms match &quot;'+q+'&quot;</div>';
+      // the visitor's own words go in as text, never as HTML
+      var none = document.createElement('div'); none.className = 'none';
+      none.textContent = 'No rooms match “' + q + '”';
+      mapResults.textContent = ''; mapResults.appendChild(none);
     } else {
       mapResults.innerHTML = matches.map(function(r){
         return '<div class="r" data-goto="'+r.getAttribute('data-goto')+'">'+r.getAttribute('data-roomname')+'</div>';
