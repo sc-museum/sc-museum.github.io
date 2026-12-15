@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline' https://www.googletagmanager.com; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' data: https://fonts.gstatic.com; img-src 'self' https://sc-museum.github.io data: blob: https://*.google-analytics.com https://*.googletagmanager.com; media-src 'self' blob:; connect-src 'self' https://*.google-analytics.com https://*.analytics.google.com https://*.googletagmanager.com; object-src 'none'; base-uri 'self'; upgrade-insecure-requests">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The Weather Annex in Pictures · Signal &amp; Cyber Corps Museum Society</title>
+<!-- film-meta: manual (written by tools/gen-reels.pl) -->
+<meta name="description" content="Every picture in The Weather Annex of the Signal &amp; Cyber Corps Museum Society's virtual museum, as a narrated film with full source credits. Free to watch.">
+<link rel="canonical" href="https://sc-museum.github.io/stories/reel-weather.html">
+<meta property="og:type" content="video.other">
+<meta property="og:site_name" content="Signal &amp; Cyber Corps Museum Society">
+<meta property="og:title" content="The Weather Annex in Pictures">
+<meta property="og:description" content="When the Signal Corps forecast the nation's weather. 9 pictures, narrated, with full source credits.">
+<meta property="og:url" content="https://sc-museum.github.io/stories/reel-weather.html">
+<meta property="og:image" content="https://sc-museum.github.io/../assets/archives/wx-map.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<!-- /film-meta -->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700&family=Source+Sans+3:wght@400;600&family=Spectral:ital@0;1&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="reel.css?v=2">
+</head>
+<body>
+<div class="reel" id="reel" tabindex="-1">
+  <div class="screen" id="screen" role="img" aria-label="The Weather Annex in pictures: 9 pictures with narration and a credits roll"></div>
+  <div class="lower" id="lower" aria-live="polite"><p class="cap" id="cap"></p><p class="credit" id="credit"></p></div>
+  <div class="roll" id="roll" hidden><div class="roll-in" id="rollIn"></div></div>
+  <button type="button" class="big-play" id="bigPlay" aria-label="Play the film"><span>▶</span><b>Play the film</b><i>9 pictures · narrated · sources at the end</i></button>
+  <div class="bar" id="bar">
+    <button type="button" id="bPlay" aria-label="Play">▶</button>
+    <button type="button" id="bPrev" aria-label="Previous picture">⏮</button>
+    <button type="button" id="bNext" aria-label="Next picture">⏭</button>
+    <div class="prog" id="prog" aria-hidden="true"><i id="progFill"></i></div>
+    <span class="count" id="count"></span>
+    <button type="button" id="bVoice" aria-pressed="true" title="Narration">Narration</button>
+    <button type="button" id="bMusic" aria-pressed="true" title="Music">Music</button>
+    <button type="button" id="bCc" aria-pressed="true" title="Captions">CC</button>
+    <button type="button" id="bLoop" aria-pressed="false" title="Play again and again (for the auditorium screen)">Loop</button>
+    <button type="button" id="bFull" aria-label="Full screen">⛶</button>
+  </div>
+</div>
+<p class="audnote" id="audnote">Turn your sound on and press Play. The narrator describes every picture, and the room’s captions appear on screen (CC). The sources roll at the end.</p>
+<script>
+if (window.top === window) document.documentElement.classList.add("top");
+window.REEL = {
+ key: "weather", room: "weather", title: "The Weather Annex", sub: "When the Signal Corps forecast the nation's weather", intro: "From 1870 to 1891 the Signal Corps was the nation's weather service, and it kept working on Army weather long after. This film follows the soldiers who read the sky, from weather maps drawn from telegraphed reports to balloons tracked across the clouds. We begin with how the Weather Annex could look in the new museum.", outro: "From weather maps drawn from telegraphed reports to balloons tracked across the sky, Signal Corps soldiers read the weather for the Army and the nation, and the forecast on your phone traces back to Army signalmen taking observations in 1870. Visit the Weather Annex in the virtual museum to explore these pictures and try reading a weather map yourself. The sources for this film follow.",
+ shots: [
+{src:"../assets/renders/weather.jpg",w:1600,h:900,cap:"The Weather Annex, as it could look in the new museum: a gallery of Army weather photographs beside a glass wall, with an instrument shelter, an anemometer and a theodolite.",alt:"Concept drawing of The Weather Annex in the planned museum",credit:"Concept drawing made for the virtual museum in the style of the architect's renderings; not part of the architect's design",url:"",say:"This drawing shows how the Weather Annex could look in the new museum. A banner reads The Weather Annex, the nation's weather service, 1870 to 1891. Beneath it hang a color portrait of a bearded officer and photographs of soldiers with weather balloons, while a theodolite on a tripod and a white louvered instrument shelter stand on the floor near a glass wall. It all began with the telegraph and a map."},
+{src:"../assets/archives/wx-map.jpg",w:1200,h:774,cap:"This daily weather map from the Signal Service's Division of Telegrams and Reports is signed by Albert J. Myer as Chief Signal Officer. It plots readings telegraphed from stations across the country on the morning of August 26, 1871.",alt:"A Signal Service weather map",credit:"U.S. Army Signal Service, 1871 (Countway Library copy via Internet Archive) · public domain",url:"https://archive.org/stream/practicaluseofme00unit/practicaluseofme00unit#page/n18/mode/1up",say:"This War Department weather map is dated Saturday, August 26, 1871. Across the outline of the United States, dots mark the stations whose readings were telegraphed in that morning, and curving lines sweep over the Great Lakes, the East and the Gulf Coast. A written synopsis and a column of figures fill the lower left, and Albert J. Myer signed it as Chief Signal Officer. Ten years later, the Signal Corps took its weather work to the Arctic."},
+{src:"../assets/archives/wx-greely.jpg",w:953,h:1200,cap:"Six survivors of the Lady Franklin Bay Expedition sit on deck aboard the relief ship USS Thetis in July 1884. Lt. Adolphus Greely is seated at right, beside Sgt. David L. Brainard.",alt:"Greely survivors aboard USS Thetis, 1884",credit:"National Archives, 111-SC-96236 · public domain",url:"https://commons.wikimedia.org/wiki/File:111-SC-96236_(21832311119).jpg",say:"Six weathered men in dark wool coats and caps pose on the deck of a ship, among coiled ropes and rigging, two seated in front and four standing behind. They are survivors of the Lady Franklin Bay Expedition, aboard the relief ship USS Thetis in July 1884. Lieutenant Adolphus Greely, in spectacles and a full beard, is seated at right, beside Sergeant David L. Brainard. The same polar program sent another Signal Corps party to Alaska."},
+{src:"../assets/archives/wx-barrow.jpg",w:755,h:505,cap:"Men stand outside the low wooden buildings of the Signal Corps station at Point Barrow, Alaska. The station was set up for the International Polar Year of 1881-83, the same program that sent Greely to Lady Franklin Bay.",alt:"Signal station at Point Barrow, Alaska",credit:"U.S. Army Signal Corps photo, National Archives; reproduced in Getting the Message Through (CMH) · public domain",url:"https://history.army.mil/Publications/Publications-Catalog/Getting-the-Message-Throug/",say:"Six men stand in a row against the plank wall of a long, low wooden building under a gray sky, with a tall pole rising above the roof behind them. This was the Signal Corps station at Point Barrow, Alaska, set up for the International Polar Year of 1881 to 1883, the same program that sent Greely to Lady Franklin Bay. Greely came home, and in time he rose to major general."},
+{src:"../assets/nara/wx-greely-card.jpg",w:929,h:1200,cap:"Adolphus W. Greely as a major general, on a printed color card kept in the papers of David L. Brainard, a member of his Arctic expedition.",alt:"A color printed card showing a bearded officer in dress uniform before a background of ice and mountains",credit:"National Archives, photo DLB-AA-50 · Brainard Collection of Arctic Exploration · public domain",url:"https://catalog.archives.gov/id/165318380",say:"This printed color card shows Adolphus W. Greely as a major general: a white-bearded officer in spectacles, in dark blue dress uniform with gold epaulets, a red sash and medals, set against snowy mountains and ice. It was kept in the papers of David L. Brainard, a member of his Arctic expedition. Greely later supervised the handover of the weather service to the Department of Agriculture. The Army's weather work went on, with new instruments."},
+{src:"../assets/archives/wx-radiosonde.jpg",w:1200,h:808,cap:"A balloon-borne ML-141-(B) radiosonde in its yellow case, addressed for return to the Signal Supply Officer at the Dayton Signal Depot. Radiosondes radioed wind, pressure, temperature and humidity readings to a receiver on the ground.",alt:"ML-141-(B) radiosonde",credit:"U.S. Air Force photo, National Museum of the U.S. Air Force · public domain",url:"https://www.nationalmuseum.af.mil/Upcoming/Photos/igphoto/2000203834/",say:"A plain yellow box, tied with string and fitted with a short pair of wires, rests on a white surface. It is an ML-141-(B) radiosonde in its case, and its label addresses it for return to the Signal Supply Officer at the Dayton Signal Depot. Carried aloft by a balloon, a radiosonde radioed wind, pressure, temperature and humidity readings to a receiver on the ground. Earlier, in France, Army weathermen had sent up balloons of their own."},
+{src:"../assets/nara/wx-gievres-1919.jpg",w:1200,h:861,cap:"The meteorological detachment of the American Expeditionary Forces at Gièvres, France, with a pilot balloon ready for release. 44th Service Company, Signal Corps, 1919.",alt:"Soldiers stand on a raised platform beside a low building, one holding up a large balloon",credit:"National Archives, photo 111-SC-158770 · public domain",url:"https://catalog.archives.gov/id/313162580",say:"Under a flag on a tall staff, soldiers in caps and leggings stand on and around a raised wooden platform beside a long, low building, and one at the top holds a large round balloon above his head. This is the meteorological detachment of the American Expeditionary Forces at Gièvres, France, the 44th Service Company, Signal Corps, in 1919, with a pilot balloon ready for release. Once a balloon was in the air, someone had to follow it."},
+{src:"../assets/nara/wx-omaha-theodolite.jpg",w:1200,h:1025,cap:"Following a pilot balloon through a theodolite at the Signal Corps station, Fort Omaha, Nebraska.",alt:"Two soldiers on a parade ground, one sighting upward through an instrument on a tripod while the other records",credit:"National Archives, photo 111-SC-67436 · public domain",url:"https://catalog.archives.gov/id/86738976",say:"On a bare parade ground under leafless trees, a soldier in a campaign hat bends to a theodolite on a tall tripod and sights upward, while a second soldier at his side holds an open record book, ready to write. The lettering beneath the picture tells us they are following a pilot balloon at the Signal Corps station at Fort Omaha, Nebraska. One watches the balloon, and the other records. In the field, a whole team shared the work."},
+{src:"../assets/nara/wx-met-operations.jpg",w:1200,h:905,cap:"Signal Corps meteorological work in the field: one soldier releases a pilot balloon while others track it, plot it and read the instrument shelter.",alt:"Soldiers beside a tent with a balloon, a tripod instrument, a plotting table and a louvered instrument shelter",credit:"National Archives, photo 111-SC-99312 · public domain",url:"https://catalog.archives.gov/id/329582069",say:"Beside a tall canvas tent, the whole routine plays out at once. One soldier writes on a pad, and another raises a white balloon beside a theodolite on its tripod. A third leans over a folding table to plot the track, and a fourth bends to the louvered instrument shelter under a sign marked Operations Office. This was Signal Corps meteorological work in the field, part of a long Army tradition of reading the sky."}
+ ]};
+</script>
+<script src="../audio/voice/index.js?v=2"></script>
+<script src="../js/museum-voice.js?v=1"></script>
+<script src="ios-audio.js?v=6"></script>
+<script src="transcript.js?v=1"></script>
+<script src="reel-player.js?v=2"></script>
+<script>if (window.addTranscript) addTranscript(window.REEL_LINES);</script>
+<script src="../js/analytics.js"></script>
+</body>
+</html>

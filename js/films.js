@@ -26,7 +26,24 @@
     'wireless': {src:'stories/wireless-film.html', title:'Off the Wire', years:'1899–2021', room:'wireless', annex:'Wireless Radio Annex', anchor:'wireless-film',
       dek:'Signal Corps radio from Fire Island to the paratrooper.'},
     'codes': {src:'stories/codes-film.html', title:'Code Makers and Code Breakers', years:'1860s–2024', room:'codes', annex:'Coding and Encryption Annex', anchor:'codes-film',
-      dek:'Keeping the Army’s messages secret, from the cipher disk to the cyber force.'}
+      dek:'Keeping the Army’s messages secret, from the cipher disk to the cyber force.'},
+    // Picture films: every picture in an annex, narrated, sources at the end (tools/gen-reels.pl)
+    'pic-civil-war': {src:'stories/reel-civil-war.html?v=2', title:'The Civil War Annex in Pictures', years:'10 pictures · 6 min', room:'civil-war', annex:'Civil War Signal Annex', anchor:'civil-war-reel',
+      dek:'Every picture in the annex, including Albert Myer’s portrait and the telegraph operators, described by a narrator.'},
+    'pic-weather': {src:'stories/reel-weather.html?v=2', title:'The Weather Annex in Pictures', years:'9 pictures · 6 min', room:'weather', annex:'Weather Annex', anchor:'weather-reel',
+      dek:'Every picture in the annex, including the 1871 weather map and the radiosonde, described by a narrator.'},
+    'pic-wired': {src:'stories/reel-wired.html?v=2', title:'The Wired Annex in Pictures', years:'16 pictures · 9 min', room:'wired', annex:'Wired Communications Annex', anchor:'wired-reel',
+      dek:'Every picture in the annex, including a field telephone station near San Juan Hill and a sandbagged switchboard in France, described by a narrator.'},
+    'pic-wireless': {src:'stories/reel-wireless.html?v=2', title:'The Wireless Radio Annex in Pictures', years:'13 pictures · 8 min', room:'wireless', annex:'Wireless Radio Annex', anchor:'wireless-reel',
+      dek:'Every picture in the annex, including Camp Vail and SINCGARS, described by a narrator.'},
+    'pic-aviation': {src:'stories/reel-aviation.html?v=2', title:'The Aviation Annex in Pictures', years:'31 pictures · 18 min', room:'aviation', annex:'Aviation Annex', anchor:'aviation-reel',
+      dek:'Every picture in the annex, including Civil War balloons and the first Army aviators, described by a narrator.'},
+    'pic-codes': {src:'stories/reel-codes.html?v=2', title:'The Codes Annex in Pictures', years:'9 pictures · 6 min', room:'codes', annex:'Coding and Encryption Annex', anchor:'codes-reel',
+      dek:'Every picture in the annex, including the code talkers and SIGSALY, described by a narrator.'},
+    'pic-satellites': {src:'stories/reel-satellites.html?v=2', title:'The Satellite Annex in Pictures', years:'8 pictures · 5 min', room:'satellites', annex:'Satellite Annex', anchor:'satellites-reel',
+      dek:'Every picture in the annex, including Project Diana and satellite terminals, described by a narrator.'},
+    'pic-desert-storm': {src:'stories/reel-desert-storm.html?v=2', title:'The Desert Storm Annex in Pictures', years:'12 pictures · 7 min', room:'desert-storm', annex:'Desert Shield & Desert Storm Annex', anchor:'desert-storm-reel',
+      dek:'Every picture in the annex, including satellite dishes in the sand and the ground-war maps, described by a narrator.'}
   };
   // Order of the weekly feature. Week 1 starts Monday 23 November 2026.
   var ROTATION = ['telegraph','lrt','aviation','greatwar','satellites','gulfwar','weather','900k','wireless','ode','codes'];
@@ -35,14 +52,22 @@
   var player = document.getElementById('fw-player'), grid = document.getElementById('film-grid');
   if (!player || !grid) return;
 
-  function weekIndex(d){
+  // From Monday 21 December 2026 (owner's choice): a picture film and an animated film take turns,
+  // picture film first. 22 weeks, then it repeats.
+  var START2 = new Date(2026, 11, 21);
+  var ROTATION2 = ['pic-civil-war','satellites','pic-weather','gulfwar','pic-wired','weather','pic-wireless','900k',
+    'pic-aviation','wireless','pic-codes','ode','pic-satellites','codes','pic-desert-storm','telegraph',
+    'pic-civil-war','lrt','pic-weather','aviation','pic-wired','greatwar'];
+
+  function filmFor(d){
     var day = new Date(d.getFullYear(), d.getMonth(), d.getDate());
-    var w = Math.floor(Math.round((day - START) / 864e5) / 7);
-    var n = ROTATION.length;
-    return ((w % n) + n) % n;
+    var list = day < START2 ? ROTATION : ROTATION2, from = day < START2 ? START : START2;
+    var w = Math.floor(Math.round((day - from) / 864e5) / 7), n = list.length;
+    return list[((w % n) + n) % n];
   }
-  var thisWeek = ROTATION[weekIndex(new Date())];
-  var nextWeek = ROTATION[(weekIndex(new Date()) + 1) % ROTATION.length];
+  var now = new Date();
+  var thisWeek = filmFor(now);
+  var nextWeek = filmFor(new Date(now.getFullYear(), now.getMonth(), now.getDate() + 7));
 
   function show(id, isWeek){
     var f = FILMS[id]; if (!f) return;

@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline' https://www.googletagmanager.com; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' data: https://fonts.gstatic.com; img-src 'self' https://sc-museum.github.io data: blob: https://*.google-analytics.com https://*.googletagmanager.com; media-src 'self' blob:; connect-src 'self' https://*.google-analytics.com https://*.analytics.google.com https://*.googletagmanager.com; object-src 'none'; base-uri 'self'; upgrade-insecure-requests">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The Civil War Annex in Pictures · Signal &amp; Cyber Corps Museum Society</title>
+<!-- film-meta: manual (written by tools/gen-reels.pl) -->
+<meta name="description" content="Every picture in The Civil War Annex of the Signal &amp; Cyber Corps Museum Society's virtual museum, as a narrated film with full source credits. Free to watch.">
+<link rel="canonical" href="https://sc-museum.github.io/stories/reel-civil-war.html">
+<meta property="og:type" content="video.other">
+<meta property="og:site_name" content="Signal &amp; Cyber Corps Museum Society">
+<meta property="og:title" content="The Civil War Annex in Pictures">
+<meta property="og:description" content="Flags, torches and the first Signal Corps. 10 pictures, narrated, with full source credits.">
+<meta property="og:url" content="https://sc-museum.github.io/stories/reel-civil-war.html">
+<meta property="og:image" content="https://sc-museum.github.io/../assets/archives/cw-myer.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<!-- /film-meta -->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700&family=Source+Sans+3:wght@400;600&family=Spectral:ital@0;1&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="reel.css?v=2">
+</head>
+<body>
+<div class="reel" id="reel" tabindex="-1">
+  <div class="screen" id="screen" role="img" aria-label="The Civil War Annex in pictures: 10 pictures with narration and a credits roll"></div>
+  <div class="lower" id="lower" aria-live="polite"><p class="cap" id="cap"></p><p class="credit" id="credit"></p></div>
+  <div class="roll" id="roll" hidden><div class="roll-in" id="rollIn"></div></div>
+  <button type="button" class="big-play" id="bigPlay" aria-label="Play the film"><span>▶</span><b>Play the film</b><i>10 pictures · narrated · sources at the end</i></button>
+  <div class="bar" id="bar">
+    <button type="button" id="bPlay" aria-label="Play">▶</button>
+    <button type="button" id="bPrev" aria-label="Previous picture">⏮</button>
+    <button type="button" id="bNext" aria-label="Next picture">⏭</button>
+    <div class="prog" id="prog" aria-hidden="true"><i id="progFill"></i></div>
+    <span class="count" id="count"></span>
+    <button type="button" id="bVoice" aria-pressed="true" title="Narration">Narration</button>
+    <button type="button" id="bMusic" aria-pressed="true" title="Music">Music</button>
+    <button type="button" id="bCc" aria-pressed="true" title="Captions">CC</button>
+    <button type="button" id="bLoop" aria-pressed="false" title="Play again and again (for the auditorium screen)">Loop</button>
+    <button type="button" id="bFull" aria-label="Full screen">⛶</button>
+  </div>
+</div>
+<p class="audnote" id="audnote">Turn your sound on and press Play. The narrator describes every picture, and the room’s captions appear on screen (CC). The sources roll at the end.</p>
+<script>
+if (window.top === window) document.documentElement.classList.add("top");
+window.REEL = {
+ key: "civil-war", room: "civil-war", title: "The Civil War Annex", sub: "Flags, torches and the first Signal Corps", intro: "Welcome to the Civil War Signal Annex. Flags by day, torches by night, and wires to Washington: this is how Signal officers and telegraph operators made sure the message got through. Let us begin with a look at the room itself.", outro: "From one Army doctor's flags to thousands of miles of wire, the Signal officers and telegraph operators of the Civil War made sure the message got through. Visit the Civil War Signal Annex in the virtual museum to try the flag drill, the torch drill and the telegraph key yourself; the sources follow.",
+ shots: [
+{src:"../assets/renders/civil-war.jpg",w:1600,h:900,cap:"The Civil War Annex, as it could look in the new museum: a brick-walled gallery of Civil War signal photographs, with a timber signal tower and wig-wag flags.",alt:"Concept drawing of The Civil War Annex in the planned museum",credit:"Concept drawing made for the virtual museum in the style of the architect's renderings; not part of the architect's design",url:"",say:"This is a drawing of how the Civil War Annex could look in the new museum. Brick and dark timber frame a pale gallery. On the left rises a tall wooden signal tower, and on the right stand two flags, one white with a red square, one red with a white square. Black-and-white photographs hang beneath a banner that reads Flags by day, torches by night. It all began with one Army doctor."},
+{src:"../assets/archives/cw-myer.jpg",w:945,h:1200,cap:"This studio portrait of Albert J. Myer, the Army surgeon who devised wigwag flag signaling and became the first Chief Signal Officer, shows him in uniform.",alt:"Albert J. Myer",credit:"Library of Congress, Brady-Handy Collection, LC-BH826-419 · public domain",url:"https://hdl.loc.gov/loc.pnp/cwpbh.03618",say:"Here is that doctor, Albert J. Myer. He is turned to one side, with a full beard and swept-back hair, in a dark double-breasted uniform coat and a bow tie. Serving as an Army surgeon in Texas in 1856, he proposed a system of flag signals he called wigwag. In 1860 he became the Army's first signal officer, and for a time its only one. His flags would soon stand on the high ground at Gettysburg."},
+{src:"../assets/archives/cw-warren.jpg",w:654,h:404,cap:"An engraving shows Brig. Gen. Gouverneur K. Warren at the Signal Corps station on Little Round Top at Gettysburg, July 2, 1863. A flagman stands behind him.",alt:"Warren at the Little Round Top signal station",credit:"Battles and Leaders of the Civil War, vol. 3; reproduced in Getting the Message Through (CMH) · public domain",url:"https://history.army.mil/Publications/Publications-Catalog/Getting-the-Message-Throug/",say:"In this engraving, an officer in a broad hat stands on a rocky summit, field glasses raised to his eyes, a sword at his side. Behind him two soldiers stand by a tall signal flag, and another man crouches beside a great boulder. This is Brigadier General Gouverneur K. Warren at the signal station on Little Round Top, Gettysburg, on July 2, 1863. Before Gettysburg, at Antietam, another hilltop kept watch."},
+{src:"../assets/nara/cw-elk-mountain.jpg",w:1200,h:930,cap:"The Signal Corps station on Elk Mountain, above the Antietam battlefield in Maryland.",alt:"Men stand on a platform of stacked logs among trees, with a signal flag on a staff",credit:"National Archives, photo 111-B-7209 · Mathew Brady collection · public domain",url:"https://catalog.archives.gov/id/530481",say:"Three men perch on a platform of stacked logs above thick brush and young trees. Two sit near the edge, and the third stands beside a tall staff with a small flag. This was the Signal Corps station on Elk Mountain, above the Antietam battlefield in Maryland. One message credited to this station warned General Burnside to look well to his left, because the enemy was moving a strong force that way. Later, signal stations climbed far higher."},
+{src:"../assets/nara/cw-cobbs-hill-tower.jpg",w:1010,h:1200,cap:"The signal tower on Cobb’s Hill, on the Appomattox River in Virginia. The National Archives credits the photograph to Alexander Gardner.",alt:"A tall open timber tower of many braced levels standing on flat ground",credit:"National Archives, photo 111-ST-1 · photograph by Alexander Gardner · public domain",url:"https://catalog.archives.gov/id/542849220",say:"Here the log platform has become a tower. Open timber legs, braced with crossed beams, rise level after level, with ladders climbing inside to a small lookout at the very top, where tiny figures stand. People at its foot look small beside it. This is the signal tower on Cobb's Hill, on the Appomattox River in Virginia, in a photograph the National Archives credits to Alexander Gardner. Every hill and tower needed trained men to work it."},
+{src:"../assets/nara/cw-camp-of-instruction.jpg",w:1200,h:684,cap:"Signal Corps officers at the camp of instruction, with their signal flags.",alt:"A large group of officers in dark uniforms seated and standing on a field, holding flags on staffs",credit:"National Archives, photo 111-B-5743 · Mathew Brady collection · public domain",url:"https://catalog.archives.gov/id/529831",say:"A large group of officers in dark uniforms and caps gathers on an open field, some standing in a row, others seated or reclining in front. Several hold signal flags on long staffs, and one dark flag stands out against the sky. These are Signal Corps officers at the camp of instruction. Signalmen were chosen by examination, and officers were tested in subjects that included reading, arithmetic, chemistry and surveying. Yet some of the war's most famous messages traveled by wire."},
+{src:"../assets/archives/cw-sherman.jpg",w:753,h:1200,cap:"Sherman's December 22, 1864 telegram, marked as sent by telegraph from Fort Monroe, presents Savannah to President Lincoln as a Christmas gift.",alt:"Sherman's Savannah telegram to Lincoln, 1864",credit:"National Archives, NAID 301637 · public domain",url:"https://commons.wikimedia.org/wiki/File:Telegram_from_General_William_T._Sherman_to_President_Abraham_Lincoln_announcing_the_surrender_of_Savannah,_Georgia..._-_NARA_-_301637.jpg",say:"A handwritten page on lined paper, headed Headquarters, Military Division of the Mississippi, is marked at the top as sent by telegraph from Fort Monroe. Dated Savannah, December 22, 1864, it is addressed to President Lincoln. In it Sherman presents the city of Savannah as a Christmas gift, listing heavy guns, ammunition and bales of cotton. Lincoln read such lightning messages in the War Department telegraph office. The men who sent them were civilians."},
+{src:"../assets/archives/cw-operators.jpg",w:1200,h:938,cap:"U.S. Military Telegraph operators, most of them in civilian clothes, sit in front of their tents at the Army of the Potomac's headquarters in July 1863.",alt:"Military telegraph operators, Army of the Potomac, 1863",credit:"National Archives, NAID 530480 · public domain",url:"https://commons.wikimedia.org/wiki/File:US_Military_Telegraph_Operators,_Headquarters,_Army_of_the_Potomac._July_1863._-_NARA_-_530480.jpg",say:"Eight men gather in front of canvas tents beside a leafy tree. Most wear civilian coats and hats, straw boaters and broad-brimmed hats among them. One sits with his back to us, and another lies stretched out on the grass. They are United States Military Telegraph operators at the Army of the Potomac's headquarters in July 1863. Only their supervisors held military commissions. The Signal Corps, meanwhile, tried a telegraph of its own."},
+{src:"../assets/archives/cw-beardslee.jpg",w:754,h:874,cap:"A Beardslee field telegraph in its wooden chest. Turning a crank generated the current, so it needed no batteries, and a dial pointed to letters; the outfit weighed about 100 pounds.",alt:"Beardslee magneto-electric telegraph",credit:"U.S. Army Signal Corps Museum; reproduced in Getting the Message Through (CMH) · public domain",url:"https://history.army.mil/Publications/Publications-Catalog/Getting-the-Message-Throug/",say:"A wooden chest stands open. On its top deck sits a round metal dial ringed with letters, beside a row of small terminals, and a panel below opens onto gears. This is a Beardslee field telegraph. Turning a crank generated the current, so it needed no batteries, and the dial pointed to letters. The outfit weighed about 100 pounds, yet reached only about 5 to 8 miles. In the field, the wire had to follow the army."},
+{src:"../assets/nara/cw-telegraph-wilcox.jpg",w:1200,h:1169,cap:"A U.S. Military Telegraph station at Wilcox’s Landing.",alt:"Men sit under a canvas fly pitched beside a wagon in rough ground, with a small table between them",credit:"National Archives, photo 111-B-7207 · Mathew Brady collection · public domain",url:"https://catalog.archives.gov/id/530479",say:"Under a canvas fly propped on wooden poles, a bearded man in a light shirt sits beside a wooden box, with other men resting on the ground around him. A soldier in a short jacket stands at the left beside a horse, and a man in a broad hat sits up on a wagon at the right. This is a United States Military Telegraph station at Wilcox's Landing, one small post on a network that grew to about 15,000 miles of line."}
+ ]};
+</script>
+<script src="../audio/voice/index.js?v=2"></script>
+<script src="../js/museum-voice.js?v=1"></script>
+<script src="ios-audio.js?v=6"></script>
+<script src="transcript.js?v=1"></script>
+<script src="reel-player.js?v=2"></script>
+<script>if (window.addTranscript) addTranscript(window.REEL_LINES);</script>
+<script src="../js/analytics.js"></script>
+</body>
+</html>

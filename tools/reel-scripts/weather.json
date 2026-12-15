@@ -1,0 +1,42 @@
+{
+  "intro": "From 1870 to 1891 the Signal Corps was the nation's weather service, and it kept working on Army weather long after. This film follows the soldiers who read the sky, from weather maps drawn from telegraphed reports to balloons tracked across the clouds. We begin with how the Weather Annex could look in the new museum.",
+  "shots": [
+    {
+      "src": "assets/renders/weather.jpg",
+      "say": "This drawing shows how the Weather Annex could look in the new museum. A banner reads The Weather Annex, the nation's weather service, 1870 to 1891. Beneath it hang a color portrait of a bearded officer and photographs of soldiers with weather balloons, while a theodolite on a tripod and a white louvered instrument shelter stand on the floor near a glass wall. It all began with the telegraph and a map."
+    },
+    {
+      "src": "assets/archives/wx-map.jpg",
+      "say": "This War Department weather map is dated Saturday, August 26, 1871. Across the outline of the United States, dots mark the stations whose readings were telegraphed in that morning, and curving lines sweep over the Great Lakes, the East and the Gulf Coast. A written synopsis and a column of figures fill the lower left, and Albert J. Myer signed it as Chief Signal Officer. Ten years later, the Signal Corps took its weather work to the Arctic."
+    },
+    {
+      "src": "assets/archives/wx-greely.jpg",
+      "say": "Six weathered men in dark wool coats and caps pose on the deck of a ship, among coiled ropes and rigging, two seated in front and four standing behind. They are survivors of the Lady Franklin Bay Expedition, aboard the relief ship USS Thetis in July 1884. Lieutenant Adolphus Greely, in spectacles and a full beard, is seated at right, beside Sergeant David L. Brainard. The same polar program sent another Signal Corps party to Alaska."
+    },
+    {
+      "src": "assets/archives/wx-barrow.jpg",
+      "say": "Six men stand in a row against the plank wall of a long, low wooden building under a gray sky, with a tall pole rising above the roof behind them. This was the Signal Corps station at Point Barrow, Alaska, set up for the International Polar Year of 1881 to 1883, the same program that sent Greely to Lady Franklin Bay. Greely came home, and in time he rose to major general."
+    },
+    {
+      "src": "assets/nara/wx-greely-card.jpg",
+      "say": "This printed color card shows Adolphus W. Greely as a major general: a white-bearded officer in spectacles, in dark blue dress uniform with gold epaulets, a red sash and medals, set against snowy mountains and ice. It was kept in the papers of David L. Brainard, a member of his Arctic expedition. Greely later supervised the handover of the weather service to the Department of Agriculture. The Army's weather work went on, with new instruments."
+    },
+    {
+      "src": "assets/archives/wx-radiosonde.jpg",
+      "say": "A plain yellow box, tied with string and fitted with a short pair of wires, rests on a white surface. It is an ML-141-(B) radiosonde in its case, and its label addresses it for return to the Signal Supply Officer at the Dayton Signal Depot. Carried aloft by a balloon, a radiosonde radioed wind, pressure, temperature and humidity readings to a receiver on the ground. Earlier, in France, Army weathermen had sent up balloons of their own."
+    },
+    {
+      "src": "assets/nara/wx-gievres-1919.jpg",
+      "say": "Under a flag on a tall staff, soldiers in caps and leggings stand on and around a raised wooden platform beside a long, low building, and one at the top holds a large round balloon above his head. This is the meteorological detachment of the American Expeditionary Forces at Gièvres, France, the 44th Service Company, Signal Corps, in 1919, with a pilot balloon ready for release. Once a balloon was in the air, someone had to follow it."
+    },
+    {
+      "src": "assets/nara/wx-omaha-theodolite.jpg",
+      "say": "On a bare parade ground under leafless trees, a soldier in a campaign hat bends to a theodolite on a tall tripod and sights upward, while a second soldier at his side holds an open record book, ready to write. The lettering beneath the picture tells us they are following a pilot balloon at the Signal Corps station at Fort Omaha, Nebraska. One watches the balloon, and the other records. In the field, a whole team shared the work."
+    },
+    {
+      "src": "assets/nara/wx-met-operations.jpg",
+      "say": "Beside a tall canvas tent, the whole routine plays out at once. One soldier writes on a pad, and another raises a white balloon beside a theodolite on its tripod. A third leans over a folding table to plot the track, and a fourth bends to the louvered instrument shelter under a sign marked Operations Office. This was Signal Corps meteorological work in the field, part of a long Army tradition of reading the sky."
+    }
+  ],
+  "outro": "From weather maps drawn from telegraphed reports to balloons tracked across the sky, Signal Corps soldiers read the weather for the Army and the nation, and the forecast on your phone traces back to Army signalmen taking observations in 1870. Visit the Weather Annex in the virtual museum to explore these pictures and try reading a weather map yourself. The sources for this film follow."
+}

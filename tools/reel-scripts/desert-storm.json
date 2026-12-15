@@ -1,0 +1,54 @@
+{
+  "intro": "Welcome to the Desert Shield and Desert Storm Annex, The Network in the Sand. When the first Americans reached Saudi Arabia in August 1990, the United States military had just two leased telephone circuits there. Seven months later, Signal Soldiers were running the largest automatic switched voice and message network in the history of the Army, and we begin with the room that tells their story.",
+  "shots": [
+    {
+      "src": "assets/renders/desert-storm.jpg",
+      "say": "This is a drawing of how the annex could look in the new museum. Beneath a dark sign reading The Network in the Sand, three large campaign maps hang on a pale wall. In front, on a circle of sand-colored floor, stand simple shapes of a tent, a shelter and a satellite dish. Those were the building blocks of the network, and the satellites came first."
+    },
+    {
+      "src": "assets/archives/ds-dish.jpg",
+      "say": "A huge dish, painted in desert camouflage of tan, brown and black, faces the camera in front of a tall wall of vertical columns. Below it, camouflaged trucks carry communications shelters, and at the far left a figure in a wide-brimmed hat stands by an orange water cooler. This was Saudi Arabia on January 23, 1991. Military satellite terminals grew from seven to 128 at their peak, carrying about half of the theater's communications. Inside the shelters, specialists kept the signals flowing."
+    },
+    {
+      "src": "assets/archives/ds-specialist.jpg",
+      "say": "Inside a cramped shelter, a soldier in a tan T-shirt and desert camouflage trousers sits among tall racks of dials, switches and meters. Bundles of cable hang all around as he works on a panel with both hands, and an open manual lies on the floor at his feet. This communications specialist was at work in Saudi Arabia on January 23, 1991. By the ground war, fifteen voice and five message switches served more than ninety locations. Paper still mattered, too."
+    },
+    {
+      "src": "assets/archives/ds-fax.jpg",
+      "say": "In a field shelter framed by sloping poles, a soldier in a T-shirt, glasses and desert camouflage trousers stands at a table, reading a sheet of paper. On the table sits a boxy tactical facsimile machine. During the Gulf War, the fax carried overlays and orders down to units. Much of the network's traffic, in turn, went by way of the sky."
+    },
+    {
+      "src": "assets/nara/ds-uplink.jpg",
+      "say": "A tan satellite dish on a trailer tilts toward a pale sky, its feed horn reaching outward. Beside it, camouflage netting is heaped over a vehicle, and small red signs warn of danger. Low rocky hills rise in the distance. This uplink station stood in the Saudi desert during Operation Desert Shield. Because military satellites were scarce, the Army also leased circuits on commercial satellites. Then, in secret, the whole network had to move west."
+    },
+    {
+      "src": "assets/annex/desert-storm-cmh-map11.jpg",
+      "say": "This Army map covers northeastern Saudi Arabia and Kuwait from January 17 to February 17, 1991, with the Persian Gulf on the right. Large blue ovals near the coast mark where XVIII Airborne Corps and VII Corps assembled. Blue arrows run west and north along the supply routes to new forward areas along the Iraqi border. XVIII Airborne Corps moved over 500 miles, to Rafha, and each signal brigade had to rebuild its network at the far end."
+    },
+    {
+      "src": "assets/annex/desert-storm-cmh-map12.jpg",
+      "say": "Now the map reaches north into Iraq. Along the Saudi border, small boxed symbols mark each division, with XVIII Airborne Corps at the far west near Rafha, VII Corps in the center, and other coalition commands toward the coast of Kuwait. This is where each corps and division stood on February 23, 1991, the eve of the ground war. The next day, the boxes began to move."
+    },
+    {
+      "src": "assets/annex/desert-storm-cmh-map13.jpg",
+      "say": "February 24, 1991, the first day of the ground war. On the left, units of XVIII Airborne Corps have pushed deep into Iraq around As Salman, and a thick blue arrow points north toward the Euphrates. Along the border, VII Corps begins its move north. As it attacked, the 3d Armored Division planned to drop off a Mobile Subscriber Equipment node center every 30 to 35 kilometers. The pace only quickened."
+    },
+    {
+      "src": "assets/annex/desert-storm-cmh-map14.jpg",
+      "say": "February 25, the second day. The symbols in the west now spread across southern Iraq, and in the center VII Corps units have pushed farther north. Near the coast, coalition forces press toward Kuwait City, shown in black beside the Persian Gulf. When the attack outran the node centers, satellites carried the load, and single-channel satellite radio was often the only long-distance link. By the third day, the arrows began to turn."
+    },
+    {
+      "src": "assets/annex/desert-storm-cmh-map15.jpg",
+      "say": "February 26, the third day. In the center, VII Corps symbols have swung east toward Kuwait, as zigzag blue arrows mark movement in the west and up toward An Nasiriyah. Along the coast, unit symbols gather around Kuwait City. In this fight the new SINCGARS radio had its first war, failing about once in 7,000 hours, against 200 to 300 hours for the radio it replaced. One more day would change everything."
+    },
+    {
+      "src": "assets/annex/desert-storm-cmh-map16.jpg",
+      "say": "February 27, the fourth day. A column of VII Corps symbols now runs north to south just west of Kuwait, and coalition units crowd around Kuwait City on the coast. This was the day Kuwait City was liberated. The cease-fire took effect at eight the next morning, one hundred hours after the ground war began. Through all of it, the network had to keep pace."
+    },
+    {
+      "src": "assets/archives/ds-mse.jpg",
+      "say": "Under a sky dark with smoke, tall antenna masts rise from boxy shelters on vehicles in the open desert. Small tents and trucks dot the pale sand, and clouds of black and white smoke roll along the horizon. This is Mobile Subscriber Equipment during Operation Desert Storm, a mobile, cellular-style telephone network for corps and division commanders. It had its first war in the desert, and it held up. The network in the sand was complete."
+    }
+  ],
+  "outro": "From two leased telephone circuits to satellites, switches and a network that moved with the attack, Signal Soldiers kept commanders connected through Desert Shield and Desert Storm. Visit the Desert Storm Annex in the virtual museum to explore the maps, the photographs and the voices of those who served; the sources for this film follow."
+}

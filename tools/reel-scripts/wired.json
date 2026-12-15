@@ -1,0 +1,70 @@
+{
+  "intro": "Telegraph, telephone, field wire and cable: these were the lines the Signal Corps strung behind every army. This film follows the wiremen and linemen who laid them and went back out to mend them, from horse-drawn wagons in 1861 to the roads of France in 1944. We begin with how the Wired Annex could look in the new museum.",
+  "shots": [
+    {
+      "src": "assets/renders/wired.jpg",
+      "say": "This is a drawing of how the Wired Communications Annex could look in the new museum. A wooden telegraph pole stands at the left with insulators on its crossarms, a large cable reel rests on the floor, and two display cases hold field telephones. On the wall hang photographs of a lineman on a pole, women at a switchboard and a soldier at a sandbagged switchboard. The story begins with horses and wagons."
+    },
+    {
+      "src": "assets/archives/wd-train.jpg",
+      "say": "In this period drawing, two men run across an open hillside carrying a reel of wire on a frame between them, paying out line as they go. Others raise the wire on light poles, while mounted men lead a covered wagon that carries the instruments. In August 1861 Albert Myer was authorized a flying telegraph train, with five miles of wire in two wagons. Decades later, wire went to war in Cuba."
+    },
+    {
+      "src": "assets/archives/wd-sanjuan.jpg",
+      "say": "Beneath a tall tree, a row of mounted men in broad-brimmed hats gathers in a grassy clearing. At the right, beside a canvas tent, a soldier in suspenders stands by a post fitted with equipment, and another man sits close by. This tent served as a Signal Corps field telephone station near San Juan Hill, Cuba, in 1898. Signalmen there carried coils of wire on their backs or on pack mules. Soon the wires would reach the far north."
+    },
+    {
+      "src": "assets/archives/wd-gibbon.jpg",
+      "say": "Snow covers the ground and frost coats a tall tree at Fort Gibbon, Alaska. High on a leaning telegraph pole, a lineman in heavy winter clothing works on the wire, while two men watch from below, beside a small shed and a stack of cut logs. Fort Gibbon was one of the posts on the Army's Washington-Alaska Military Cable and Telegraph System. Lines like this one were run from a plain wooden headquarters."
+    },
+    {
+      "src": "assets/nara/wd-wamcats-hq.jpg",
+      "say": "This two-story wooden building on an unpaved street was the headquarters of the First Section of the Washington-Alaska Military Cable and Telegraph System. A small sign beside an upper window names it, and a bare telegraph pole stands at the corner. For this system, Lieutenant Billy Mitchell surveyed and built the Eagle-to-Valdez line, about 420 miles, traveling more than 2,000 miles by dog sled. A later map shows how far the lines reached."
+    },
+    {
+      "src": "assets/nara/wd-alaska-map-1930.jpg",
+      "say": "This map of 1930 shows the Signal Corps' Alaska Communication System and its connecting lines. Alaska fills the center, with Siberia at the upper left and the Dominion of Canada to the east. Circles mark stations from Point Barrow on the Arctic coast to Nome, Fairbanks and Anchorage, then down the coast through Juneau and Ketchikan to Seattle. Long before this map was drawn, Signal Corps wire had gone to war in France."
+    },
+    {
+      "src": "assets/archives/wd-325th.jpg",
+      "say": "Shattered trees stand over torn ground in France, 1918. Soldiers in steel helmets move along a trench path, wires run on short stakes beside them, and a small cart sits on a narrow track. These are men of the 325th Field Signal Battalion, the Black signal unit of the 92nd Division, running telephone wire through no man's land. The Army used twenty thousand miles of outpost wire a month. Behind the lines, the wire climbed into the villages."
+    },
+    {
+      "src": "assets/annex/wire-lineman-prauthoy-1919.jpg",
+      "say": "On a quiet village street, a Signal Corps lineman clings high on a pole crowded with crossarms and insulators, his legs braced against the wood. Below him, soldiers and townspeople lean against a stone wall and look up. The wires run into the telephone and telegraph office of Company B, 307th Field Signal Battalion, 82nd Division, at Prauthoy, France, in January 1919. Lines like these ended at switchboards, and at the women who ran them."
+    },
+    {
+      "src": "assets/annex/wire-operators-toul-1919.jpg",
+      "say": "Women in dark uniforms sit in a row at a long switchboard, their hands among the cords, while one woman stands behind them and another speaks into a telephone at a side desk. These are Signal Corps telephone operators at Toul, France, in January 1919. The record names Rose Langelier, Melanie Van Gastel, Louisette Gavid, Marie Lemaire and Eglantine Moussu. A generation later, the wire pushed north through the wilderness."
+    },
+    {
+      "src": "assets/archives/wd-alaskahwy.jpg",
+      "say": "Tall, thin trees crowd a burned-over forest, and fallen trunks lie tangled across the wires of the Alaska Highway telephone line. A few men stand among the logs at the break. Civilian crews and the 843d Signal Service Battalion built this open-wire line in fifteen months, in 1942 and 1943, using 95,000 poles and 14,000 miles of wire. Across the Atlantic, other crews were stringing wire behind the armies in France."
+    },
+    {
+      "src": "assets/archives/wd-france1944.jpg",
+      "say": "Two soldiers in steel helmets, rifles slung over their shoulders, face each other at a wooden pole beside a rail line in France. Each grips the wire as they tie it to the pole, after taking up the sag in the line, on July 25, 1944. In the pursuit across France the armies used nearly three thousand miles of wire a day. At the end of every line waited a field telephone."
+    },
+    {
+      "src": "assets/annex/wire-field-telephones.jpg",
+      "say": "Three field telephones sit side by side, two in leather cases with shoulder straps and one in a boxy case, each with its handset laid out in front and small batteries nearby. From left to right they are the EE-8, the EE-5 and the EE-4-A. The EE-8 weighed about ten pounds and was standardized in 1932, becoming one of the tools of World War II. Its forerunners had served in France in the first war."
+    },
+    {
+      "src": "assets/annex/wire-linemen-menil-la-tour-1918.jpg",
+      "say": "A lineman climbs high on a tall pole, his hands at the insulators among a web of wires. At its foot another soldier in a long coat works with a coil of wire, while a wagon and a motorcar wait on the road behind. The Archives records these men as the Second Field Service Signal Battalion, stringing telephone wire to the front at Ménil-la-Tour, France, in February 1918. Fifteen years later, trucks carried the reels."
+    },
+    {
+      "src": "assets/nara/wd-wire-truck-1933.jpg",
+      "say": "We look into the open back of a canvas-covered Army truck parked at a curb beneath bare trees. Inside, two large drums of wire sit in a metal frame. This wire-laying truck belonged to the 17th Field Artillery of Fort Bragg, North Carolina, and was photographed with its RL-26 wire reels in Washington, D.C., in January 1933. Eleven years later, wire like this was feeding switchboards dug into French soil."
+    },
+    {
+      "src": "assets/nara/wd-switchboard-france-1944.jpg",
+      "say": "Inside a shelter walled with sandbags and roofed with leafy branches, a soldier sits on a metal box at a field switchboard, reaching for its cords, his helmet set on the floor beside him. Another soldier stands watching at the right. This switchboard served the headquarters of the Advance Section, Communications Zone, in France on June 19, 1944. Weeks later, a reporter came to hear from the men who built these lines."
+    },
+    {
+      "src": "assets/nara/wd-dunbar-interview-1944.jpg",
+      "say": "Under a tree hung with drying laundry, helmeted soldiers crowd close around a small group kneeling in the grass. At the center, a man in a dark cap writes on a pad as they talk. Rudolph Dunbar of the Associated Negro Press interviewed these African American soldiers of a Signal construction battalion in France on July 13, 1944, so that families at home could read about their work, their health and their spirits. Their story is every lineman's story."
+    }
+  ],
+  "outro": "From a horse-drawn telegraph train to more than 900,000 miles of field wire, the Signal Corps' wiremen and linemen made sure that one voice could find another. Visit the Wired Communications Annex in the virtual museum to see these pictures up close and read their stories. The sources for this film follow."
+}

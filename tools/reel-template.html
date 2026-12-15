@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline' https://www.googletagmanager.com; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' data: https://fonts.gstatic.com; img-src 'self' https://sc-museum.github.io data: blob: https://*.google-analytics.com https://*.googletagmanager.com; media-src 'self' blob:; connect-src 'self' https://*.google-analytics.com https://*.analytics.google.com https://*.googletagmanager.com; object-src 'none'; base-uri 'self'; upgrade-insecure-requests">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{{TITLE}} in Pictures · Signal &amp; Cyber Corps Museum Society</title>
+<!-- film-meta: manual (written by tools/gen-reels.pl) -->
+<meta name="description" content="Every picture in {{TITLE}} of the Signal &amp; Cyber Corps Museum Society's virtual museum, as a narrated film with full source credits. Free to watch.">
+<link rel="canonical" href="https://sc-museum.github.io/stories/reel-{{KEY}}.html">
+<meta property="og:type" content="video.other">
+<meta property="og:site_name" content="Signal &amp; Cyber Corps Museum Society">
+<meta property="og:title" content="{{TITLE}} in Pictures">
+<meta property="og:description" content="{{SUB}}. {{N}} pictures, narrated, with full source credits.">
+<meta property="og:url" content="https://sc-museum.github.io/stories/reel-{{KEY}}.html">
+<meta property="og:image" content="https://sc-museum.github.io/{{POSTER}}">
+<meta name="twitter:card" content="summary_large_image">
+<!-- /film-meta -->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700&family=Source+Sans+3:wght@400;600&family=Spectral:ital@0;1&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="reel.css?v=2">
+</head>
+<body>
+<div class="reel" id="reel" tabindex="-1">
+  <div class="screen" id="screen" role="img" aria-label="{{TITLE}} in pictures: {{N}} pictures with narration and a credits roll"></div>
+  <div class="lower" id="lower" aria-live="polite"><p class="cap" id="cap"></p><p class="credit" id="credit"></p></div>
+  <div class="roll" id="roll" hidden><div class="roll-in" id="rollIn"></div></div>
+  <button type="button" class="big-play" id="bigPlay" aria-label="Play the film"><span>▶</span><b>Play the film</b><i>{{N}} pictures · narrated · sources at the end</i></button>
+  <div class="bar" id="bar">
+    <button type="button" id="bPlay" aria-label="Play">▶</button>
+    <button type="button" id="bPrev" aria-label="Previous picture">⏮</button>
+    <button type="button" id="bNext" aria-label="Next picture">⏭</button>
+    <div class="prog" id="prog" aria-hidden="true"><i id="progFill"></i></div>
+    <span class="count" id="count"></span>
+    <button type="button" id="bVoice" aria-pressed="true" title="Narration">Narration</button>
+    <button type="button" id="bMusic" aria-pressed="true" title="Music">Music</button>
+    <button type="button" id="bCc" aria-pressed="true" title="Captions">CC</button>
+    <button type="button" id="bLoop" aria-pressed="false" title="Play again and again (for the auditorium screen)">Loop</button>
+    <button type="button" id="bFull" aria-label="Full screen">⛶</button>
+  </div>
+</div>
+<p class="audnote" id="audnote">Turn your sound on and press Play. The narrator describes every picture, and the room’s captions appear on screen (CC). The sources roll at the end.</p>
+<script>
+if (window.top === window) document.documentElement.classList.add("top");
+window.REEL = {
+ key: "{{KEY}}", room: "{{ROOM}}", title: {{TITLEJS}}, sub: {{SUBJS}}, intro: {{INTROJS}}, outro: {{OUTROJS}},
+ shots: [
+{{SHOTS}}
+ ]};
+</script>
+<script src="../audio/voice/index.js?v=2"></script>
+<script src="../js/museum-voice.js?v=1"></script>
+<script src="ios-audio.js?v=6"></script>
+<script src="transcript.js?v=1"></script>
+<script src="reel-player.js?v=2"></script>
+<script>if (window.addTranscript) addTranscript(window.REEL_LINES);</script>
+<script src="../js/analytics.js"></script>
+</body>
+</html>

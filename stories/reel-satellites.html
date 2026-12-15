@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline' https://www.googletagmanager.com; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' data: https://fonts.gstatic.com; img-src 'self' https://sc-museum.github.io data: blob: https://*.google-analytics.com https://*.googletagmanager.com; media-src 'self' blob:; connect-src 'self' https://*.google-analytics.com https://*.analytics.google.com https://*.googletagmanager.com; object-src 'none'; base-uri 'self'; upgrade-insecure-requests">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The Satellite Annex in Pictures · Signal &amp; Cyber Corps Museum Society</title>
+<!-- film-meta: manual (written by tools/gen-reels.pl) -->
+<meta name="description" content="Every picture in The Satellite Annex of the Signal &amp; Cyber Corps Museum Society's virtual museum, as a narrated film with full source credits. Free to watch.">
+<link rel="canonical" href="https://sc-museum.github.io/stories/reel-satellites.html">
+<meta property="og:type" content="video.other">
+<meta property="og:site_name" content="Signal &amp; Cyber Corps Museum Society">
+<meta property="og:title" content="The Satellite Annex in Pictures">
+<meta property="og:description" content="The Signal Corps in space. 8 pictures, narrated, with full source credits.">
+<meta property="og:url" content="https://sc-museum.github.io/stories/reel-satellites.html">
+<meta property="og:image" content="https://sc-museum.github.io/../assets/archives/sat-diana.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<!-- /film-meta -->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700&family=Source+Sans+3:wght@400;600&family=Spectral:ital@0;1&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="reel.css?v=2">
+</head>
+<body>
+<div class="reel" id="reel" tabindex="-1">
+  <div class="screen" id="screen" role="img" aria-label="The Satellite Annex in pictures: 8 pictures with narration and a credits roll"></div>
+  <div class="lower" id="lower" aria-live="polite"><p class="cap" id="cap"></p><p class="credit" id="credit"></p></div>
+  <div class="roll" id="roll" hidden><div class="roll-in" id="rollIn"></div></div>
+  <button type="button" class="big-play" id="bigPlay" aria-label="Play the film"><span>▶</span><b>Play the film</b><i>8 pictures · narrated · sources at the end</i></button>
+  <div class="bar" id="bar">
+    <button type="button" id="bPlay" aria-label="Play">▶</button>
+    <button type="button" id="bPrev" aria-label="Previous picture">⏮</button>
+    <button type="button" id="bNext" aria-label="Next picture">⏭</button>
+    <div class="prog" id="prog" aria-hidden="true"><i id="progFill"></i></div>
+    <span class="count" id="count"></span>
+    <button type="button" id="bVoice" aria-pressed="true" title="Narration">Narration</button>
+    <button type="button" id="bMusic" aria-pressed="true" title="Music">Music</button>
+    <button type="button" id="bCc" aria-pressed="true" title="Captions">CC</button>
+    <button type="button" id="bLoop" aria-pressed="false" title="Play again and again (for the auditorium screen)">Loop</button>
+    <button type="button" id="bFull" aria-label="Full screen">⛶</button>
+  </div>
+</div>
+<p class="audnote" id="audnote">Turn your sound on and press Play. The narrator describes every picture, and the room’s captions appear on screen (CC). The sources roll at the end.</p>
+<script>
+if (window.top === window) document.documentElement.classList.add("top");
+window.REEL = {
+ key: "satellites", room: "satellites", title: "The Satellite Annex", sub: "The Signal Corps in space", intro: "From a radar echo off the Moon to Soldiers training on satellite systems at Fort Gordon, this is how the Signal Corps took communications into space. Our journey begins in a room that does not yet exist.", outro: "In a little over half a century, the Signal Corps went from bouncing radar off the Moon to training the soldiers who run satellite networks at Fort Gordon. Visit the Satellite Annex in the virtual museum to see these pictures and read the full story; the sources follow.",
+ shots: [
+{src:"../assets/renders/satellites.jpg",w:1600,h:900,cap:"The Satellite Annex, as it could look in the new museum: a gallery of satellite photographs beside a glass wall, with a ground-terminal dish and a satellite hanging overhead.",alt:"Concept drawing of The Satellite Annex in the planned museum",credit:"Concept drawing made for the virtual museum in the style of the architect's renderings; not part of the architect's design",url:"",say:"This is a drawing of how the Satellite Annex could look in the new museum. Beneath a black sign bearing its name, framed photographs hang on a pale wall: a soldier at a console, two great white dishes, soldiers beside a truck-mounted dish. A ground-terminal dish stands by the glass wall, and a satellite hangs overhead. The story those pictures tell began in 1946, with an antenna aimed at the Moon."},
+{src:"../assets/archives/sat-diana.jpg",w:416,h:621,cap:"Project Diana used this SCR-271 antenna at the Signal Corps laboratories, Belmar, N.J. On Jan. 10, 1946, it bounced radar pulses off the Moon and received the echoes about 2.5 seconds later.",alt:"The Project Diana antenna, 1946",credit:"U.S. Army Signal Corps photo, National Archives; reproduced in Getting the Message Through (CMH) · public domain",url:"https://history.army.mil/Publications/Publications-Catalog/Getting-the-Message-Throug/",say:"Seen from below, a tall steel lattice tower rises into a dappled sky, topped by a broad, flat grid of antenna elements. This is the SCR-271 antenna Project Diana used at the Signal Corps laboratories in Belmar, New Jersey. On January 10, 1946, it bounced radar pulses off the Moon and received the echoes about two and a half seconds later. Twelve years later, the Signal Corps helped put a voice in orbit."},
+{src:"../assets/archives/sat-launch.jpg",w:960,h:1185,cap:"The Atlas 10B missile that carried SCORE stands on Launch Complex 11 at Cape Canaveral on the day of launch, December 18, 1958.",alt:"The Atlas that carried SCORE, December 18, 1958",credit:"NASA · public domain",url:"https://commons.wikimedia.org/wiki/File:Score_atlas_rocket.jpg",say:"A silver rocket stands on its pad against a clear blue sky, marked 10 B and gripped at the base by yellow launch arms, a red and white mast beside it. This is the Atlas 10B missile that carried SCORE, on Launch Complex 11 at Cape Canaveral, on launch day, December 18, 1958. Signal Corps laboratories at Fort Monmouth built the satellite's communications package. Aboard was a recorded message from the President."},
+{src:"../assets/archives/sat-release.jpg",w:911,h:1200,cap:"The White House press release giving the text of President Eisenhower's Christmas message, relayed from the SCORE satellite and received at Cape Canaveral. It was the first human voice broadcast from space.",alt:"White House release of the SCORE message",credit:"U.S. Air Force photo, National Museum of the U.S. Air Force · public domain",url:"https://www.nationalmuseum.af.mil/Upcoming/Photos/igphoto/2003450809/",say:"A single typed page, marked and stamped by archivists, is headed The White House and dated December 19, 1958. It is the press release giving the text of President Eisenhower's Christmas message, relayed from SCORE and received at Cape Canaveral. The words close with America's wish for peace on earth and good will toward men everywhere. It was the first human voice broadcast from space. A decade on, satellite links reached soldiers half a world away."},
+{src:"../assets/nara/sat-phu-lam-1969.jpg",w:955,h:1200,cap:"Staff Sgt. Norman Whitfield of Fort Smith, Arkansas, at the master console of a satellite communications system at Phu Lam, Vietnam, July 1969.",alt:"A soldier seated at a wall of gray equipment panels, holding a telephone handset to his ear",credit:"National Archives, photo 111-C-60806 · U.S. Army photo by Spc. 4 Glen Vehring, 221st Signal Company (Pictorial) · public domain",url:"https://catalog.archives.gov/id/280955800",say:"A soldier in olive-drab fatigues sits at a wall of gray panels crowded with dials, switches and buttons, a telephone handset pressed to his ear and a hand on his clipboard. This is Staff Sergeant Norman Whitfield of Fort Smith, Arkansas, at the master console of a satellite communications system at Phu Lam, Vietnam, in July 1969. That same month, Army satellite terminals helped carry Apollo 11's communications home. Soon the Signal School would move to Fort Gordon."},
+{src:"../assets/nara/sat-vincent-hall-1999.jpg",w:1200,h:831,cap:"Sgt. 1st Class Chris Leghorn, an instructor, watches Pvt. Casey Murphy of Company B, 447th Signal Battalion, run maintenance checks on the Satellite Terminal Principles Trainer at Vincent Hall, Fort Gordon, June 1999.",alt:"Two soldiers in camouflage uniforms at tall racks of electronic equipment, one pointing to a panel",credit:"National Archives, photo 330-CFD-DA-SD-03-06633 · public domain",url:"https://catalog.archives.gov/id/6596826",say:"Two soldiers in camouflage stand at tall gray racks of electronics strung with blue and yellow cables, monitors glowing. Private Casey Murphy of Company B, 447th Signal Battalion, reaches toward a panel to run maintenance checks on the Satellite Terminal Principles Trainer, while instructor Sergeant First Class Chris Leghorn watches. This is Vincent Hall, Fort Gordon, in June 1999. A month later, soldiers on post showed off a terminal built for the field."},
+{src:"../assets/nara/sat-triband-1999.jpg",w:831,h:1200,cap:"Soldiers of the 369th Signal Battalion demonstrate a prototype Tri-Band Tactical Satellite Terminal for Col. Velmar Richardson, deputy post commander of Fort Gordon, July 1999.",alt:"Three soldiers talk beside a truck-mounted satellite dish raised over a shelter",credit:"National Archives, photo 330-CFD-DA-SD-03-06643 · public domain",url:"https://catalog.archives.gov/id/6596836",say:"Three soldiers in camouflage and patrol caps stand on wet grass beside a truck, a large dish raised high above its equipment shelter, open panels showing racks of electronics. Soldiers of the 369th Signal Battalion are demonstrating a prototype Tri-Band Tactical Satellite Terminal for Colonel Velmar Richardson, deputy post commander of Fort Gordon, in July 1999. A dozen years earlier, and on a far larger scale, two dishes stood in Colorado."},
+{src:"../assets/nara/sat-dscs-1987.jpg",w:1200,h:793,cap:"A Defense Satellite Communications System facility with two AN/GSC-52 earth terminals at Falcon Air Force Station, Colorado, November 1987.",alt:"Two large white dish antennas on pedestals beside a low gray building under a blue sky",credit:"National Archives, photo 330-CFD-DF-ST-89-05403 · U.S. Air Force photo by Staff Sgt. Scott Stewart · public domain",url:"https://catalog.archives.gov/id/6437661",say:"Two great white dish antennas tilt toward a deep blue sky, each on a heavy pedestal with stairs and railings, beside a low gray building behind a chain-link fence. These are the earth terminals of a Defense Satellite Communications System facility at Falcon Air Force Station, Colorado, in November 1987. In 1995 the Army created the 1st Satellite Control Battalion to control the networks and payloads of those satellites. From one echo off the Moon had grown a network in the sky."}
+ ]};
+</script>
+<script src="../audio/voice/index.js?v=2"></script>
+<script src="../js/museum-voice.js?v=1"></script>
+<script src="ios-audio.js?v=6"></script>
+<script src="transcript.js?v=1"></script>
+<script src="reel-player.js?v=2"></script>
+<script>if (window.addTranscript) addTranscript(window.REEL_LINES);</script>
+<script src="../js/analytics.js"></script>
+</body>
+</html>

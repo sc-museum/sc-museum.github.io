@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline' https://www.googletagmanager.com; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' data: https://fonts.gstatic.com; img-src 'self' https://sc-museum.github.io data: blob: https://*.google-analytics.com https://*.googletagmanager.com; media-src 'self' blob:; connect-src 'self' https://*.google-analytics.com https://*.analytics.google.com https://*.googletagmanager.com; object-src 'none'; base-uri 'self'; upgrade-insecure-requests">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The Codes Annex in Pictures · Signal &amp; Cyber Corps Museum Society</title>
+<!-- film-meta: manual (written by tools/gen-reels.pl) -->
+<meta name="description" content="Every picture in The Codes Annex of the Signal &amp; Cyber Corps Museum Society's virtual museum, as a narrated film with full source credits. Free to watch.">
+<link rel="canonical" href="https://sc-museum.github.io/stories/reel-codes.html">
+<meta property="og:type" content="video.other">
+<meta property="og:site_name" content="Signal &amp; Cyber Corps Museum Society">
+<meta property="og:title" content="The Codes Annex in Pictures">
+<meta property="og:description" content="Code makers and code breakers. 9 pictures, narrated, with full source credits.">
+<meta property="og:url" content="https://sc-museum.github.io/stories/reel-codes.html">
+<meta property="og:image" content="https://sc-museum.github.io/../assets/archives/cd-friedman.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<!-- /film-meta -->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700&family=Source+Sans+3:wght@400;600&family=Spectral:ital@0;1&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="reel.css?v=2">
+</head>
+<body>
+<div class="reel" id="reel" tabindex="-1">
+  <div class="screen" id="screen" role="img" aria-label="The Codes Annex in pictures: 9 pictures with narration and a credits roll"></div>
+  <div class="lower" id="lower" aria-live="polite"><p class="cap" id="cap"></p><p class="credit" id="credit"></p></div>
+  <div class="roll" id="roll" hidden><div class="roll-in" id="rollIn"></div></div>
+  <button type="button" class="big-play" id="bigPlay" aria-label="Play the film"><span>▶</span><b>Play the film</b><i>9 pictures · narrated · sources at the end</i></button>
+  <div class="bar" id="bar">
+    <button type="button" id="bPlay" aria-label="Play">▶</button>
+    <button type="button" id="bPrev" aria-label="Previous picture">⏮</button>
+    <button type="button" id="bNext" aria-label="Next picture">⏭</button>
+    <div class="prog" id="prog" aria-hidden="true"><i id="progFill"></i></div>
+    <span class="count" id="count"></span>
+    <button type="button" id="bVoice" aria-pressed="true" title="Narration">Narration</button>
+    <button type="button" id="bMusic" aria-pressed="true" title="Music">Music</button>
+    <button type="button" id="bCc" aria-pressed="true" title="Captions">CC</button>
+    <button type="button" id="bLoop" aria-pressed="false" title="Play again and again (for the auditorium screen)">Loop</button>
+    <button type="button" id="bFull" aria-label="Full screen">⛶</button>
+  </div>
+</div>
+<p class="audnote" id="audnote">Turn your sound on and press Play. The narrator describes every picture, and the room’s captions appear on screen (CC). The sources roll at the end.</p>
+<script>
+if (window.top === window) document.documentElement.classList.add("top");
+window.REEL = {
+ key: "codes", room: "codes", title: "The Codes Annex", sub: "Code makers and code breakers", intro: "Every message an army sends can be overheard. Getting the message through is half of the Signal Corps' work, and keeping it from the enemy is the other half. Welcome to the Coding and Encryption Annex, beginning with a look at the room.", outro: "From the Civil War cipher disk to Army Cyber Command at Fort Gordon, keeping the message secret has always been half of the Signal Corps' work. Visit the Coding and Encryption Annex in the virtual museum to try a working Enigma replica and read the full story; the sources follow.",
+ shots: [
+{src:"../assets/renders/codes.jpg",w:1600,h:900,cap:"The Codes Annex, as it could look in the new museum: a dark gallery with a large cipher disk, a photograph of William Friedman, and cipher machines under glass.",alt:"Concept drawing of The Codes Annex in the planned museum",credit:"Concept drawing made for the virtual museum in the style of the architect's renderings; not part of the architect's design",url:"",say:"This is a drawing of how the Codes Annex could look in the new museum. The walls are dark gray. A large cipher disk, a white ring of letters around a gold one, glows beneath a banner reading Coding and Encryption, Keeping the message secret. To the right hangs a photograph of a man at a cipher machine, and below it two green cases hold machines under glass. That man is William Friedman."},
+{src:"../assets/archives/cd-friedman.jpg",w:886,h:1200,cap:"William F. Friedman stands on the steps of a Washington building with a briefcase in 1921, the year he joined the Signal Corps as a civilian cryptologist.",alt:"William F. Friedman, 1921",credit:"Library of Congress, Harris & Ewing Collection, LC-DIG-hec-32171 · public domain",url:"https://www.loc.gov/pictures/item/2016887118/",say:"William F. Friedman stands on the stone steps of a Washington building, a tall doorway behind him. He wears a long double-breasted overcoat, a soft hat and a tie, and carries a leather briefcase, gloves in hand. The year is 1921, when he joined the Signal Corps as a civilian cryptologist. In 1917 and 1918 he had taught codebreaking to Army officers. In that same war, one regiment found a code the Germans could not read."},
+{src:"../assets/archives/cd-choctaw.jpg",w:388,h:498,cap:"In this January 23, 1919 report, the commander of the 142nd Infantry describes how the regiment used Choctaw soldiers on its telephones in October 1918. The report says the Germans could not decipher their messages.",alt:"The 1919 Choctaw code talker report",credit:"National Archives, NAID 301642 · public domain",url:"https://www.archives.gov/research/native-americans/military/code-talkers",say:"This typed page is a report from Headquarters, 142nd Infantry, dated January 23, 1919, under the subject Transmitting messages in Choctaw. In it the regiment's commander describes how Choctaw soldiers were placed on its telephones in October 1918, during the Meuse-Argonne campaign. The report says the Germans could not decipher their messages. These were the first code talkers. Back home, the Army was building a codebreaking team of its own."},
+{src:"../assets/archives/cd-sis.jpg",w:755,h:479,cap:"William Friedman stands with the small staff of the Army's Signal Intelligence Service in the 1930s, under a sign reading THINK. These codebreakers later broke Japan's Purple diplomatic cipher.",alt:"Friedman and the Signal Intelligence Service staff",credit:"U.S. Army Intelligence and Security Command; reproduced in Getting the Message Through (CMH) · public domain",url:"https://history.army.mil/Publications/Publications-Catalog/Getting-the-Message-Throug/",say:"Seven men in shirts and ties stand in a row before a plain wall, with a woman in a flowered dress seated in front. Above them hangs a small sign reading THINK, and behind them a door is marked No Admittance. This is William Friedman with the small staff of the Army's Signal Intelligence Service in the 1930s. In 1940 the Service broke Japan's Purple diplomatic cipher. Friedman's team also built a cipher machine of its own."},
+{src:"../assets/archives/cd-sigaba.jpg",w:803,h:1200,cap:"An American SIGABA cipher machine in the cryptology exhibit of the museum's World War II Gallery.",alt:"SIGABA cipher machine",credit:"U.S. Air Force photo, National Museum of the U.S. Air Force · public domain",url:"https://www.nationalmuseum.af.mil/Visit/Museum-Exhibits/Fact-Sheets/Display/Article/196193/war-of-secrets-cryptology-in-wwii/",say:"A heavy black machine sits in a museum display case. A typewriter keyboard fills its front, a strip of paper tape feeds out above the keys, and a glass window on top looks down into its works. A small card with an American flag names it a SIGABA. Friedman and Frank Rowlett designed it with rotors that stepped irregularly. The National Security Agency calls it the only machine system of World War II that no enemy broke. Language, too, could be a shield."},
+{src:"../assets/archives/cd-comanche.jpg",w:960,h:738,cap:"Comanche soldiers of the 4th Signal Company gather outside a wooden barracks at Fort Benning, Georgia, about 1941; two of them wear traditional dress. They trained there before landing in Normandy, where they passed messages in coded Comanche words.",alt:"Comanche code talkers at Fort Benning, about 1941",credit:"National Archives, 111-SC-118483 · public domain",url:"https://docsteach.org/document/comanche-code-talkers/",say:"More than a dozen soldiers in Army shirts and caps crowd the steps of a wooden barracks. At the center, two men wear traditional dress, with feathered headdresses and large round ornaments of feathers. These are Comanche soldiers of the 4th Signal Company at Fort Benning, Georgia, about 1941. Seventeen Comanche soldiers built a code from their language, and thirteen landed at Utah Beach on D-Day. Meanwhile, the Signal Corps was learning to protect the human voice itself."},
+{src:"../assets/archives/cd-sigsaly.jpg",w:960,h:763,cap:"Racks of equipment and two turntables fill the receive end of a SIGSALY secure-voice terminal. Synchronized phonograph records at both ends supplied the key.",alt:"SIGSALY terminal, receive end",credit:"U.S. Army photo, courtesy National Cryptologic Museum · public domain",url:"https://commons.wikimedia.org/wiki/File:SIGSALY_receiver_terminal.jpg",say:"Tall gray racks of equipment, covered in dials, switches and meters, line the walls of a long room under strip lights. At the right stand two cabinets topped with turntables. This is the receive end of a SIGSALY secure-voice terminal, where synchronized phonograph records at both ends supplied the key. The first secure voice system went into use on July 15, 1943, with a conference between the Pentagon and London. Ten years earlier, Friedman had sat at a far smaller machine."},
+{src:"../assets/nara/cd-friedman-hebern-1933.jpg",w:931,h:1200,cap:"William F. Friedman, described on the print as the Signal Corps’ cipher expert, at a Hebern cipher machine, October 1933.",alt:"A man in a dark suit seated at a desk, typing on a small cipher machine with a keyboard",credit:"National Archives, photo 111-SC-99558 · public domain",url:"https://catalog.archives.gov/id/329582770",say:"A man in a dark suit, striped tie and pocket square sits in profile at a wooden desk, looking down at a small machine. One hand rests on its keys, the other on the row of wheels across its top. He is William F. Friedman, described on the print as the Signal Corps' cipher expert, at a Hebern cipher machine in October 1933. In time, rotors gave way to mathematics, and the Army's cyber force found its home at Fort Gordon."},
+{src:"../assets/archives/cd-plaque.jpg",w:1000,h:667,cap:"Lt. Gen. Stephen G. Fogarty, Ron Pontius and Command Sgt. Maj. Sheryl D. Lyon unveil the plaque that dedicates Fortitude Hall as Army Cyber Command's headquarters at Fort Gordon on Sept. 3, 2020. The building takes its name from the World War II deception plan for Normandy.",alt:"Fortitude Hall dedication, Fort Gordon, 2020",credit:"U.S. Army photo by William Roche · public domain",url:"https://www.dvidshub.net/image/6339198/headquarters-dedication-heralds-arrival-army-cyber-operations-fort-gordon",say:"Two soldiers in camouflage uniforms and a man in a dark suit draw a red cloth from a metal plaque bearing a map of Europe and a block of text, with Army flags behind them. Lieutenant General Stephen G. Fogarty, Ron Pontius and Command Sergeant Major Sheryl D. Lyon are dedicating Fortitude Hall as Army Cyber Command's headquarters at Fort Gordon on September 3, 2020. It is named for the deception that hid the Normandy landings."}
+ ]};
+</script>
+<script src="../audio/voice/index.js?v=2"></script>
+<script src="../js/museum-voice.js?v=1"></script>
+<script src="ios-audio.js?v=6"></script>
+<script src="transcript.js?v=1"></script>
+<script src="reel-player.js?v=2"></script>
+<script>if (window.addTranscript) addTranscript(window.REEL_LINES);</script>
+<script src="../js/analytics.js"></script>
+</body>
+</html>

@@ -1,0 +1,58 @@
+{
+  "intro": "Welcome to the Wireless Radio Annex. From a spark across twelve miles of water in 1899 to the networked radio on a paratrooper's back, this is the story of how the Signal Corps took the Army's voice off the wire. We begin with a look at the room itself.",
+  "shots": [
+    {
+      "src": "assets/renders/wireless.jpg",
+      "say": "This is a drawing of how the Wireless Radio Annex could look in the new museum. A tall red and white lattice mast rises at the left, and framed photographs hang along a pale wall beneath the room's black sign. Small radios sit in glass cases on green pedestals. Each picture on these walls marks a step in the Army's long move from wire to wireless, and that move began in the classroom."
+    },
+    {
+      "src": "assets/archives/wl-campvail.jpg",
+      "say": "Rows of Signal Corps students sit at long tables in a large hall with braced wooden walls, heads bent as they copy code. Instructors stand in the aisles, and two diamond signal flags hang on the end wall. In front, a dog sits on the bare floor. This was Camp Alfred Vail in New Jersey, the post that became Fort Monmouth. Meanwhile, one Signal Corps officer was at work in Paris."
+    },
+    {
+      "src": "assets/archives/wl-armstrong.jpg",
+      "say": "Here is a typed letter, yellowed with age, from a New York law firm to the Commissioner of Patents. Dated February 4, 1919, it files the application of Edwin H. Armstrong for improvements in receiving high-frequency oscillations: the superheterodyne. Armstrong, a captain in the Signal Corps, began the work at the Corps' laboratory in Paris, and the papers were signed there on December 30, 1918. Back home, radio research had a new campus."
+    },
+    {
+      "src": "assets/annex/radio-camp-vail-labs.jpg",
+      "say": "From high above, we look out over Camp Alfred Vail. Rows of low, white wooden buildings with dark roofs line dirt roads on flat, open ground, among telephone poles, fences and bare trees. These were the Signal Corps Radio Laboratories, where research had moved in the spring of 1918, and where a squadron flew nearly one hundred test flights a week. In time, the laboratories would teach radio to see."
+    },
+    {
+      "src": "assets/archives/wl-opana.jpg",
+      "say": "This worn sheet is the original plot made at the Opana radar station on Oahu on December 7, 1941. Faint pencil lines and tiny handwritten times run down the page toward the outline of the island, marked Island of Oahu near the bottom. At 7:02 that morning, Privates Elliott and Lockard saw a large echo about 130 miles out. They reported it and were told to forget it. Here is the kind of set that saw it."
+    },
+    {
+      "src": "assets/archives/wl-scr270.jpg",
+      "say": "A tall, open lattice antenna, crossed with rows of short bars, rises from a boxy cabin on a bare, rocky height under a gray sky. This is an SCR-270-B, the Signal Corps' mobile long-range warning radar. On December 7, 1941, a set of this type at Opana Point detected the incoming Japanese aircraft. While radar watched the sky, soldiers on the ground were learning to talk by radio from the palm of a hand."
+    },
+    {
+      "src": "assets/archives/wl-handie.jpg",
+      "say": "On a cobbled street strewn with boards and rubble, a soldier in a helmet and glasses sits on a plank against a battered building. He holds a small radio to his face, its thin antenna angled up past his shoulder. This is Private First Class Ragnel Lundgren of the 1st Infantry Division, in Aachen, Germany, on October 15, 1944, talking to his headquarters on a handie-talkie. Its bigger cousin rode on a soldier's back."
+    },
+    {
+      "src": "assets/annex/radio-walkie-talkie-normandy-1944.jpg",
+      "say": "A long file of American troops in helmets and heavy packs moves across a grassy field in northern France in June 1944. Some glance toward the camera, and one at the left is smiling. On the right, a Signal Corps soldier presses a handset to his ear as he walks, keeping contact with a walkie-talkie. The Army's SCR-300 walkie-talkie weighed about thirty-five pounds. Six years later, SCR-300s were on the air in Korea."
+    },
+    {
+      "src": "assets/annex/radio-scr300-korea-1950.jpg",
+      "say": "Two soldiers stand before a tall stack of brush. The one on the left, in a field cap, holds a handset to his ear. The one on the right, in a helmet and glasses, has a radio with a long whip antenna on his back. They are Soldier I Yong Su, a Republic of Korea radio operator trainee, and Sergeant Andrew Conner, tuning in SCR-300s on the Kunu-ri front, November 7, 1950. Radar, by contrast, went to war on wheels."
+    },
+    {
+      "src": "assets/nara/wl-scr270-moresby-1943.jpg",
+      "say": "Under tall shade trees, a heavy truck stands coupled to a long trailer carrying a folded steel lattice frame. A man in work clothes watches from the left, near a tented work area. This is the antenna mount of an SCR-270-B radar, folded on its trailer at Port Moresby, New Guinea, in October 1943. The print gives its weight as 24,700 pounds. A generation later, the transistor was changing the radio a soldier carried."
+    },
+    {
+      "src": "assets/annex/radio-prc25-vietnam-1967.jpg",
+      "say": "Under a cloudy sky, two soldiers in olive green stand side by side. The one on the right, a letter A on his helmet, speaks into a coiled-cord handset and holds a folded paper. He is Captain Larry W. Hicks, commanding Company A, 2d Battalion, 35th Infantry, calling for helicopters on August 29, 1967. Beside him, Private First Class Stanley W. De Yager carries the AN/PRC-25, the transistorized radio that gave the infantry 920 channels. Its successor was learned in the classroom."
+    },
+    {
+      "src": "assets/nara/wl-sincgars-class-1990.jpg",
+      "say": "Indoors, under a tiled ceiling, a soldier in camouflage uniform with closely cropped hair reaches up to work the knobs and keypad of a radio set mounted on a pale equipment cabinet. He is Private James Gulley, a student in Company B, 369th Signal Battalion, adjusting a SINCGARS transmitter during a class in Dixon Hall on December 18, 1990. SINCGARS, a radio that hops between frequencies, began reaching units in 1988. Soon, sets like it rode in vehicles."
+    },
+    {
+      "src": "assets/nara/wl-sincgars-1994.jpg",
+      "say": "Inside a vehicle, two military radio sets sit side by side on a padded shelf, each with a coiled handset cord looping down in front. The left set has a numbered keypad and rows of labeled switches; the right has large round dials. This SINCGARS installation was photographed at Quantico, Virginia, in August 1994. And the story kept going: in 2021, paratroopers of the 82nd Airborne Division were testing networked radios."
+    }
+  ],
+  "outro": "From a spark across the water at Fire Island to radios that hop frequencies and join networks, the Signal Corps kept the Army talking wherever it went. Visit the Wireless Radio Annex in the virtual museum to see these pictures up close and read the full story; the sources for this film follow."
+}

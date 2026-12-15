@@ -1,0 +1,130 @@
+{
+   "intro" : "Before there was an Air Force, its founders were Signal Corps officers. This film follows the Army's first flyers, from balloons and dirigibles to the Wright airplane, the winters in Augusta and the squadrons of World War I. It begins, as Army aviation did, with a balloon.",
+   "outro" : "From a balloon over a Civil War camp to the squadrons of 1918, Signal Corps officers taught the Army to fly, and their names live on in airfields and in the industry they helped build. Visit the Aviation Annex in the virtual museum to see these pictures up close and read their full stories; the sources follow.",
+   "shots" : [
+      {
+         "say" : "In a brushy clearing, a great pale gas bag swells beside two boxy wagons. A thick hose runs from the wagons toward the balloon as men tend the tanks, while others watch from the hillside. These crews are filling a Union Army observation balloon from portable gas generators, decades before the Signal Corps formed its own balloon section in 1892. Fifteen years after that, the Corps took a bigger step, with a division of three men.",
+         "src" : "assets/archives/av-balloons.jpg"
+      },
+      {
+         "say" : "A lean young soldier stands on a spread of canvas, hands in his pockets, in a peaked cap, buttoned shirt, breeches and leggings. Men in dark suits and a bowler hat look on behind him. This is Corporal Edward Ward, one of the three original members of the Signal Corps' Aeronautical Division, and the first enlisted man assigned to aviation duty. In those early years, aviation still meant balloons.",
+         "src" : "assets/archives/av-ward.jpg"
+      },
+      {
+         "say" : "A round, netted balloon hangs just above an open field. Below it, men in broad hats hold the lines, while figures in suits and boaters stand off to the right beside a row of early automobiles. This is a Signal Corps captive balloon and its equipment from Fort Omaha, Nebraska. A note on the print says it appears to be an air meet of about 1909. A balloon on a rope could only rise and fall; the Army wanted a craft it could steer.",
+         "src" : "assets/nara/av-captive-balloon-1909.jpg"
+      },
+      {
+         "say" : "A long, cigar-shaped gas bag glides across a pale sky above a field edged with trees, a light open framework slung beneath it carrying two small figures. This is SC-1, the Signal Corps' first dirigible, flown at Fort Myer in August 1908. Thomas Scott Baldwin built it, with engines by Glenn Curtiss. That same summer, a very different flying machine came to Fort Myer, and it would cost a life.",
+         "src" : "assets/dirigible.jpg"
+      },
+      {
+         "say" : "Dust hangs in the air. Torn fabric and bent struts rear up from the grass as men in hats rush in, several straining to lift the wreck while one points urgently. This is the 1908 Wright Flyer at Fort Myer, moments after a propeller fouled a guy wire and the plane fell. Orville Wright was badly hurt, and Lieutenant Thomas Selfridge died, the first person killed in an airplane accident. Still, the Wright airplane would fly again over that field.",
+         "src" : "assets/archives/av-selfridge.jpg"
+      },
+      {
+         "say" : "Spectators in straw boaters and dark suits stand with their backs to us, watching a Wright biplane pass low overhead. To the right rises a tall wooden derrick, the kind of launching tower Wright airplanes of this time used. Beyond lies the parade field at Fort Myer, Virginia, during the Army's trials; the Archives does not give the exact date. The young officer lost in the crash had believed in these machines from the start.",
+         "src" : "assets/nara/av-wright-fort-myer.jpg"
+      },
+      {
+         "say" : "Here is Lieutenant Thomas E. Selfridge, as Harper's Weekly pictured him in September 1908. In a white shirt and tie, he holds a pipe and looks off to one side, the wires and a spoked wheel of a flying machine behind him. A West Point graduate of 1903, he argued that the Army should buy airplanes. He died at 26. Eight days before the crash, another lieutenant had flown with Orville Wright.",
+         "src" : "assets/aviation/selfridge.jpg"
+      },
+      {
+         "say" : "In a formal studio portrait, a young officer with neatly parted hair gazes past the camera, in a dark high-collared uniform. The label names him First Lieutenant Frank P. Lahm. A balloon champion, Lahm became on September 9, 1908, the first Army officer to fly in an airplane, as Orville Wright's passenger. He was the first Signal Corps officer certified to fly balloons, dirigibles and the Wright Flyer alike. The next summer, the Wrights returned with a new airplane.",
+         "src" : "assets/lahm.jpg"
+      },
+      {
+         "say" : "The biplane fills the upper frame, its long double wings braced with struts and wire, the elevator reaching out in front. Far below stretch the barracks and brick buildings around the field at Fort Myer, Virginia. This is the 1909 Wright Military Flyer. It beat the Army's 40 mile an hour requirement, and on August 2, 1909, the Army accepted it as Signal Corps Airplane Number 1. Now the Army needed officers who could fly it.",
+         "src" : "assets/aviation/flyer-1909.jpg"
+      },
+      {
+         "say" : "A young cadet looks straight into the camera, hair cropped short, in the West Point dress coat with its high collar and rows of round buttons. This is Frederic E. Humphreys, about 1906. On October 26, 1909, after lessons from Wilbur Wright at College Park, Maryland, Lieutenant Humphreys became the first Army officer to fly solo. He had been chosen as a substitute for another officer, one who would soon teach himself to fly.",
+         "src" : "assets/aviation/humphreys.jpg"
+      },
+      {
+         "say" : "That officer sits here as Major General Benjamin Delahauf Foulois: balding and steady-eyed, two stars on his shoulder and pilot's wings above his ribbons. In 1909 he rode beside Orville Wright as observer on the final trial flight. Posted alone to Fort Sam Houston, Texas, he taught himself to fly by letters with the Wrights, and later commanded the 1st Aero Squadron. Soon the Army asked what else an airplane could carry.",
+         "src" : "assets/foulois_portrait.jpg"
+      },
+      {
+         "say" : "Two officers sit side by side on the open seat of a Wright Model B, booted feet braced on the frame. On the left, Captain Charles Chandler holds a Lewis gun, its long barrel and round drum across his lap. Beside him, in a leather helmet, Lieutenant Roy Kirtland grips the controls. It is June 7, 1912, just after the first firing of a machine gun from an airplane. Other flyers were chasing records.",
+         "src" : "assets/aviation/chandler-kirtland.jpg"
+      },
+      {
+         "say" : "A biplane rests on wheels and skids, its big wooden propeller upright before the engine. Two men in leather coats and close-fitting helmets peer from the open cockpit. Lettering across the print tells their story: Lieutenant Thomas DeWitt Milling and Lieutenant Sherman at Texas City, Texas, after setting an American duration and distance record on March 28, 1913. Back at College Park, the Army's flying school had been in the hands of Roy Kirtland.",
+         "src" : "assets/aviation/milling-texascity.jpg"
+      },
+      {
+         "say" : "Here is Kirtland as an older man, Colonel Roy C. Kirtland, gray-haired and mustached, in a peaked cap, a leather strap across his chest and pilot's wings above his ribbons. He moved from the Infantry to Signal Corps aviation in 1911 and took charge of the school at College Park. The air base at Albuquerque was later renamed Kirtland Field in his honor. At College Park he recommended a young officer for flight training.",
+         "src" : "assets/kirtland_portrait.jpg"
+      },
+      {
+         "say" : "Before a rough plank shed with a sign reading No Admittance, a tall officer stands at attention in a peaked cap, buttoned tunic, breeches and laced leggings. The label names him Captain Henry H. Arnold, Signal Corps. Hap Arnold learned to fly in 1911, and at Augusta he set an Army altitude record of 4,764 feet. He went on to lead the Army Air Forces through the Second World War. In 1911, he was one of a small band.",
+         "src" : "assets/arnold.jpg"
+      },
+      {
+         "say" : "Eight men crowd together in a field, most of them smiling, in campaign hats, field shirts and one straw boater, their names inked onto the print. Standing are Hennessy, Arnold, Kirtland, Kennedy, McLeary and Geiger. Kneeling are Rockwell and Milling, and the print notes that Rockwell was killed in September 1912. The picture is catalogued as College Park, Maryland, 1911. That same year, Army flyers were also learning on Curtiss machines.",
+         "src" : "assets/aviation/collegepark-1911.jpg"
+      },
+      {
+         "say" : "Framed by the wires and slender struts of a Curtiss airplane, one man stands in shirt sleeves while another sits at the steering wheel, feet braced forward. Ink along the bottom names them: Captain Paul W. Beck, standing, and First Lieutenant John McClaskey of the Marine Corps, retired, at Hammondsport, New York, in 1911. Beck was among the first rated Military Aviators. Those aviators earned a badge.",
+         "src" : "assets/aviation/beck-hammondsport.jpg"
+      },
+      {
+         "say" : "Here is a military aviator badge from the museum's collection. A bar lettered Military Aviator holds an eagle with its wings spread wide, two small flags beneath it. The War Department announced the rating of Military Aviator in 1912, and the badge design was adopted on May 27, 1913. Twenty-four officers are counted as the original Military Aviators. Several of the first learned their trade in the winter skies over Augusta, Georgia.",
+         "src" : "assets/aviator_wing.jpg"
+      },
+      {
+         "say" : "This view was taken from an airplane in flight. An American flag flies from a strut in the foreground, and far below, a row of white tent hangars lines a broad field, with two airplanes on the ground and farmland beyond. The news service captioned it Signal Corps Aviation School, Augusta, from aero. The Library of Congress has not verified that caption and dates the picture only to between about 1910 and 1915. Now the camera drops lower.",
+         "src" : "assets/aviation/augusta-camp-air.jpg"
+      },
+      {
+         "say" : "Closer in, the camera looks almost straight down. Two canvas tent hangars throw long shadows, two biplanes sit on the field, and a line of men stands near them, small as toy soldiers. The negative was captioned Aviation School, Augusta, but the caption is unverified, and the picture is dated only to between about 1910 and 1915. By the time the school left Augusta in 1913, Army flying had found a home on the West Coast.",
+         "src" : "assets/aviation/augusta-hangars-air.jpg"
+      },
+      {
+         "say" : "A line of early biplanes stretches across a sandy flat, each with men standing by, some in campaign hats, one beside a tall wooden propeller. These are aircraft and crews of the Army's aviation school on North Island, San Diego, in 1914. That July, Congress created an Aviation Section in the Signal Corps, replacing the Aeronautical Division as the Army's aviation authority. Two years later, the 1st Aero Squadron flew into Mexico.",
+         "src" : "assets/aviation/northisland-1914.jpg"
+      },
+      {
+         "say" : "On a flat stretch of scrub desert, a two-seat biplane stands ready, the number 53 painted large on its side and a star on its rudder. One man in a broad-brimmed hat walks past the tail, another strides toward the nose. This is Lieutenant C. G. Chapman preparing for a scouting flight at Casas Grandes, Mexico, in 1916, in Curtiss JN-3 number 53 of the 1st Aero Squadron. Back in San Diego, an engineer was making do with spare parts.",
+         "src" : "assets/aviation/casasgrandes-1916.jpg"
+      },
+      {
+         "say" : "A biplane skims low over a grassy field on wheeled landing gear, a pilot in the open cockpit, a long hangar and distant hills behind. This print is labeled Aeroplane number 24, Signal Corps Aviation School, San Diego, 1914. The room sets it beside the composite trainer Grover Loening built from salvaged Burgess, Curtiss and Martin parts, about 1914, some 200 pounds lighter and roughly 70 miles an hour faster than the aircraft it replaced. When Congress would not fund new airplanes, Loening built his own. By 1917, one trainer would rise above the rest.",
+         "src" : "assets/loening_plane.jpg"
+      },
+      {
+         "say" : "A Curtiss JN-4 trainer sits on the grass, the number 14 painted on its side and a white star on its tail. Two men in flying gear stand beside the cockpit, while another soldier waits by the canvas hangars at left. This is the Signal Corps Flying School in Memphis, Tennessee. The Army adopted the Jenny as its training airplane, and the Air Force estimates that about 95 percent of trainees flew one. Balloons, too, were going to war.",
+         "src" : "assets/archives/av-jenny.jpg"
+      },
+      {
+         "say" : "A huge, elongated balloon, its tail fins drooping, strains against a web of lines above a bare field. Dozens of soldiers spread across the ground hold the ropes, with a row of houses behind them. These are soldiers of the 8th Balloon Company, in training at Fort Omaha, Nebraska, sending up a kite balloon. The company was one of 17 American balloon companies that saw combat in World War I. Over the front, a balloon was a target.",
+         "src" : "assets/archives/av-omaha.jpg"
+      },
+      {
+         "say" : "Against a gray sky, a column of black smoke pours downward, ending in a bright burst of flame, and below it, on a thin line, hangs a small dark shape. This is a burning 8th Balloon Company observation balloon over Eclis-Fontaine, France. Fighter pilots hunted the tethered balloons that watched the lines. In May 1918, aviation left the Signal Corps, but the names of its early aviators live on in the airfields named for them.",
+         "src" : "assets/archives/av-burning.jpg"
+      },
+      {
+         "say" : "A young officer in a leather coat stands in a hangar before a biplane, a cap in his hand, the great wooden propeller rising past his shoulder. The label names him Second Lieutenant Harold M. Clark, San Diego, October 1916. Clark Air Base in the Philippines, America's first air base west of Hawaii, carries his name. The first American to fly in Hawaii, he died in a seaplane crash in Panama in 1919. Hawaii honors another Signal Corps flyer.",
+         "src" : "assets/clark_afb.jpg"
+      },
+      {
+         "say" : "In a buttoned flying coat, breeches and tall boots, a young aviator stands before his biplane, its propeller and engine just behind him. The print is labeled Second Lieutenant Sheldon H. Wheeler, September 22, 1915. Wheeler Army Airfield on Oahu, Hawaii, is named for him, photographed here as a young Signal Corps aviator beside his biplane. On the mainland, a Florida base honors another flyer of his generation.",
+         "src" : "assets/wheeler.jpg"
+      },
+      {
+         "say" : "Another young flyer poses in front of an airplane's engine and propeller, hands at his sides, in a heavy buttoned coat, breeches and laced boots. The label reads Second Lieutenant Leslie MacDill, September 1, 1914. MacDill Air Force Base in Tampa, Florida, carries his name. General Dynamics, which grew out of the Consolidated and Convair companies founded by fellow Signal Corps veteran Reuben Fleet, keeps offices there today. Fleet’s Consolidated built the PBY Catalina flying boat and the B-24 Liberator bomber. Keepsakes from the early flying years fill a wall of their own.",
+         "src" : "assets/macdill.jpg"
+      },
+      {
+         "say" : "Mounted on a gray concrete wall are mementos of the Signal Corps' flying years: a pennant for an Aviation Section, an orange flag with crossed signal flags, a poster reading Over There! In the Air Service, another reading Going, Going, Gone, a marker for the Signal Corps Aviation School, patches and insignia, and photographs of balloons and biplanes. One day, things like these could fill a real gallery.",
+         "src" : "assets/aviation_wall.jpg"
+      },
+      {
+         "say" : "This is a drawing of how the room could look in the new museum. Under a wall of tall windows, a World War One biplane hangs overhead, while visitors move among the exhibits below: a dark wall marked Cyber, screens under a Technology sign, framed posters and glass cases, and a satellite dish outside the glass. From canvas hangars to cyberspace, the Signal Corps story keeps reaching upward.",
+         "src" : "assets/aviation_render.jpg"
+      }
+   ]
+}

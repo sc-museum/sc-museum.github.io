@@ -1,0 +1,38 @@
+{
+  "intro": "From a radar echo off the Moon to Soldiers training on satellite systems at Fort Gordon, this is how the Signal Corps took communications into space. Our journey begins in a room that does not yet exist.",
+  "shots": [
+    {
+      "src": "assets/renders/satellites.jpg",
+      "say": "This is a drawing of how the Satellite Annex could look in the new museum. Beneath a black sign bearing its name, framed photographs hang on a pale wall: a soldier at a console, two great white dishes, soldiers beside a truck-mounted dish. A ground-terminal dish stands by the glass wall, and a satellite hangs overhead. The story those pictures tell began in 1946, with an antenna aimed at the Moon."
+    },
+    {
+      "src": "assets/archives/sat-diana.jpg",
+      "say": "Seen from below, a tall steel lattice tower rises into a dappled sky, topped by a broad, flat grid of antenna elements. This is the SCR-271 antenna Project Diana used at the Signal Corps laboratories in Belmar, New Jersey. On January 10, 1946, it bounced radar pulses off the Moon and received the echoes about two and a half seconds later. Twelve years later, the Signal Corps helped put a voice in orbit."
+    },
+    {
+      "src": "assets/archives/sat-launch.jpg",
+      "say": "A silver rocket stands on its pad against a clear blue sky, marked 10 B and gripped at the base by yellow launch arms, a red and white mast beside it. This is the Atlas 10B missile that carried SCORE, on Launch Complex 11 at Cape Canaveral, on launch day, December 18, 1958. Signal Corps laboratories at Fort Monmouth built the satellite's communications package. Aboard was a recorded message from the President."
+    },
+    {
+      "src": "assets/archives/sat-release.jpg",
+      "say": "A single typed page, marked and stamped by archivists, is headed The White House and dated December 19, 1958. It is the press release giving the text of President Eisenhower's Christmas message, relayed from SCORE and received at Cape Canaveral. The words close with America's wish for peace on earth and good will toward men everywhere. It was the first human voice broadcast from space. A decade on, satellite links reached soldiers half a world away."
+    },
+    {
+      "src": "assets/nara/sat-phu-lam-1969.jpg",
+      "say": "A soldier in olive-drab fatigues sits at a wall of gray panels crowded with dials, switches and buttons, a telephone handset pressed to his ear and a hand on his clipboard. This is Staff Sergeant Norman Whitfield of Fort Smith, Arkansas, at the master console of a satellite communications system at Phu Lam, Vietnam, in July 1969. That same month, Army satellite terminals helped carry Apollo 11's communications home. Soon the Signal School would move to Fort Gordon."
+    },
+    {
+      "src": "assets/nara/sat-vincent-hall-1999.jpg",
+      "say": "Two soldiers in camouflage stand at tall gray racks of electronics strung with blue and yellow cables, monitors glowing. Private Casey Murphy of Company B, 447th Signal Battalion, reaches toward a panel to run maintenance checks on the Satellite Terminal Principles Trainer, while instructor Sergeant First Class Chris Leghorn watches. This is Vincent Hall, Fort Gordon, in June 1999. A month later, soldiers on post showed off a terminal built for the field."
+    },
+    {
+      "src": "assets/nara/sat-triband-1999.jpg",
+      "say": "Three soldiers in camouflage and patrol caps stand on wet grass beside a truck, a large dish raised high above its equipment shelter, open panels showing racks of electronics. Soldiers of the 369th Signal Battalion are demonstrating a prototype Tri-Band Tactical Satellite Terminal for Colonel Velmar Richardson, deputy post commander of Fort Gordon, in July 1999. A dozen years earlier, and on a far larger scale, two dishes stood in Colorado."
+    },
+    {
+      "src": "assets/nara/sat-dscs-1987.jpg",
+      "say": "Two great white dish antennas tilt toward a deep blue sky, each on a heavy pedestal with stairs and railings, beside a low gray building behind a chain-link fence. These are the earth terminals of a Defense Satellite Communications System facility at Falcon Air Force Station, Colorado, in November 1987. In 1995 the Army created the 1st Satellite Control Battalion to control the networks and payloads of those satellites. From one echo off the Moon had grown a network in the sky."
+    }
+  ],
+  "outro": "In a little over half a century, the Signal Corps went from bouncing radar off the Moon to training the soldiers who run satellite networks at Fort Gordon. Visit the Satellite Annex in the virtual museum to see these pictures and read the full story; the sources follow."
+}

@@ -1,0 +1,46 @@
+{
+  "intro": "Welcome to the Civil War Signal Annex. Flags by day, torches by night, and wires to Washington: this is how Signal officers and telegraph operators made sure the message got through. Let us begin with a look at the room itself.",
+  "shots": [
+    {
+      "src": "assets/renders/civil-war.jpg",
+      "say": "This is a drawing of how the Civil War Annex could look in the new museum. Brick and dark timber frame a pale gallery. On the left rises a tall wooden signal tower, and on the right stand two flags, one white with a red square, one red with a white square. Black-and-white photographs hang beneath a banner that reads Flags by day, torches by night. It all began with one Army doctor."
+    },
+    {
+      "src": "assets/archives/cw-myer.jpg",
+      "say": "Here is that doctor, Albert J. Myer. He is turned to one side, with a full beard and swept-back hair, in a dark double-breasted uniform coat and a bow tie. Serving as an Army surgeon in Texas in 1856, he proposed a system of flag signals he called wigwag. In 1860 he became the Army's first signal officer, and for a time its only one. His flags would soon stand on the high ground at Gettysburg."
+    },
+    {
+      "src": "assets/archives/cw-warren.jpg",
+      "say": "In this engraving, an officer in a broad hat stands on a rocky summit, field glasses raised to his eyes, a sword at his side. Behind him two soldiers stand by a tall signal flag, and another man crouches beside a great boulder. This is Brigadier General Gouverneur K. Warren at the signal station on Little Round Top, Gettysburg, on July 2, 1863. Before Gettysburg, at Antietam, another hilltop kept watch."
+    },
+    {
+      "src": "assets/nara/cw-elk-mountain.jpg",
+      "say": "Three men perch on a platform of stacked logs above thick brush and young trees. Two sit near the edge, and the third stands beside a tall staff with a small flag. This was the Signal Corps station on Elk Mountain, above the Antietam battlefield in Maryland. One message credited to this station warned General Burnside to look well to his left, because the enemy was moving a strong force that way. Later, signal stations climbed far higher."
+    },
+    {
+      "src": "assets/nara/cw-cobbs-hill-tower.jpg",
+      "say": "Here the log platform has become a tower. Open timber legs, braced with crossed beams, rise level after level, with ladders climbing inside to a small lookout at the very top, where tiny figures stand. People at its foot look small beside it. This is the signal tower on Cobb's Hill, on the Appomattox River in Virginia, in a photograph the National Archives credits to Alexander Gardner. Every hill and tower needed trained men to work it."
+    },
+    {
+      "src": "assets/nara/cw-camp-of-instruction.jpg",
+      "say": "A large group of officers in dark uniforms and caps gathers on an open field, some standing in a row, others seated or reclining in front. Several hold signal flags on long staffs, and one dark flag stands out against the sky. These are Signal Corps officers at the camp of instruction. Signalmen were chosen by examination, and officers were tested in subjects that included reading, arithmetic, chemistry and surveying. Yet some of the war's most famous messages traveled by wire."
+    },
+    {
+      "src": "assets/archives/cw-sherman.jpg",
+      "say": "A handwritten page on lined paper, headed Headquarters, Military Division of the Mississippi, is marked at the top as sent by telegraph from Fort Monroe. Dated Savannah, December 22, 1864, it is addressed to President Lincoln. In it Sherman presents the city of Savannah as a Christmas gift, listing heavy guns, ammunition and bales of cotton. Lincoln read such lightning messages in the War Department telegraph office. The men who sent them were civilians."
+    },
+    {
+      "src": "assets/archives/cw-operators.jpg",
+      "say": "Eight men gather in front of canvas tents beside a leafy tree. Most wear civilian coats and hats, straw boaters and broad-brimmed hats among them. One sits with his back to us, and another lies stretched out on the grass. They are United States Military Telegraph operators at the Army of the Potomac's headquarters in July 1863. Only their supervisors held military commissions. The Signal Corps, meanwhile, tried a telegraph of its own."
+    },
+    {
+      "src": "assets/archives/cw-beardslee.jpg",
+      "say": "A wooden chest stands open. On its top deck sits a round metal dial ringed with letters, beside a row of small terminals, and a panel below opens onto gears. This is a Beardslee field telegraph. Turning a crank generated the current, so it needed no batteries, and the dial pointed to letters. The outfit weighed about 100 pounds, yet reached only about 5 to 8 miles. In the field, the wire had to follow the army."
+    },
+    {
+      "src": "assets/nara/cw-telegraph-wilcox.jpg",
+      "say": "Under a canvas fly propped on wooden poles, a bearded man in a light shirt sits beside a wooden box, with other men resting on the ground around him. A soldier in a short jacket stands at the left beside a horse, and a man in a broad hat sits up on a wagon at the right. This is a United States Military Telegraph station at Wilcox's Landing, one small post on a network that grew to about 15,000 miles of line."
+    }
+  ],
+  "outro": "From one Army doctor's flags to thousands of miles of wire, the Signal officers and telegraph operators of the Civil War made sure the message got through. Visit the Civil War Signal Annex in the virtual museum to try the flag drill, the torch drill and the telegraph key yourself; the sources follow."
+}
