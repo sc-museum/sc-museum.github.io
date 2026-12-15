@@ -40,7 +40,7 @@
   function card(cls, html) { var d = document.createElement("div"); d.className = "card " + cls; d.innerHTML = html; screen.appendChild(d); return d; }
   function esc(s) { return String(s).replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;"); }
   var titleCard = card("t", '<div class="k">Movie of the Week · Signal &amp; Cyber Corps Museum Society</div><h1>' + esc(R.title) +
-    '</h1><p>' + esc(R.sub) + '</p><div class="rule"></div><div class="n">' + R.shots.length + ' PICTURES FROM THE VIRTUAL MUSEUM</div>');
+    '</h1><p>' + esc(R.sub) + '</p><div class="rule"></div>');
   var closeCard = card("c", '<div class="k">Signal &amp; Cyber Corps Museum Society</div><h1>Visit ' + esc(R.title) +
     '</h1><p>sc-museum.github.io/#' + esc(R.room) + '</p><div class="rule"></div><div class="n">SOURCES FOLLOW</div>');
 

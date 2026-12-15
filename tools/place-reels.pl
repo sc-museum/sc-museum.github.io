@@ -27,7 +27,7 @@ for my $a (@A) {
     qq{      <span class="ax-kicker">Watch</span>},
     qq{      <h2 class="sat-h">$title in Pictures</h2>},
     qq{      <p class="lede" style="margin-top:8px;">Turn your sound on and press Play: every picture in this room, $n in all, with a narrator describing each one and the sources rolled at the end. About $min minutes. It is also shown in the Auditorium as a Movie of the Week.</p>},
-    qq{      <div style="margin:14px 0 8px;border:1px solid rgba(224,188,74,.45);border-radius:6px;overflow:hidden;background:#000;"><iframe src="stories/reel-$key.html?v=2" data-fit scrolling="no" title="$title in Pictures: a narrated film of every picture in the room" loading="lazy" allow="fullscreen; autoplay" allowfullscreen style="display:block;width:100%;aspect-ratio:16/9;border:0;"></iframe></div>},
+    qq{      <div style="margin:14px 0 8px;border:1px solid rgba(224,188,74,.45);border-radius:6px;overflow:hidden;background:#000;"><iframe src="stories/reel-$key.html?v=3" data-fit scrolling="no" title="$title in Pictures: a narrated film of every picture in the room" loading="lazy" allow="fullscreen; autoplay" allowfullscreen style="display:block;width:100%;aspect-ratio:16/9;border:0;"></iframe></div>},
     qq{    </div>}, '';
   my @l = split /\n/, $x, -1;
   my $at;
