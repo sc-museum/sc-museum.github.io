@@ -6,7 +6,16 @@
 <atom:link href="https://sc-museum.github.io/feed.xml" rel="self" type="application/rss+xml"/>
 <description>A story a day from the history of the U.S. Army Signal Corps and Cyber Corps, from the Signal &amp; Cyber Corps Museum Society's virtual museum.</description>
 <language>en-us</language>
-<lastBuildDate>Tue, 15 Dec 2026 10:00:00 +0000</lastBuildDate>
+<lastBuildDate>Wed, 16 Dec 2026 10:00:00 +0000</lastBuildDate>
+<item>
+<title>On this day in 1944: Holding the Lines in the Bulge</title>
+<link>https://sc-museum.github.io/today/2026-12-16.html</link>
+<guid isPermaLink="false">sc-museum-today-2026-12-16</guid>
+<pubDate>Wed, 16 Dec 2026 10:00:00 +0000</pubDate>
+<description>On December 16, 1944, German forces attacked through the Ardennes, opening the Battle of the Bulge. Though American units were caught by surprise, their communications held. Col. Garland C. Black, signal officer of Gen. Omar Bradley's 12th Army Group, had built alternate routes for key circuits, using French underground cables backed by open wire lines. Bradley never lost contact with his armies. #SignalCorps #ArmyHistory</description>
+<media:content url="https://sc-museum.github.io/assets/archives/ss-sf1906.jpg" medium="image"/>
+<enclosure url="https://sc-museum.github.io/assets/archives/ss-sf1906.jpg" type="image/jpeg" length="0"/>
+</item>
 <item>
 <title>On this day in 1880: Hazen Takes Office</title>
 <link>https://sc-museum.github.io/today/2026-12-15.html</link>

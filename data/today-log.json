@@ -1,5 +1,15 @@
 [
    {
+      "date" : "2026-12-16",
+      "headline" : "On this day in 1944: Holding the Lines in the Bulge",
+      "image" : "https://sc-museum.github.io/assets/archives/ss-sf1906.jpg",
+      "key" : "12-16-1944",
+      "kind" : "day",
+      "room" : "https://sc-museum.github.io/#signal-story",
+      "tag" : "World War II",
+      "text" : "On December 16, 1944, German forces attacked through the Ardennes, opening the Battle of the Bulge. Though American units were caught by surprise, their communications held. Col. Garland C. Black, signal officer of Gen. Omar Bradley's 12th Army Group, had built alternate routes for key circuits, using French underground cables backed by open wire lines. Bradley never lost contact with his armies."
+   },
+   {
       "date" : "2026-12-15",
       "headline" : "On this day in 1880: Hazen Takes Office",
       "image" : "https://sc-museum.github.io/assets/archives/ss-sf1906.jpg",
