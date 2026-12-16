@@ -596,7 +596,7 @@
     },
     'washer': {
       name: 'Tom Washer',
-      role: 'Board of Directors',
+      role: 'Former Member, Board of Directors',
       org: 'Customer Success Executive at Cisco (DoD Sector)',
       portrait: 'assets/bio_washer.jpg',
       own: 'In his own words',
