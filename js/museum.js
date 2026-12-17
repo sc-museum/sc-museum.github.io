@@ -608,7 +608,7 @@
     'peyton': {
       name: 'Laroy Peyton',
       role: 'Vice Chairman of the Board of Directors',
-      org: 'Customer Success at Cisco Systems, Inc.',
+      org: 'Customer Experience Manager, Cisco Systems, Inc.',
       portrait: 'assets/bio_peyton.jpg',
       own: 'In his own words',
       paras: [
@@ -632,7 +632,7 @@
     'wilson': {
       name: 'Pete Wilson',
       role: 'Board of Directors',
-      org: 'Customer Success Executive, Cisco Systems, INC.',
+      org: 'Customer Experience Manager, Cisco Systems, Inc.',
       portrait: 'assets/bio_wilson.png',
       own: 'In his own words',
       paras: [
