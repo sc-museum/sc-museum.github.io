@@ -51,6 +51,7 @@
 <!-- @css css/wayfinding.css -->
 <!-- @css css/battlefield-film.css -->
 <!-- @css css/entrance.css -->
+<!-- @css css/videos-menu.css -->
 </head>
 <body>
 <div class="ent" id="entrance" role="dialog" aria-modal="true" aria-label="Museum entrance">
@@ -136,6 +137,13 @@ var d=new Date();if(d.getMonth()===11&&d.getDate()<=25)e.className+=' ent-xmas';
           </div>
         </div>
       </div>
+      <div class="nav-videos">
+        <button type="button" class="nav-videos-toggle" aria-expanded="false" aria-controls="nav-videos-panel">Videos <span aria-hidden="true">▾</span></button>
+        <div class="nav-videos-panel" id="nav-videos-panel" hidden>
+          <div class="nav-videos-cols"></div>
+          <div class="nav-videos-foot"><button type="button" class="nav-videos-all">All films in the Auditorium →</button></div>
+        </div>
+      </div>
       <button data-goto="people">Honor Roll</button>
       <button data-goto="give">Support</button>
       <button type="button" class="nav-write" data-contact-jump>Write to Us</button>
@@ -194,6 +202,7 @@ var d=new Date();if(d.getMonth()===11&&d.getDate()<=25)e.className+=' ent-xmas';
 <!-- @js js/engage.js -->
 <!-- @js js/lobby.js -->
 <!-- @js js/films.js -->
+<!-- @js js/videos-menu.js -->
 <!-- @js js/signal-yard.js -->
 <!-- @js js/weather-map.js -->
 <!-- @js js/fort-gordon.js -->
