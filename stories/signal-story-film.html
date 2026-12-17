@@ -1,0 +1,376 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline' https://www.googletagmanager.com; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' data: https://fonts.gstatic.com; img-src 'self' https://sc-museum.github.io data: blob: https://img.youtube.com https://*.google-analytics.com https://*.googletagmanager.com; media-src 'self' blob:; frame-src 'self' https://www.youtube.com https://www.youtube-nocookie.com; connect-src 'self' https://formsubmit.co https://*.google-analytics.com https://*.analytics.google.com https://*.googletagmanager.com; object-src 'none'; base-uri 'self'; form-action 'self' https://formsubmit.co; upgrade-insecure-requests">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>From Flags to Fiber: The Signal Story, 1860 to Today · Signal &amp; Cyber Corps Museum Society</title>
+<!-- film-meta -->
+<meta name="description" content="A narrated, animated film about The Signal Story, 1860 to Today from the The Signal Story of the Signal &amp; Cyber Corps Museum Society's virtual museum. Free to watch.">
+<link rel="canonical" href="https://sc-museum.github.io/stories/signal-story-film.html">
+<meta property="og:type" content="video.other">
+<meta property="og:site_name" content="Signal &amp; Cyber Corps Museum Society">
+<meta property="og:title" content="From Flags to Fiber: The Signal Story, 1860 to Today">
+<meta property="og:description" content="A narrated, animated film about The Signal Story, 1860 to Today from the The Signal Story of the Signal &amp; Cyber Corps Museum Society's virtual museum. Free to watch.">
+<meta property="og:url" content="https://sc-museum.github.io/stories/signal-story-film.html">
+<meta property="og:image" content="https://sc-museum.github.io/assets/nara/ss-semaphore-wigwag.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="From Flags to Fiber: The Signal Story, 1860 to Today">
+<meta name="twitter:description" content="A narrated, animated film about The Signal Story, 1860 to Today from the The Signal Story of the Signal &amp; Cyber Corps Museum Society's virtual museum. Free to watch.">
+<meta name="twitter:image" content="https://sc-museum.github.io/assets/nara/ss-semaphore-wigwag.jpg">
+<!-- /film-meta -->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700&family=Source+Sans+3:wght@400;600&family=JetBrains+Mono:wght@500&family=Spectral:ital@1&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="story.css?v=6">
+</head>
+<body>
+<div class="wrap">
+<div class="stage" id="stage" role="img" aria-label="Animated story of the Signal Corps from wig-wag flags in 1860 to data networks and cyber operations, and of Fort Gordon as its regimental home">
+  <svg class="map" viewBox="0 0 780 600" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+    <defs>
+      <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#15171a"/><stop offset=".7" stop-color="#22231f"/><stop offset="1" stop-color="#3a2e1d"/></linearGradient>
+      <pattern id="grain" width="6" height="6" patternUnits="userSpaceOnUse"><circle cx="1" cy="1" r=".6" fill="rgba(224,188,74,.10)"/></pattern>
+      <radialGradient id="glow"><stop offset="0" stop-color="#e0bc4a" stop-opacity=".9"/><stop offset="1" stop-color="#e0bc4a" stop-opacity="0"/></radialGradient>
+    </defs>
+    <rect width="780" height="600" fill="url(#sky)"/>
+    <rect width="780" height="600" fill="url(#grain)"/>
+    <g font-family="Barlow Condensed, sans-serif" font-weight="600" font-size="15" letter-spacing="1.5">
+
+    <!-- two hills, a valley between -->
+    <g class="lay" id="L-hills">
+      <path d="M0 440 C60 330 200 300 260 360 C300 400 340 430 400 440 C460 420 520 330 620 320 C700 312 760 360 780 380 L780 600 L0 600 Z" fill="#2a2418"/>
+      <path d="M0 520 C160 480 300 500 420 510 C560 520 680 490 780 500 L780 600 L0 600 Z" fill="#1d1810"/>
+    </g>
+
+    <!-- the wig-wag station and the observer on the far hill -->
+    <g class="lay" id="L-wigwag">
+      <g fill="#e6d9b8" stroke="#e6d9b8" stroke-width="3" stroke-linecap="round">
+        <circle cx="150" cy="276" r="7" stroke="none"/>
+        <path d="M150 284 V310 M150 310 L142 330 M150 310 L158 330 M150 292 L160 300" fill="none"/>
+      </g>
+      <g>
+        <animateTransform attributeName="transform" type="rotate" values="-38 160 300;34 160 300;-38 160 300" dur="1.8s" repeatCount="indefinite"/>
+        <line x1="160" y1="300" x2="160" y2="196" stroke="#a07d4a" stroke-width="3"/>
+        <rect x="160" y="196" width="40" height="34" fill="#e6d9b8"/>
+        <rect x="172" y="205" width="16" height="16" fill="#b8453a"/>
+      </g>
+      <!-- observer with a telescope on the far hill -->
+      <g fill="#e6d9b8" stroke="#e6d9b8" stroke-width="3" stroke-linecap="round">
+        <circle cx="640" cy="270" r="7" stroke="none"/>
+        <path d="M640 278 V304 M640 304 L633 322 M640 304 L647 322 M640 286 L626 288" fill="none"/>
+        <path d="M612 296 L604 322 M612 296 L620 322" fill="none" stroke="#a07d4a" stroke-width="2"/>
+        <rect x="596" y="282" width="32" height="8" rx="2" stroke="none" transform="rotate(-8 612 286)" fill="#d08a4e"/>
+      </g>
+      <line class="draw" pathLength="1" x1="206" y1="226" x2="594" y2="282" stroke="#e0bc4a" stroke-width="1.4" opacity=".55"/>
+      <g fill="#e0bc4a">
+        <circle r="4"><animateMotion path="M206 226 L594 282" dur="2.2s" repeatCount="indefinite"/></circle>
+        <circle r="4"><animateMotion path="M206 226 L594 282" dur="2.2s" begin=".73s" repeatCount="indefinite"/></circle>
+        <circle r="4"><animateMotion path="M206 226 L594 282" dur="2.2s" begin="1.46s" repeatCount="indefinite"/></circle>
+      </g>
+      <text x="150" y="372" fill="#e0bc4a" text-anchor="middle">WIG-WAG FLAG</text>
+      <text x="630" y="362" fill="#e0bc4a" text-anchor="middle">ORDERS AND OBSERVATIONS</text>
+    </g>
+
+    <!-- the race: a flag message against a rider (left half) -->
+    <g class="lay" id="L-race">
+      <text x="40" y="190" fill="#e0bc4a" font-size="18">ACROSS A BATTLEFIELD</text>
+      <line x1="388" y1="214" x2="388" y2="440" stroke="#8a7650" stroke-width="1.5" stroke-dasharray="4 5"/>
+      <!-- lane 1: the flag message -->
+      <g transform="translate(40 236)"><line x1="6" y1="0" x2="6" y2="52" stroke="#a07d4a" stroke-width="3"/><rect x="6" y="0" width="24" height="20" fill="#e6d9b8"/><rect x="13" y="5" width="10" height="10" fill="#b8453a"/></g>
+      <path class="draw" pathLength="1" d="M84 262 H376" fill="none" stroke="#e0bc4a" stroke-width="4" style="transition-duration:1.4s;transition-delay:.6s"/>
+      <g transform="translate(374 262)"><g class="node" style="transition-delay:1.9s"><path d="M0 -9 L14 0 L0 9 Z" fill="#e0bc4a"/></g></g>
+      <text x="84" y="300" fill="#e6d9b8">WIG-WAG FLAG SIGNALING</text>
+      <!-- lane 2: the rider -->
+      <g>
+        <animateTransform attributeName="transform" type="translate" values="0 0;150 0" dur="14s" repeatCount="indefinite"/>
+        <g transform="translate(70 392)" fill="#d08a4e">
+          <ellipse cx="0" cy="0" rx="26" ry="11"/>
+          <path d="M20 -6 L34 -22 L42 -20 L30 0 Z"/>
+          <path d="M-16 6 L-22 30 M-8 8 L-4 30 M12 8 L8 30 M18 6 L26 30" stroke="#d08a4e" stroke-width="4" fill="none"/>
+          <path d="M-26 -4 Q-36 0 -34 14" stroke="#d08a4e" stroke-width="4" fill="none"/>
+          <circle cx="-2" cy="-30" r="6" fill="#e6d9b8"/><path d="M-2 -24 L-2 -10" stroke="#e6d9b8" stroke-width="4"/>
+        </g>
+      </g>
+      <text x="40" y="460" fill="#e6d9b8">A RIDER CARRYING THE ORDERS</text>
+      <text x="40" y="496" fill="#b8ab8e" font-size="13">ORDERS AND OBSERVATIONS, FASTER THAN A RIDER</text>
+    </g>
+
+    <!-- telegraph poles and a heliograph (right half) -->
+    <g class="lay" id="L-tele">
+      <line x1="430" y1="470" x2="770" y2="470" stroke="#5a4b38" stroke-width="2"/>
+      <g stroke="#a07d4a" stroke-width="5">
+        <line x1="456" y1="470" x2="456" y2="300"/><line x1="556" y1="470" x2="556" y2="300"/><line x1="656" y1="470" x2="656" y2="300"/><line x1="756" y1="470" x2="756" y2="300"/>
+      </g>
+      <g stroke="#a07d4a" stroke-width="3"><line x1="436" y1="312" x2="476" y2="312"/><line x1="536" y1="312" x2="576" y2="312"/><line x1="636" y1="312" x2="676" y2="312"/><line x1="736" y1="312" x2="776" y2="312"/></g>
+      <path class="draw" pathLength="1" d="M436 310 Q486 330 536 310 Q586 330 636 310 Q686 330 736 310 M476 310 Q526 330 576 310 Q626 330 676 310 Q726 330 776 310" fill="none" stroke="#d08a4e" stroke-width="1.8"/>
+      <g fill="#e0bc4a"><circle class="pulse" cx="486" cy="320" r="3.5"/><circle class="pulse" cx="586" cy="320" r="3.5" style="animation-delay:.4s"/><circle class="pulse" cx="686" cy="320" r="3.5" style="animation-delay:.8s"/></g>
+      <text x="456" y="286" fill="#e0bc4a">TELEGRAPH</text>
+      <!-- the heliograph on its tripod catches the sun -->
+      <circle cx="730" cy="190" r="22" fill="#e0bc4a" opacity=".9"/>
+      <circle cx="730" cy="190" r="44" fill="url(#glow)" opacity=".35"/>
+      <g stroke="#8a7650" stroke-width="3"><line x1="606" y1="408" x2="586" y2="466"/><line x1="606" y1="408" x2="626" y2="466"/><line x1="606" y1="408" x2="606" y2="466"/></g>
+      <g transform="translate(606 394)"><g class="node" style="transition-delay:.6s"><circle r="15" fill="#2a2418" stroke="#e0bc4a" stroke-width="3"/><circle r="8" fill="#e6d9b8"/></g></g>
+      <path class="pulse" d="M592 386 L470 356 M592 392 L470 386" stroke="#e6d9b8" stroke-width="2" fill="none"/>
+      <text x="606" y="496" fill="#e0bc4a" text-anchor="middle">HELIOGRAPH</text>
+      <text x="606" y="520" fill="#b8ab8e" font-size="13" text-anchor="middle">THE INDIAN WARS</text>
+    </g>
+
+    <!-- the first aircraft and radio -->
+    <g class="lay" id="L-air">
+      <g>
+        <animateTransform attributeName="transform" type="translate" values="-160 0;900 -30" dur="16s" repeatCount="indefinite"/>
+        <g transform="translate(0 236)" fill="#e6d9b8" stroke="#e6d9b8">
+          <rect x="-22" y="-20" width="60" height="4" rx="2" stroke="none"/><rect x="-22" y="4" width="60" height="4" rx="2" stroke="none"/>
+          <path d="M-14 -16 V4 M30 -16 V4" stroke-width="1.6" fill="none"/>
+          <path d="M44 -2 L-100 0 L44 2" stroke-width="3.5" fill="none"/>
+          <path d="M-100 0 L-114 -18 L-104 0 Z" fill="#d08a4e" stroke="#d08a4e" stroke-width="1.5"/><path d="M-112 0 H-90" stroke="#d08a4e" stroke-width="3"/>
+          <path d="M4 8 L0 20 M20 8 L24 20" stroke-width="1.6" fill="none"/><circle cx="0" cy="22" r="4" fill="none" stroke-width="2"/><circle cx="24" cy="22" r="4" fill="none" stroke-width="2"/>
+          <path d="M48 -16 V14" stroke="#e0bc4a" stroke-width="2.5"/>
+        </g>
+      </g>
+      <text x="40" y="330" fill="#e0bc4a" font-size="18">THE ARMY'S FIRST MILITARY AIRCRAFT</text>
+      <!-- a radio mast and its waves -->
+      <g stroke="#a07d4a" stroke-width="3" fill="none"><path d="M580 490 L620 300 L660 490 M594 424 H646 M604 376 H636 M612 338 H628 M594 424 L636 376 M646 424 L604 376"/></g>
+      <line x1="620" y1="300" x2="620" y2="270" stroke="#e0bc4a" stroke-width="3"/>
+      <circle cx="620" cy="266" r="5" fill="#e0bc4a"/>
+      <g fill="none" stroke="#7fc4e8" stroke-width="2.4" stroke-linecap="round">
+        <path class="pulse" d="M596 250 a34 34 0 0 1 48 0"/><path class="pulse" d="M582 236 a54 54 0 0 1 76 0" style="animation-delay:.3s"/><path class="pulse" d="M568 222 a74 74 0 0 1 104 0" style="animation-delay:.6s"/>
+      </g>
+      <text x="620" y="520" fill="#7fc4e8" text-anchor="middle">RADIO EXPERIMENTS</text>
+      <path d="M40 490 H520" stroke="#5a4b38" stroke-width="2"/>
+    </g>
+
+    <!-- telephone and teletype (right half) -->
+    <g class="lay" id="L-phone">
+      <g transform="translate(440 300)"><g class="node"><rect width="96" height="120" rx="6" fill="#3b2c1b" stroke="#e0bc4a" stroke-width="2"/><circle cx="48" cy="36" r="16" fill="none" stroke="#e0bc4a" stroke-width="2"/><rect x="20" y="70" width="56" height="12" rx="3" fill="#e0bc4a"/><rect x="20" y="92" width="56" height="12" rx="3" fill="#8a7650"/><path d="M96 30 h14 v40 h-14" fill="none" stroke="#e0bc4a" stroke-width="3"/></g></g>
+      <path class="draw" pathLength="1" d="M536 400 Q566 440 596 400" fill="none" stroke="#d08a4e" stroke-width="3" style="transition-delay:.5s"/>
+      <g transform="translate(596 290)"><g class="node" style="transition-delay:.8s"><rect width="150" height="130" rx="6" fill="#2a2418" stroke="#d08a4e" stroke-width="2"/><rect x="14" y="86" width="122" height="30" rx="3" fill="#14110b" stroke="#8a7650"/><g fill="#8a7650"><rect x="22" y="94" width="10" height="6"/><rect x="38" y="94" width="10" height="6"/><rect x="54" y="94" width="10" height="6"/><rect x="70" y="94" width="10" height="6"/><rect x="86" y="94" width="10" height="6"/><rect x="102" y="94" width="10" height="6"/><rect x="118" y="94" width="10" height="6"/><rect x="30" y="104" width="10" height="6"/><rect x="46" y="104" width="10" height="6"/><rect x="62" y="104" width="10" height="6"/><rect x="78" y="104" width="10" height="6"/><rect x="94" y="104" width="10" height="6"/><rect x="110" y="104" width="10" height="6"/></g><rect x="30" y="-40" width="90" height="70" fill="#e6d9b8"/><g fill="#5a4630"><rect class="pulse" x="38" y="-30" width="60" height="5"/><rect class="pulse" x="38" y="-18" width="70" height="5" style="animation-delay:.3s"/><rect class="pulse" x="38" y="-6" width="50" height="5" style="animation-delay:.6s"/><rect class="pulse" x="38" y="6" width="64" height="5" style="animation-delay:.9s"/></g></g></g>
+      <text x="488" y="452" fill="#e0bc4a" text-anchor="middle">FIELD TELEPHONE</text>
+      <text x="671" y="452" fill="#e0bc4a" text-anchor="middle">TELETYPE</text>
+      <text x="590" y="500" fill="#b8ab8e" font-size="13" text-anchor="middle">TWO WORLD WARS</text>
+    </g>
+
+    <!-- satellite and microwave -->
+    <g class="lay" id="L-sat">
+      <circle cx="390" cy="900" r="460" fill="#16232b" stroke="#7fc4e8" stroke-width="2"/>
+      <ellipse cx="390" cy="236" rx="200" ry="26" fill="none" stroke="#7fc4e8" stroke-width="1" stroke-dasharray="3 6" opacity=".6"/>
+      <g>
+        <animateTransform attributeName="transform" type="translate" values="0 0;0 -8;0 0" dur="4s" repeatCount="indefinite"/>
+        <g transform="translate(390 210)"><rect x="-14" y="-10" width="28" height="20" rx="3" fill="#e6d9b8"/><rect x="-62" y="-7" width="42" height="14" fill="#2a3e52" stroke="#7fc4e8"/><rect x="20" y="-7" width="42" height="14" fill="#2a3e52" stroke="#7fc4e8"/><line x1="0" y1="10" x2="0" y2="20" stroke="#e6d9b8" stroke-width="2"/></g>
+      </g>
+      <text x="462" y="196" fill="#7fc4e8">SATELLITE</text>
+      <!-- earth stations -->
+      <g fill="none" stroke="#e6d9b8" stroke-width="3"><path d="M128 486 a24 24 0 0 0 44 -14"/><path d="M150 480 V506"/><path d="M608 472 a24 24 0 0 0 44 14"/><path d="M630 480 V506"/></g>
+      <path class="draw" pathLength="1" d="M152 474 L388 222 M628 474 L392 222" fill="none" stroke="#7fc4e8" stroke-width="1.6" opacity=".7"/>
+      <g fill="#7fc4e8">
+        <circle r="3.5"><animateMotion path="M152 474 L388 222" dur="2s" repeatCount="indefinite"/></circle>
+        <circle r="3.5"><animateMotion path="M392 222 L628 474" dur="2s" begin="1s" repeatCount="indefinite"/></circle>
+      </g>
+      <!-- microwave relay towers -->
+      <g stroke="#a07d4a" stroke-width="3" fill="none"><path d="M250 462 V350 M240 462 L250 380 L260 462 M530 462 V350 M520 462 L530 380 L540 462"/></g>
+      <g fill="#e0bc4a"><path d="M250 344 l22 -10 v20 z"/><path d="M530 344 l-22 -10 v20 z"/></g>
+      <path class="pulse" d="M276 344 H504" stroke="#e0bc4a" stroke-width="2" stroke-dasharray="8 6"/>
+      <text x="390" y="330" fill="#e0bc4a" text-anchor="middle">MICROWAVE RELAY</text>
+    </g>
+
+    <!-- data networks -->
+    <g class="lay" id="L-fiber">
+      <g fill="none" stroke-width="2.2" stroke-linecap="round" opacity=".9">
+        <path class="draw" pathLength="1" d="M-10 470 C160 420 260 520 390 460 C520 400 620 500 790 450" stroke="#7fc4e8"/>
+        <path class="draw" pathLength="1" d="M-10 480 C160 430 260 530 390 470 C520 410 620 510 790 460" stroke="#e0bc4a" style="transition-delay:.3s"/>
+        <path class="draw" pathLength="1" d="M-10 490 C160 440 260 540 390 480 C520 420 620 520 790 470" stroke="#d08a4e" style="transition-delay:.6s"/>
+      </g>
+      <g stroke="#7fc4e8" stroke-width="1.6" opacity=".7" fill="none">
+        <path d="M120 230 L280 190 L390 300 L520 200 L660 250 M120 230 L200 340 L390 300 L560 360 L660 250 M280 190 L520 200 M200 340 L560 360"/>
+      </g>
+      <g fill="#7fc4e8">
+        <circle r="3.5"><animateMotion path="M120 230 L280 190 L390 300 L520 200 L660 250" dur="3s" repeatCount="indefinite"/></circle>
+        <circle r="3.5"><animateMotion path="M660 250 L560 360 L390 300 L200 340 L120 230" dur="3.4s" repeatCount="indefinite"/></circle>
+        <circle r="3.5" fill="#e0bc4a"><animateMotion path="M280 190 L520 200" dur="1.6s" repeatCount="indefinite"/></circle>
+      </g>
+      <g fill="#16232b" stroke="#7fc4e8" stroke-width="2">
+        <g transform="translate(120 230)"><g class="node"><rect x="-20" y="-16" width="40" height="32" rx="4"/></g></g>
+        <g transform="translate(280 190)"><g class="node" style="transition-delay:.2s"><rect x="-20" y="-16" width="40" height="32" rx="4"/></g></g>
+        <g transform="translate(520 200)"><g class="node" style="transition-delay:.4s"><rect x="-20" y="-16" width="40" height="32" rx="4"/></g></g>
+        <g transform="translate(660 250)"><g class="node" style="transition-delay:.6s"><rect x="-20" y="-16" width="40" height="32" rx="4"/></g></g>
+        <g transform="translate(200 340)"><g class="node" style="transition-delay:.8s"><rect x="-20" y="-16" width="40" height="32" rx="4"/></g></g>
+        <g transform="translate(560 360)"><g class="node" style="transition-delay:1s"><rect x="-20" y="-16" width="40" height="32" rx="4"/></g></g>
+      </g>
+      <g transform="translate(390 300)"><g class="node" style="transition-delay:1.2s"><path d="M0 -36 L30 -24 V4 Q30 28 0 40 Q-30 28 -30 4 V-24 Z" fill="#16232b" stroke="#e0bc4a" stroke-width="2.5"/><circle class="pulse" r="7" fill="#e0bc4a"/></g></g>
+      <text x="390" y="408" fill="#7fc4e8" text-anchor="middle" font-size="18">DATA NETWORKS · CYBER OPERATIONS</text>
+      <text x="740" y="540" fill="#e0bc4a" text-anchor="end">FIBER</text>
+    </g>
+
+    <!-- Camp Gordon to Fort Gordon -->
+    <g class="lay" id="L-post">
+      <path class="draw" pathLength="1" d="M70 370 H710" stroke="#d08a4e" stroke-width="3" fill="none"/>
+      <g transform="translate(150 290)"><g class="node" style="transition-delay:.3s">
+        <g fill="#3b2c1b" stroke="#e6d9b8" stroke-width="1.6"><rect x="-70" y="-10" width="60" height="40"/><path d="M-74 -10 L-40 -30 L-6 -10 Z"/><rect x="10" y="-10" width="60" height="40"/><path d="M6 -10 L40 -30 L74 -10 Z"/></g>
+        <circle cx="0" cy="80" r="9" fill="#e0bc4a"/>
+      </g></g>
+      <g transform="translate(390 290)"><g class="node" style="transition-delay:1.3s">
+        <g fill="#3b2c1b" stroke="#e6d9b8" stroke-width="1.6"><rect x="-60" y="-20" width="120" height="50"/><path d="M-66 -20 L0 -44 L66 -20 Z"/></g>
+        <line x1="0" y1="-44" x2="0" y2="-84" stroke="#a07d4a" stroke-width="2"/><rect x="0" y="-84" width="22" height="16" fill="#e6d9b8"/><rect x="6" y="-80" width="9" height="8" fill="#b8453a"/>
+        <circle cx="0" cy="80" r="9" fill="#e0bc4a"/>
+      </g></g>
+      <g transform="translate(630 290)"><g class="node" style="transition-delay:2.3s">
+        <g stroke="#e0bc4a" stroke-width="4" fill="none"><path d="M-60 30 V-30 M60 30 V-30"/></g>
+        <rect x="-70" y="-50" width="140" height="28" rx="3" fill="#2a2418" stroke="#e0bc4a" stroke-width="2"/>
+        <text x="0" y="-30" fill="#e0bc4a" text-anchor="middle" font-size="16">FORT GORDON</text>
+        <circle class="pulse" cx="0" cy="80" r="11" fill="#e0bc4a"/>
+      </g></g>
+      <g font-size="30" font-weight="700" fill="#e0bc4a" text-anchor="middle"><text x="150" y="420">1941</text><text x="390" y="420">1948</text><text x="630" y="420">1956</text></g>
+      <g fill="#e6d9b8" text-anchor="middle" font-size="14"><text x="150" y="446">CAMP GORDON BUILT</text><text x="150" y="466">DIVISION TRAINING POST</text><text x="390" y="446">SIGNAL CORPS</text><text x="390" y="466">TRAINING CENTER</text><text x="630" y="446">MADE PERMANENT</text><text x="630" y="466">RENAMED FORT GORDON</text></g>
+    </g>
+
+    <!-- the regiment's emblem: crossed signal flags (left half) -->
+    <g class="lay" id="L-regt">
+      <g transform="translate(200 300)"><g class="node">
+        <g><line x1="-90" y1="110" x2="70" y2="-90" stroke="#a07d4a" stroke-width="5"/><rect x="20" y="-90" width="60" height="50" fill="#e6d9b8" transform="rotate(0)"/><rect x="38" y="-76" width="22" height="22" fill="#b8453a"/></g>
+        <g><line x1="90" y1="110" x2="-70" y2="-90" stroke="#a07d4a" stroke-width="5"/><rect x="-80" y="-90" width="60" height="50" fill="#b8453a"/><rect x="-62" y="-76" width="22" height="22" fill="#e6d9b8"/></g>
+        <circle cx="0" cy="22" r="16" fill="#e0bc4a"/>
+      </g></g>
+      <text x="200" y="460" fill="#e0bc4a" text-anchor="middle" font-size="18">SIGNAL CORPS REGIMENT</text>
+      <text x="200" y="486" fill="#e6d9b8" text-anchor="middle">REGIMENTAL HOME: FORT GORDON</text>
+    </g>
+
+    <!-- guidons on the march (left half) -->
+    <g class="lay" id="L-guidon">
+      <g transform="translate(70 0)"><g class="node">
+        <line x1="0" y1="200" x2="0" y2="470" stroke="#a07d4a" stroke-width="4"/>
+        <path d="M2 206 H120 L92 246 L120 286 H2 Z" fill="#d08a4e"/><circle cx="46" cy="246" r="14" fill="#e6d9b8"/>
+      </g></g>
+      <g transform="translate(200 30)"><g class="node" style="transition-delay:.6s">
+        <line x1="0" y1="200" x2="0" y2="470" stroke="#a07d4a" stroke-width="4"/>
+        <path d="M2 206 H120 L92 246 L120 286 H2 Z" fill="#d08a4e"/><circle cx="46" cy="246" r="14" fill="#e6d9b8"/>
+      </g></g>
+      <g transform="translate(330 0)"><g class="node" style="transition-delay:1.2s">
+        <line x1="0" y1="200" x2="0" y2="470" stroke="#a07d4a" stroke-width="4"/>
+        <path d="M2 206 H70 L52 246 L70 286 H2 Z" fill="#d08a4e"/><circle cx="30" cy="246" r="11" fill="#e6d9b8"/>
+      </g></g>
+      <text x="40" y="530" fill="#e0bc4a">SWALLOW-TAILED · BRANCH AND LINEAGE AT A GLANCE</text>
+    </g>
+
+    <!-- two regiments, one lineage -->
+    <g class="lay" id="L-two">
+      <path class="draw" pathLength="1" d="M390 470 C390 400 220 420 220 360" fill="none" stroke="#e0bc4a" stroke-width="3"/>
+      <path class="draw" pathLength="1" d="M390 470 C390 400 560 420 560 360" fill="none" stroke="#7fc4e8" stroke-width="3" style="transition-delay:.5s"/>
+      <circle class="pulse" cx="390" cy="470" r="9" fill="#e6d9b8"/>
+      <g transform="translate(220 250)"><g class="node" style="transition-delay:1s">
+        <path d="M0 -100 L80 -76 V10 Q80 76 0 106 Q-80 76 -80 10 V-76 Z" fill="#2a2418" stroke="#e0bc4a" stroke-width="3"/>
+        <line x1="-34" y1="30" x2="30" y2="-50" stroke="#a07d4a" stroke-width="3"/><rect x="10" y="-50" width="26" height="22" fill="#e6d9b8"/><rect x="18" y="-44" width="10" height="10" fill="#b8453a"/>
+        <line x1="34" y1="30" x2="-30" y2="-50" stroke="#a07d4a" stroke-width="3"/><rect x="-36" y="-50" width="26" height="22" fill="#b8453a"/><rect x="-28" y="-44" width="10" height="10" fill="#e6d9b8"/>
+        <text x="0" y="62" fill="#e0bc4a" text-anchor="middle" font-size="17">SIGNAL CORPS</text>
+        <text x="0" y="82" fill="#e6d9b8" text-anchor="middle" font-size="13">EST. 1860</text>
+      </g></g>
+      <g transform="translate(560 250)"><g class="node" style="transition-delay:1.6s">
+        <path d="M0 -100 L80 -76 V10 Q80 76 0 106 Q-80 76 -80 10 V-76 Z" fill="#16232b" stroke="#7fc4e8" stroke-width="3"/>
+        <g fill="none" stroke="#7fc4e8" stroke-width="2"><path d="M-36 -40 L0 -60 L36 -40 L36 0 L0 20 L-36 0 Z"/><path d="M-36 -40 L0 -20 L36 -40 M0 -20 V20"/></g>
+        <circle class="pulse" cx="0" cy="-20" r="5" fill="#e0bc4a"/>
+        <text x="0" y="62" fill="#7fc4e8" text-anchor="middle" font-size="17">CYBER</text>
+        <text x="0" y="82" fill="#e6d9b8" text-anchor="middle" font-size="13">BRANCH · 2014</text>
+      </g></g>
+      <text x="390" y="502" fill="#e6d9b8" text-anchor="middle">FORT GORDON</text>
+      <text x="390" y="534" fill="#e0bc4a" text-anchor="middle" font-size="14">WHOEVER CONTROLS THE FLOW OF INFORMATION SHAPES THE FIGHT</text>
+    </g>
+
+    <!-- the through-line: each generation built on the last -->
+    <g class="lay" id="L-band" font-size="15" text-anchor="middle">
+      <rect x="30" y="96" width="720" height="38" rx="4" fill="rgba(18,19,15,.7)" stroke="#3f3b30"/>
+      <g fill="#6d6250"><text x="90" y="121">FLAGS</text><text x="210" y="121">TELEGRAPH</text><text x="330" y="121">RADIO</text><text x="450" y="121">TELEPHONE</text><text x="570" y="121">SATELLITE</text><text x="690" y="121">NETWORKS</text></g>
+      <g fill="#5a4b38"><text x="150" y="121">›</text><text x="270" y="121">›</text><text x="390" y="121">›</text><text x="510" y="121">›</text><text x="630" y="121">›</text></g>
+    </g>
+    <g class="lay" id="L-h1" text-anchor="middle"><rect x="50" y="128" width="80" height="3" fill="#e0bc4a"/><text x="90" y="121" fill="#e0bc4a">FLAGS</text></g>
+    <g class="lay" id="L-h2" text-anchor="middle"><rect x="160" y="128" width="100" height="3" fill="#e0bc4a"/><text x="210" y="121" fill="#e0bc4a">TELEGRAPH</text></g>
+    <g class="lay" id="L-h3" text-anchor="middle"><rect x="290" y="128" width="80" height="3" fill="#e0bc4a"/><text x="330" y="121" fill="#e0bc4a">RADIO</text></g>
+    <g class="lay" id="L-h4" text-anchor="middle"><rect x="400" y="128" width="100" height="3" fill="#e0bc4a"/><text x="450" y="121" fill="#e0bc4a">TELEPHONE</text></g>
+    <g class="lay" id="L-h5" text-anchor="middle"><rect x="520" y="128" width="100" height="3" fill="#7fc4e8"/><text x="570" y="121" fill="#7fc4e8">SATELLITE</text></g>
+    <g class="lay" id="L-h6" text-anchor="middle"><rect x="640" y="128" width="100" height="3" fill="#7fc4e8"/><text x="690" y="121" fill="#7fc4e8">NETWORKS</text></g>
+    </g>
+  </svg>
+  <div class="flash" id="flash"></div>
+  <div class="dim" id="dim"></div>
+  <figure class="photo" id="photo"><img id="photoImg" alt=""><figcaption id="photoCap"></figcaption></figure>
+  <div class="date" id="date"></div>
+  <div class="stat" id="stat"><b id="statN"></b><span id="statL"></span></div>
+  <div class="trio" id="trio"></div>
+  <div class="panel" id="panel"></div>
+  <div class="card on" id="card"></div>
+</div>
+
+<div class="cap" id="cap" aria-live="polite"></div>
+<div class="ctrl">
+  <button id="prev" aria-label="Previous scene">⏮</button>
+  <button id="play" aria-label="Play or pause">▶ Play</button>
+  <button id="next" aria-label="Next scene">⏭</button>
+  <div class="dots" id="dots"></div>
+  <button id="mus" class="tog" aria-pressed="true" title="Music on or off">♪ Music</button>
+  <button id="nar" class="tog" aria-pressed="true" title="Narration on or off">🗣 Narration</button>
+</div>
+<p class="note">Facts from the museum's Signal Story room; the Cyber branch's founding date, September 1, 2014, also appears in the Auditorium's This Month in History calendar. Photographs from the National Archives (NAID 531057; photos 111-SC-95047 and 111-SC-88156), with the room's own pictures of the Fort Gordon doorway, the First World War recruiting poster and a Signal guidon. Pictures: public domain, credited in each caption. The drawings are a museum illustration. The music is an original score your browser plays as you watch; the narration uses your device's built-in voice.</p>
+<p class="note"><a href="../index.html#room-signal-story" target="_top">← The Signal Story, Signal &amp; Cyber Corps Museum Society virtual museum</a></p>
+</div>
+
+<script>
+window.STORY={sfx:"audio/signal-story-film/sfx/",key:2,
+photos:{
+  wigwag:{src:"../assets/nara/ss-semaphore-wigwag.jpg",cap:"Semaphore and wigwag side by side: the two soldiers on the ends wigwag with single flags while the two in the center send semaphore.",credit:"National Archives, photo 111-SC-95047 · public domain"},
+  pikes:{src:"../assets/nara/ss-pikes-peak.jpg",cap:"Military signaling from Pikes Peak to Colorado Springs, Colorado.",credit:"National Archives, photo 111-SC-88156 · public domain",fit:true},
+  sf1906:{src:"../assets/archives/ss-sf1906.jpg",cap:"Signal Corps soldiers and a civilian sit at tables of telegraph instruments in a temporary office set up after the 1906 San Francisco earthquake.",credit:"National Archives, NAID 531057 · public domain"},
+  poster:{src:"../assets/signal_poster.jpg",cap:"A First World War recruiting poster for the U.S. Army Signal Corps.",credit:"WWI recruiting poster, from the Signal Story room",fit:true},
+  home:{src:"../assets/signal_home_sign.jpg",cap:"“Home of the Signal Corps Regiment,” lettered over a doorway at Fort Gordon.",credit:"From the Signal Story room",fit:true},
+  guidon:{src:"../assets/flags.jpg",cap:"Uncasing a Signal Corps guidon.",credit:"From the Signal Story room",fit:true}
+},
+scenes:[
+ {part:"title",fx:["flag"],sfx:"Signal flags snapping in the wind on a hilltop|4",lay:["hills","wigwag"],card:'<div class="k">SIGNAL &amp; CYBER CORPS MUSEUM SOCIETY</div><h1>From Flags to Fiber</h1><p>How a Civil War signal detail became the Army\'s nerve system, and how Fort Gordon became its home</p><div class="rule"></div>',
+  cap:"An animated story from The Signal Story room.",
+  say:"From flags to fiber. The story of the Signal Corps, and how Fort Gordon became its home.",min:6},
+ {part:"tension",sfx:"A quill pen scratching on paper in a quiet room, a clock ticking|4",date:"JUNE 21, 1860",lay:["hills","wigwag","band","h1"],
+  cap:"The U.S. Army Signal Corps was established on <b>June 21, 1860</b>, when Congress created the position of Signal Officer and <b>Major Albert J. Myer</b> began organizing a dedicated communications service for the Army.",
+  say:"The United States Army Signal Corps was established on June twenty-first, 1860, when Congress created the position of Signal Officer. Major Albert J. Myer began organizing a dedicated communications service for the Army.",min:11},
+ {part:"drive",fx:["flag"],sfx:"A horse galloping across a field, flags snapping overhead|4",date:"THE CIVIL WAR",lay:["race","band","h1"],photo:["wigwag","right"],
+  cap:"Myer's <b>wig-wag</b> flag signaling, developed in the years before the Civil War, gave field commanders something they had never reliably had: the ability to pass orders and observations across a battlefield <b>faster than a rider could carry them</b>.",
+  say:"Myer's wig-wag flag signaling gave field commanders something they had never reliably had. They could pass orders and observations across a battlefield faster than a rider could carry them.",min:11},
+ {part:"wire",fx:["telegraph"],sfx:"A telegraph key tapping Morse code, wind on open plains|4",date:"THE INDIAN WARS",lay:["tele","band","h2"],photo:["pikes","inset"],
+  cap:"Over the following century the Corps carried that mission through every generation of technology it touched, beginning with the <b>telegraph</b> and the <b>heliograph</b> in the Indian Wars.",
+  say:"Over the following century the Corps carried that mission through every generation of technology it touched. In the Indian Wars, that meant the telegraph and the heliograph.",min:10},
+ {part:"wire",fx:["telegraph"],sfx:"Several telegraph sounders clicking in a busy office|4",date:"1906 · SAN FRANCISCO",lay:["tele","band","h2"],photo:["sf1906","inset"],
+  cap:"After the <b>1906 San Francisco earthquake</b>, Signal Corps soldiers and a civilian sit at tables of telegraph instruments in a temporary office.",
+  say:"After the San Francisco earthquake of 1906, Signal Corps soldiers set up a temporary office full of telegraph instruments.",min:9},
+ {part:"build",fx:["static"],sfx:"An early biplane engine passing overhead, then crackling radio static|4",date:"1900s – 1910s",lay:["air","band","h3"],
+  cap:"In the 1900s and 1910s the Corps brought the Army <b>its first military aircraft</b> and carried out <b>radio experiments</b>.",
+  say:"In the nineteen hundreds and nineteen tens came the Army's first military aircraft, and experiments with radio.",min:9},
+ {part:"march",fx:["ring"],sfx:"A field telephone crank ringing, then a teletype printing|4",date:"TWO WORLD WARS",lay:["phone","band","h4"],photo:["poster","inset"],
+  cap:"In two World Wars: <b>battlefield telephone and teletype</b>. A First World War poster called for recruits: “If you are an electrician, mechanic or a telegraph operator you belong in the U.S. Army Signal Corps. If you are not we will train you. Get in now.”",
+  say:"In two world wars it was the battlefield telephone and the teletype. A recruiting poster from the First World War put it plainly. If you are an electrician, mechanic or a telegraph operator, you belong in the Army Signal Corps. If you are not, we will train you. Get in now.",min:13},
+ {part:"calm",fx:["beeps"],sfx:"Soft electronic beeps from a satellite tracking station|4",date:"THE COLD WAR",lay:["sat","band","h5"],
+  cap:"In the Cold War: <b>satellite and microwave systems</b>.",
+  say:"In the Cold War, satellite and microwave systems.",min:8},
+ {part:"drive",fx:["data"],sfx:"A modern server room humming, quick digital chirps|4",date:"TODAY",lay:["fiber","band","h6"],
+  cap:"And today, <b>data networks and cyber operations</b>. Each generation of Signaleers built on the last.",
+  say:"And today, data networks and cyber operations. Each generation of Signaleers built on the last.",min:9},
+ {part:"build",sfx:"Soldiers marching on a dirt road, a distant bugle|4",date:"1941 – 1956",lay:["post"],
+  cap:"Fort Gordon's own role began after the Second World War. <b>Camp Gordon</b>, built in 1941 as a division training post, was nearly deactivated when the war ended. In <b>1948</b> the Army activated the <b>Signal Corps Training Center</b> there. In <b>March 1956</b> the post was made permanent and renamed <b>Fort Gordon</b>.",
+  say:"Fort Gordon's own part in the story began after the Second World War. Camp Gordon was built in 1941 as a division training post, and it was nearly deactivated when the war ended. But in 1948 the Army activated the Signal Corps Training Center there. In March 1956 the post was made permanent and renamed Fort Gordon.",min:15},
+ {part:"held",fx:["timpani"],sfx:"A military band playing a short fanfare outdoors|4",date:"JUNE 1986",lay:["regt"],photo:["home","right"],
+  cap:"In <b>June 1986</b> the Army established the <b>U.S. Army Signal Corps Regiment</b>, with Fort Gordon as its regimental home. It has trained Signal Soldiers ever since.",
+  say:"In June 1986 the Army established the United States Army Signal Corps Regiment, with Fort Gordon as its regimental home. It has trained Signal soldiers ever since.",min:11},
+ {part:"march",fx:["flag"],sfx:"A flag unfurling in the wind at an outdoor ceremony|4",date:"SIGNAL GUIDONS",lay:["guidon"],photo:["guidon","right"],
+  cap:"The <b>guidon</b>, a small swallow-tailed flag, has marked Signal units on the march since the horse-cavalry era. Each color and device identifies a unit's <b>branch and lineage</b> at a glance.",
+  say:"The guidon, a small swallow-tailed flag, has marked Signal units on the march since the days of the horse cavalry. Each color and device tells you a unit's branch and lineage at a glance.",min:11},
+ {part:"resolve",sfx:"A deep cinematic swell with a soft digital shimmer|4",date:"FORT GORDON TODAY",lay:["two"],
+  cap:"<b>Two regiments, one lineage.</b> Fort Gordon is regimental home to both the Signal Corps, established in 1860, and the Army's newest branch, <b>Cyber</b>, created September 1, 2014, and headquartered alongside Signal at the Cyber Center of Excellence. One founding idea: whoever controls the flow of information shapes the fight.",
+  say:"Two regiments, one lineage. Today Fort Gordon is home to both the Signal Corps and the Army's newest branch, Cyber, created on September first, 2014. They are sister disciplines, built on the same founding idea. Whoever controls the flow of information shapes the fight.",min:15},
+ {part:"end",sfx:"A deep cinematic boom fading out|4",lay:["hills","wigwag"],card:'<div class="k">SIGNAL &amp; CYBER CORPS MUSEUM SOCIETY</div><h1>Secure Our Story</h1><p>From one Signal Officer in 1860 to two regiments at Fort Gordon.</p><div class="rule"></div>',
+  cap:"Signal &amp; Cyber Corps Museum Society · Secure Our Story",
+  say:"From one Signal Officer in 1860 to two regiments at Fort Gordon. Signal and Cyber Corps Museum Society. Secure our story.",min:8}
+]};
+</script>
+<script src="../audio/voice/index.js?v=2"></script>
+<script src="../js/museum-voice.js?v=1"></script>
+<script src="ios-audio.js?v=6"></script>
+<script src="transcript.js?v=1"></script>
+<script src="story-player.js?v=13"></script>
+<script src="../js/analytics.js"></script>
+</body>
+</html>

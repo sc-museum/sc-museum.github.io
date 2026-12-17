@@ -1,0 +1,300 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline' https://www.googletagmanager.com; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' data: https://fonts.gstatic.com; img-src 'self' https://sc-museum.github.io data: blob: https://img.youtube.com https://*.google-analytics.com https://*.googletagmanager.com; media-src 'self' blob:; frame-src 'self' https://www.youtube.com https://www.youtube-nocookie.com; connect-src 'self' https://formsubmit.co https://*.google-analytics.com https://*.analytics.google.com https://*.googletagmanager.com; object-src 'none'; base-uri 'self'; form-action 'self' https://formsubmit.co; upgrade-insecure-requests">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>800 Pigeons and One Message: From the Log · Signal &amp; Cyber Corps Museum Society</title>
+<!-- film-meta -->
+<meta name="description" content="A narrated, animated film about From the Log from the The Signal Story of the Signal &amp; Cyber Corps Museum Society's virtual museum. Free to watch.">
+<link rel="canonical" href="https://sc-museum.github.io/stories/log-pigeons.html">
+<meta property="og:type" content="video.other">
+<meta property="og:site_name" content="Signal &amp; Cyber Corps Museum Society">
+<meta property="og:title" content="800 Pigeons and One Message: From the Log">
+<meta property="og:description" content="A narrated, animated film about From the Log from the The Signal Story of the Signal &amp; Cyber Corps Museum Society's virtual museum. Free to watch.">
+<meta property="og:url" content="https://sc-museum.github.io/stories/log-pigeons.html">
+<meta property="og:image" content="https://sc-museum.github.io/assets/nara/logs/log-pigeons-1.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="800 Pigeons and One Message: From the Log">
+<meta name="twitter:description" content="A narrated, animated film about From the Log from the The Signal Story of the Signal &amp; Cyber Corps Museum Society's virtual museum. Free to watch.">
+<meta name="twitter:image" content="https://sc-museum.github.io/assets/nara/logs/log-pigeons-1.jpg">
+<!-- /film-meta -->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700&family=Source+Sans+3:wght@400;600&family=JetBrains+Mono:wght@500&family=Spectral:ital@1&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="story.css?v=6">
+<style>
+/* rolling end credits: paused shows the top; rolls only while the film plays */
+.card .rollbox{position:relative;width:100%;height:100%;overflow:hidden;-webkit-mask-image:linear-gradient(transparent,#000 9%,#000 91%,transparent);mask-image:linear-gradient(transparent,#000 9%,#000 91%,transparent)}
+.card .roll{position:absolute;left:0;right:0;top:0;padding:6% 4% 0;animation:roll 20s linear 1.5s forwards;animation-play-state:paused}
+.stage.playing .card .roll{animation-play-state:running}
+@keyframes roll{from{top:0;transform:translateY(0)}to{top:62%;transform:translateY(-100%)}}
+.roll h1{font-size:clamp(26px,5.4vw,52px)!important;margin:.1em 0 .5em!important}
+.roll .rk{font:600 clamp(9px,1.4vw,13px)/1.2 "JetBrains Mono",monospace;letter-spacing:.24em;color:var(--gold);margin:1.3em 0 .35em!important;text-transform:uppercase}
+.roll p{font-size:clamp(11px,1.75vw,17px)!important;line-height:1.4;margin:0 auto .3em!important;max-width:34em}
+.roll .end{font:700 clamp(20px,4vw,40px)/1.1 "Barlow Condensed",sans-serif;color:var(--txt);text-transform:uppercase;margin-top:1.2em!important}
+@media (prefers-reduced-motion:reduce){.card .roll{animation:none;position:static;padding-top:2%}.card .rollbox{overflow:auto;-webkit-mask-image:none;mask-image:none}}
+</style>
+</head>
+<body>
+<div class="wrap">
+<div class="stage" id="stage" role="img" aria-label="Animated film built from General Pershing's Cable No. 326 of November 1917 and Major Whittlesey's pigeon message of October 4, 1918">
+  <svg class="map" viewBox="0 0 780 600" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+    <defs>
+      <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#14161a"/><stop offset=".7" stop-color="#21221d"/><stop offset="1" stop-color="#352b1c"/></linearGradient>
+      <pattern id="grain" width="6" height="6" patternUnits="userSpaceOnUse"><circle cx="1" cy="1" r=".6" fill="rgba(224,188,74,.10)"/></pattern>
+      <symbol id="bird" viewBox="0 0 64 64"><path d="M10 40c4-12 16-18 28-14 4-6 12-8 14-2l6 2-6 4c0 14-12 26-26 24l4-8c-8 0-16-2-20-6z"/><circle cx="48" cy="25" r="1.6" fill="#14110b"/></symbol>
+      <symbol id="tree" viewBox="0 0 40 60"><path d="M20 2 L36 40 H4 Z"/><path d="M20 14 L38 52 H2 Z"/><rect x="17" y="50" width="6" height="10"/></symbol>
+    </defs>
+    <rect width="780" height="600" fill="url(#sky)"/>
+    <rect width="780" height="600" fill="url(#grain)"/>
+    <path d="M0 560 L780 560 L780 600 L0 600 Z" fill="#1a160f"/>
+    <line x1="0" y1="560" x2="780" y2="560" stroke="#5a4b38" stroke-width="1"/>
+    <g font-family="Barlow Condensed, sans-serif" font-weight="600" font-size="15" letter-spacing="1.5">
+
+    <!-- the loft: Lieutenant Buscall, 6 men and 800 pigeons -->
+    <g class="lay" id="L-loft">
+      <g transform="translate(60 250)">
+        <path d="M0 110 L150 30 L300 110 Z" fill="#3b2c1b" stroke="#d08a4e" stroke-width="2"/>
+        <rect x="16" y="110" width="268" height="170" fill="#2a2418" stroke="#d08a4e" stroke-width="2"/>
+        <g fill="#14110b" stroke="#8a7650" stroke-width="1.2">
+          <rect x="34" y="128" width="40" height="30" rx="14"/><rect x="88" y="128" width="40" height="30" rx="14"/><rect x="142" y="128" width="40" height="30" rx="14"/><rect x="196" y="128" width="40" height="30" rx="14"/>
+          <rect x="34" y="172" width="40" height="30" rx="14"/><rect x="88" y="172" width="40" height="30" rx="14"/><rect x="142" y="172" width="40" height="30" rx="14"/><rect x="196" y="172" width="40" height="30" rx="14"/>
+          <rect x="34" y="216" width="40" height="30" rx="14"/><rect x="88" y="216" width="40" height="30" rx="14"/><rect x="142" y="216" width="40" height="30" rx="14"/><rect x="196" y="216" width="40" height="30" rx="14"/>
+        </g>
+        <rect x="6" y="262" width="288" height="8" fill="#6a5434"/>
+        <g fill="#e6d9b8">
+          <g transform="translate(40 128)"><g class="node"><use href="#bird" width="30" height="30"/></g></g>
+          <g transform="translate(148 172)"><g class="node" style="transition-delay:.3s"><use href="#bird" width="30" height="30"/></g></g>
+          <g transform="translate(202 128)"><g class="node" style="transition-delay:.5s"><use href="#bird" width="30" height="30"/></g></g>
+          <g transform="translate(94 216)"><g class="node" style="transition-delay:.7s"><use href="#bird" width="30" height="30"/></g></g>
+          <g transform="translate(40 238)"><g class="node" style="transition-delay:.9s"><use href="#bird" width="34" height="34"/></g></g>
+          <g transform="translate(230 236)"><g class="node" style="transition-delay:1.1s"><use href="#bird" width="34" height="34"/></g></g>
+        </g>
+        <g fill="#e6d9b8" opacity=".85">
+          <use href="#bird" width="26" height="26" x="120" y="0"><animateTransform attributeName="transform" type="translate" values="0 0;40 -18;90 -6;140 -30" dur="7s" repeatCount="indefinite"/></use>
+          <use href="#bird" width="22" height="22" x="60" y="20"><animateTransform attributeName="transform" type="translate" values="0 0;-30 -26;-10 -50;30 -70" dur="9s" repeatCount="indefinite"/></use>
+        </g>
+      </g>
+      <text x="60" y="552" fill="#e0bc4a">A SIGNAL CORPS LOFT · 6 MEN · 800 PIGEONS</text>
+    </g>
+
+    <!-- the cable: HQ A.E.F. to Washington, across the top band -->
+    <g class="lay" id="L-cable">
+      <g transform="translate(40 92)">
+        <rect x="0" y="40" width="96" height="62" fill="#2a2418" stroke="#e0bc4a" stroke-width="1.6"/>
+        <path d="M-6 40 L48 14 L102 40 Z" fill="#3b2c1b" stroke="#e0bc4a" stroke-width="1.6"/>
+        <g stroke="#e0bc4a" stroke-width="2"><line x1="16" y1="50" x2="16" y2="96"/><line x1="36" y1="50" x2="36" y2="96"/><line x1="58" y1="50" x2="58" y2="96"/><line x1="78" y1="50" x2="78" y2="96"/></g>
+        <text x="48" y="124" fill="#e0bc4a" text-anchor="middle">WASHINGTON</text>
+      </g>
+      <g transform="translate(610 92)">
+        <rect x="0" y="34" width="120" height="68" fill="#2a2418" stroke="#d08a4e" stroke-width="1.6"/>
+        <path d="M0 34 L18 10 L102 10 L120 34 Z" fill="#3b2c1b" stroke="#d08a4e" stroke-width="1.6"/>
+        <g fill="#e0bc4a" opacity=".8"><rect x="14" y="48" width="14" height="18"/><rect x="40" y="48" width="14" height="18"/><rect x="66" y="48" width="14" height="18"/><rect x="92" y="48" width="14" height="18"/></g>
+        <rect x="52" y="76" width="16" height="26" fill="#14110b"/>
+        <text x="60" y="124" fill="#d08a4e" text-anchor="middle">HQ, A.E.F. · FRANCE</text>
+      </g>
+      <g fill="none" stroke="#7fc4e8" stroke-width="1.4" opacity=".55">
+        <path d="M160 196 q15 -8 30 0 t30 0 t30 0 t30 0 t30 0 t30 0 t30 0 t30 0 t30 0 t30 0 t30 0 t30 0 t30 0 t30 0"/>
+        <path d="M175 210 q15 -8 30 0 t30 0 t30 0 t30 0 t30 0 t30 0 t30 0 t30 0 t30 0 t30 0 t30 0 t30 0 t30 0"/>
+      </g>
+      <path id="cablepath" class="draw" pathLength="1" d="M608 170 C520 200 260 200 150 170" fill="none" stroke="#e0bc4a" stroke-width="2.4"/>
+      <circle r="5" fill="#e0bc4a"><animateMotion dur="3.4s" repeatCount="indefinite" path="M608 170 C520 200 260 200 150 170"/></circle>
+      <circle r="4" fill="#e6d9b8" opacity=".8"><animateMotion dur="3.4s" begin="1.1s" repeatCount="indefinite" path="M608 170 C520 200 260 200 150 170"/></circle>
+      <text x="380" y="108" fill="#e6d9b8" text-anchor="middle" font-size="17">CABLE No. 326 · “AGWAR WASHINGTON via ANGLO”</text>
+      <text x="380" y="132" fill="#b8ab8e" text-anchor="middle" font-size="13">ATLANTIC</text>
+    </g>
+
+    <!-- the cable's paragraphs: one message, many chiefs -->
+    <g class="lay" id="L-paras" font-family="JetBrains Mono, monospace" font-size="15" letter-spacing="0">
+      <rect x="28" y="246" width="368" height="300" rx="4" fill="#e6d9b8"/>
+      <text x="48" y="276" fill="#14110b">No. 326-S · November 28th</text>
+      <g fill="#3a3226">
+        <g transform="translate(48 312)"><g class="node"><text>Paragraph 1</text></g></g>
+        <g transform="translate(48 346)"><g class="node" style="transition-delay:.4s"><text>Paragraph 2 · Chief of Staff</text></g></g>
+        <g transform="translate(48 380)"><g class="node" style="transition-delay:.8s"><text>Paragraph 3 · Chief of Ordnance</text></g></g>
+        <g transform="translate(48 414)"><g class="node" style="transition-delay:1.2s"><text>Paragraph 4 · Chief of Engineers</text></g></g>
+      </g>
+      <g transform="translate(48 456)"><g class="node" style="transition-delay:1.8s"><rect class="pulse" x="-10" y="-22" width="340" height="32" fill="#b8453a" fill-opacity=".22" stroke="#b8453a" stroke-width="1.6"/><text fill="#14110b">Paragraph 5 · Chief Signal Officer</text></g></g>
+      <text x="48" y="526" fill="#6a5a40" font-size="13">PERSHING</text>
+    </g>
+
+    <!-- the plan the cable asks for -->
+    <g class="lay" id="L-plan">
+      <rect x="430" y="250" width="320" height="290" rx="4" fill="#2a2418" stroke="#e0bc4a" stroke-width="1.6"/>
+      <text x="590" y="284" fill="#e0bc4a" text-anchor="middle" font-size="17">PIGEON SERVICE, A.E.F.</text>
+      <text x="590" y="304" fill="#b8ab8e" text-anchor="middle" font-size="12">PLAN SUBMITTED BY MAJOR OPDYCKE</text>
+      <g transform="translate(452 340)"><g class="node" style="transition-delay:.4s"><text fill="#e6d9b8">PERSONNEL · NUMBER AND GRADES</text><path d="M0 18 H276" stroke="#8a7650" stroke-dasharray="4 4"/><text x="250" y="14" fill="#d08a4e" font-size="20">?</text></g></g>
+      <g transform="translate(452 410)"><g class="node" style="transition-delay:1s"><text fill="#e6d9b8">NUMBER OF BIRDS</text><path d="M0 18 H276" stroke="#8a7650" stroke-dasharray="4 4"/><text x="250" y="14" fill="#d08a4e" font-size="20">?</text></g></g>
+      <g transform="translate(452 480)"><g class="node" style="transition-delay:1.6s"><text fill="#e6d9b8">TRANSPORTATION · AMOUNT AND KIND</text><path d="M0 18 H276" stroke="#8a7650" stroke-dasharray="4 4"/><text x="250" y="14" fill="#d08a4e" font-size="20">?</text></g></g>
+    </g>
+
+    <!-- the Argonne: forest, road and the battalion -->
+    <g class="lay" id="L-forest">
+      <g fill="#24331f" stroke="#3f5634" stroke-width="1">
+        <use href="#tree" x="40" y="130" width="40" height="60"/><use href="#tree" x="96" y="160" width="34" height="52"/><use href="#tree" x="150" y="120" width="40" height="60"/><use href="#tree" x="214" y="150" width="36" height="54"/><use href="#tree" x="270" y="110" width="40" height="60"/><use href="#tree" x="330" y="140" width="34" height="52"/><use href="#tree" x="560" y="120" width="40" height="60"/><use href="#tree" x="620" y="150" width="36" height="54"/><use href="#tree" x="680" y="118" width="40" height="60"/>
+        <use href="#tree" x="60" y="250" width="40" height="60"/><use href="#tree" x="120" y="290" width="34" height="52"/><use href="#tree" x="190" y="240" width="40" height="60"/><use href="#tree" x="250" y="300" width="36" height="54"/><use href="#tree" x="600" y="260" width="40" height="60"/><use href="#tree" x="660" y="300" width="34" height="52"/><use href="#tree" x="700" y="236" width="40" height="60"/>
+        <use href="#tree" x="300" y="380" width="40" height="60"/><use href="#tree" x="360" y="420" width="34" height="52"/><use href="#tree" x="560" y="390" width="40" height="60"/><use href="#tree" x="620" y="430" width="36" height="54"/><use href="#tree" x="690" y="400" width="40" height="60"/><use href="#tree" x="230" y="430" width="34" height="52"/>
+      </g>
+      <path d="M380 96 C420 200 440 280 470 330 S520 470 540 556" fill="none" stroke="#8a7650" stroke-width="6" opacity=".7"/>
+      <text x="548" y="520" fill="#b8ab8e" font-size="13">ROAD</text>
+      <ellipse cx="470" cy="318" rx="62" ry="34" fill="#3a2e1d" stroke="#e0bc4a" stroke-width="2" stroke-dasharray="6 4"/>
+      <g fill="#e6d9b8"><circle cx="440" cy="310" r="3"/><circle cx="452" cy="324" r="3"/><circle cx="466" cy="306" r="3"/><circle cx="478" cy="328" r="3"/><circle cx="492" cy="312" r="3"/><circle cx="504" cy="326" r="3"/><circle cx="458" cy="338" r="3"/><circle cx="486" cy="300" r="3"/></g>
+      <text x="470" y="374" fill="#e0bc4a" text-anchor="middle">1ST BN, 308TH INFANTRY</text>
+      <text x="40" y="96" fill="#e6d9b8" font-size="19">ARGONNE FOREST · OCTOBER 1918</text>
+      <text x="40" y="118" fill="#b8ab8e" font-size="13">77TH DIVISION · DRAWN SCHEMATICALLY</text>
+    </g>
+    <!-- the barrage falling on them -->
+    <g class="lay" id="L-shells">
+      <g transform="translate(70 520)"><rect x="-10" y="0" width="70" height="20" fill="#3b2c1b" stroke="#b8453a"/><path d="M20 0 L50 -22" stroke="#b8453a" stroke-width="6"/><text x="-14" y="38" fill="#d9705f">OUR ARTILLERY</text></g>
+      <g fill="none" stroke="#d9705f" stroke-width="1.6" stroke-dasharray="5 5">
+        <path class="draw" pathLength="1" d="M122 498 Q280 180 440 300"/>
+        <path class="draw" pathLength="1" d="M122 498 Q300 160 486 322" style="transition-delay:.6s"/>
+        <path class="draw" pathLength="1" d="M122 498 Q290 200 470 336" style="transition-delay:1.2s"/>
+      </g>
+      <g fill="#b8453a">
+        <circle class="pulse" cx="438" cy="302" r="16"/><circle class="pulse" cx="488" cy="322" r="14" style="animation-delay:.5s"/><circle class="pulse" cx="466" cy="336" r="12" style="animation-delay:1s"/><circle class="pulse" cx="506" cy="300" r="10" style="animation-delay:.3s"/>
+      </g>
+    </g>
+    <!-- 3 P.M.: the bird goes up -->
+    <g class="lay" id="L-flight">
+      <path class="draw" pathLength="1" d="M470 300 C540 200 640 170 740 210" fill="none" stroke="#e0bc4a" stroke-width="2" stroke-dasharray="2 6"/>
+      <g fill="#e6d9b8"><use href="#bird" x="-18" y="-18" width="36" height="36"><animateMotion dur="5s" repeatCount="indefinite" path="M470 300 C540 200 640 170 740 210"/></use></g>
+      <text x="560" y="160" fill="#e0bc4a">BIRD RELEASED 3 P.M.</text>
+      <text x="742" y="244" fill="#b8ab8e" font-size="13" text-anchor="end">TO THE LOFT →</text>
+    </g>
+    <!-- relieved -->
+    <g class="lay" id="L-relief">
+      <path class="draw" pathLength="1" d="M20 300 C140 330 300 330 404 318" fill="none" stroke="#e0bc4a" stroke-width="4"/>
+      <path d="M396 308 L412 318 L396 328" fill="none" stroke="#e0bc4a" stroke-width="4"/>
+      <text x="40" y="226" fill="#e0bc4a" font-size="19">RELIEVED · NIGHT OF OCTOBER 7</text>
+    </g>
+
+    <!-- the three times on the form -->
+    <g class="lay" id="L-clock">
+      <g transform="translate(140 300)"><g class="node"><circle r="78" fill="#2a2418" stroke="#e0bc4a" stroke-width="3"/><g stroke="#8a7650" stroke-width="3"><line y1="-70" y2="-60"/><line x1="70" x2="60"/><line y1="70" y2="60"/><line x1="-70" x2="-60"/></g><line x2="38" stroke="#e6d9b8" stroke-width="6" stroke-linecap="round"/><line y2="-56" stroke="#e0bc4a" stroke-width="4" stroke-linecap="round"/><circle r="6" fill="#e0bc4a"/></g></g>
+      <g transform="translate(390 300)"><g class="node" style="transition-delay:.8s"><circle r="78" fill="#2a2418" stroke="#e0bc4a" stroke-width="3"/><g stroke="#8a7650" stroke-width="3"><line y1="-70" y2="-60"/><line x1="70" x2="60"/><line y1="70" y2="60"/><line x1="-70" x2="-60"/></g><line x2="32" y2="20.4" stroke="#e6d9b8" stroke-width="6" stroke-linecap="round"/><line x2="28" y2="-48.5" stroke="#e0bc4a" stroke-width="4" stroke-linecap="round"/><circle r="6" fill="#e0bc4a"/></g></g>
+      <g transform="translate(640 300)"><g class="node" style="transition-delay:1.6s"><circle r="78" fill="#2a2418" stroke="#d08a4e" stroke-width="3"/><g stroke="#8a7650" stroke-width="3"><line y1="-70" y2="-60"/><line x1="70" x2="60"/><line y1="70" y2="60"/><line x1="-70" x2="-60"/></g><line x2="28.7" y2="24.9" stroke="#e6d9b8" stroke-width="6" stroke-linecap="round"/><line x2="41.6" y2="37.5" stroke="#d08a4e" stroke-width="4" stroke-linecap="round"/><circle r="6" fill="#d08a4e"/></g></g>
+      <g fill="none" stroke="#e0bc4a" stroke-width="2"><path class="draw" pathLength="1" d="M226 300 H300" style="transition-delay:.4s"/><path class="draw" pathLength="1" d="M476 300 H550" style="transition-delay:1.2s"/></g>
+      <text x="263" y="288" fill="#e6d9b8" text-anchor="middle" font-size="13">65 MIN</text>
+      <text x="513" y="288" fill="#e6d9b8" text-anchor="middle" font-size="13">17 MIN</text>
+      <g text-anchor="middle"><text x="140" y="414" fill="#e0bc4a">3 P.M.</text><text x="140" y="436" fill="#b8ab8e" font-size="13">BIRD RELEASED</text>
+      <text x="390" y="414" fill="#e0bc4a">4:05 P.M.</text><text x="390" y="436" fill="#b8ab8e" font-size="13">RECEIVED AT LOFT</text>
+      <text x="640" y="414" fill="#d08a4e">4:22 P.M.</text><text x="640" y="436" fill="#b8ab8e" font-size="13">RECEIVED AT MESSAGE CENTER</text></g>
+      <text x="390" y="140" fill="#e6d9b8" text-anchor="middle" font-size="19">PIGEON MESSAGE · OCTOBER 4, 1918</text>
+    </g>
+
+    <!-- distribution -->
+    <g class="lay" id="L-dist">
+      <rect x="270" y="110" width="240" height="56" rx="4" fill="#2a2418" stroke="#e0bc4a" stroke-width="2"/>
+      <text x="390" y="136" fill="#e0bc4a" text-anchor="middle">MESSAGE CENTER</text>
+      <text x="390" y="156" fill="#b8ab8e" text-anchor="middle" font-size="13">4:22 P.M.</text>
+      <g fill="none" stroke="#d08a4e" stroke-width="1.8">
+        <path class="draw" pathLength="1" d="M390 166 V210 H120 V270"/><path class="draw" pathLength="1" d="M390 210 V270" style="transition-delay:.2s"/><path class="draw" pathLength="1" d="M390 210 H660 V270" style="transition-delay:.4s"/>
+        <path class="draw" pathLength="1" d="M390 210 H40 V380 H50" style="transition-delay:.6s"/><path class="draw" pathLength="1" d="M390 210 H740 V380 H730" style="transition-delay:.8s"/>
+      </g>
+      <g text-anchor="middle">
+        <g transform="translate(120 296)"><g class="node" style="transition-delay:1s"><rect x="-80" y="-26" width="160" height="44" rx="4" fill="#2a2418" stroke="#8a7650"/><text y="4" fill="#e6d9b8">G 3</text></g></g>
+        <g transform="translate(390 296)"><g class="node" style="transition-delay:1.3s"><rect x="-110" y="-26" width="220" height="44" rx="4" fill="#2a2418" stroke="#8a7650"/><text y="4" fill="#e6d9b8">G 3 BULLETIN BOARD</text></g></g>
+        <g transform="translate(660 296)"><g class="node" style="transition-delay:1.6s"><rect x="-80" y="-26" width="160" height="44" rx="4" fill="#2a2418" stroke="#8a7650"/><text y="4" fill="#e6d9b8">C OF S</text></g></g>
+        <g transform="translate(140 384)"><g class="node" style="transition-delay:1.9s"><rect x="-90" y="-26" width="180" height="44" rx="4" fill="#2a2418" stroke="#8a7650"/><text y="4" fill="#e6d9b8">G 2</text></g></g>
+        <g transform="translate(560 384)"><g class="node" style="transition-delay:2.2s"><rect class="pulse" x="-170" y="-26" width="340" height="44" rx="4" fill="#b8453a" fill-opacity=".25" stroke="#d9705f" stroke-width="2"/><text y="4" fill="#e6d9b8">152 FIELD ARTILLERY BRIGADE</text></g></g>
+        <g transform="translate(390 470)"><g class="node" style="transition-delay:2.5s"><rect x="-80" y="-26" width="160" height="44" rx="4" fill="#2a2418" stroke="#8a7650"/><text y="4" fill="#e6d9b8">FILE</text></g></g>
+      </g>
+      <path d="M390 236 V444" fill="none" stroke="#8a7650" stroke-width="1" stroke-dasharray="3 4"/>
+      <text x="390" y="540" fill="#b8ab8e" text-anchor="middle" font-size="13">“DISTRIBUTION” AS TYPED ON THE FORM</text>
+    </g>
+    </g>
+  </svg>
+  <div class="flash" id="flash"></div>
+  <div class="dim" id="dim"></div>
+  <figure class="photo" id="photo"><img id="photoImg" alt=""><figcaption id="photoCap"></figcaption></figure>
+  <div class="date" id="date"></div>
+  <div class="stat" id="stat"><b id="statN"></b><span id="statL"></span></div>
+  <div class="trio" id="trio"></div>
+  <div class="panel" id="panel"></div>
+  <div class="card on" id="card"></div>
+</div>
+
+<div class="cap" id="cap" aria-live="polite"></div>
+<div class="ctrl">
+  <button id="prev" aria-label="Previous scene">⏮</button>
+  <button id="play" aria-label="Play or pause">▶ Play</button>
+  <button id="next" aria-label="Next scene">⏭</button>
+  <div class="dots" id="dots"></div>
+  <button id="mus" class="tog" aria-pressed="true" title="Music on or off">♪ Music</button>
+  <button id="nar" class="tog" aria-pressed="true" title="Narration on or off">🗣 Narration</button>
+</div>
+<p class="note">From the log: National Archives, “Cable Number 326, Headquarters, A. E. F., 28 November 1917,” in the series Confidential Cablegrams Sent from General John J. Pershing to the Adjutant General, 1917–1919, Records of the American Expeditionary Forces (World War I), Record Group 120 (microfilm M930, roll 1), National Archives Identifier 209249369, <a href="https://catalog.archives.gov/id/209249369" target="_blank" rel="noopener">catalog.archives.gov/id/209249369</a>; and “Pigeon Message from Major Whittlesey to the Commanding Officer of the 308th Infantry,” October 4, 1918, in the file [77th Division] Field Messages, Records of Divisions, Record Group 120, National Archives Identifier 595541, <a href="https://catalog.archives.gov/id/595541" target="_blank" rel="noopener">catalog.archives.gov/id/595541</a>. Quotations are from the records' own pages, which the museum read; spellings are as typed. Background on the Lost Battalion, Cher Ami, Col. Edgar Russel, G.I. Joe and the closing of the Army's lofts from the museum's Auditorium (Today in Signal History), which credits the Smithsonian's National Museum of American History for Cher Ami. Pictures: public domain, credited in each caption. The drawings are a museum illustration; the forest map is schematic. The music is an original score your browser plays as you watch; the narration uses your device's built-in voice.</p>
+<p class="note"><a href="../index.html#room-signal-story" target="_top">← The Signal Story, Signal &amp; Cyber Corps Museum Society virtual museum</a></p>
+</div>
+
+<script>
+window.STORY={sfx:"audio/log-pigeons/sfx/",key:3,
+photos:{
+  c1:{src:"../assets/nara/logs/log-pigeons-1.jpg",cap:"Cable No. 326, Headquarters, A.E.F., November 28th, 1917, sheet 1. Paragraph 5, at the bottom, is “For Chief Signal Officer.”",credit:"National Archives, NAID 209249369, page 1 · public domain",fit:true},
+  c2:{src:"../assets/nara/logs/log-pigeons-2.jpg",cap:"Paragraph 5 of Cable No. 326: “Lieutenant Buscall, 6 men and 800 pigeons here.”",credit:"National Archives, NAID 209249369, page 1 · public domain",fit:true},
+  c3:{src:"../assets/nara/logs/log-pigeons-3.jpg",cap:"Sheet 2 of Cable No. 326: photograph detachments, and German-speaking telephone men and expert radio operators for the Radio Intelligence Division.",credit:"National Archives, NAID 209249369, page 2 · public domain",fit:true},
+  c4:{src:"../assets/nara/logs/log-pigeons-4.jpg",cap:"Pigeon message to the C.O., 308th Infantry, from the 1st Battalion, 308th Infantry, October 4, 1918: “Bird released 3 P.M. Received at loft 4:05 PM.”",credit:"National Archives, NAID 595541 · public domain",fit:true}
+},
+scenes:[
+ {part:"title",sfx:"Pigeons cooing softly in a wooden loft, wings rustling|4",lay:["loft"],card:'<div class="k">FROM THE LOG · SIGNAL &amp; CYBER CORPS MUSEUM SOCIETY</div><h1>800 Pigeons and One Message</h1><p>The Signal Corps pigeon service in France, from a cable of 1917 to a message from the Argonne, 1918</p><div class="rule"></div>',
+  cap:"A film from the National Archives, told entry by entry.",
+  say:"Eight hundred pigeons and one message. From the log.",min:7},
+ {part:"tension",sfx:"A telegraph sounder clicking in a quiet headquarters office|4",fx:["telegraph"],date:"28 NOV 1917 · HQ A.E.F.",lay:["cable","paras"],photo:["c1","right"],
+  cap:"Headquarters, American Expeditionary Forces, <b>November 28th, 1917</b>. Cable <b>No. 326</b> goes to Washington, one of General Pershing's confidential cablegrams to the Adjutant General. One message, with a paragraph for each chief — and <b>Paragraph 5</b> is “For Chief Signal Officer.”",
+  say:"Headquarters, American Expeditionary Forces, France. November twenty-eighth, 1917. Cable number three twenty-six goes home to Washington, one of General Pershing's confidential cablegrams to the Adjutant General. It is one message with a paragraph for each chief: the chief of staff, the chief of ordnance, the chief of engineers. Paragraph five is for the Chief Signal Officer.",min:14},
+ {part:"build",sfx:"Many pigeons cooing and wings flapping in a loft|4",date:"28 NOV 1917 · PARAGRAPH 5",photo:["c2","full"],stat:[800,"pigeons in France"],
+  cap:"“For Chief Signal Officer. Lieutenant Buscall, <b>6 men and 800 pigeons here</b>. Cable outline of plan for pigeon service American Expeditionary Force submitted by Major Opdycke Signal Corps.”",
+  say:"For Chief Signal Officer. Lieutenant Buscall, six men and eight hundred pigeons here. Cable outline of plan for pigeon service, American Expeditionary Force, submitted by Major Opdycke, Signal Corps.",min:13},
+ {part:"drive",sfx:"A pencil scratching numbers on paper, pigeons cooing nearby|4",date:"28 NOV 1917",lay:["loft","plan"],stat:[800,"pigeons · 6 men"],
+  cap:"The cable wants the plan in numbers: “Especially state number and grades of personnel, number of birds and amount and kind of transportation.” And more, at once: “Send as soon as possible Lieut. John … Carney Signal Corps with such men as he can quickly assemble and balance of birds now on hand.”",
+  say:"The cable wants the plan in numbers. Especially state number and grades of personnel, number of birds, and amount and kind of transportation. And it wants more, at once. Send as soon as possible Lieutenant John Carney of the Signal Corps, with such men as he can quickly assemble, and the balance of birds now on hand.",min:15},
+ {part:"march",sfx:"A typewriter clacking, then a field telephone buzzing|4",date:"28 NOV 1917 · SHEET 2",photo:["c3","full"],
+  cap:"Sheet 2 of the same cable carries the Signal Corps' other wants: <b>photograph detachments</b> “for 3 of the divisions now here,” and for the <b>Radio Intelligence Division</b> “100 additional men with extensive knowledge of German for telephone operators and 200 more expert radio operators.”",
+  say:"Sheet two of the same cable carries the Signal Corps' other wants. Photograph detachments, with three months' supplies, for three of the divisions now in France. And for the Radio Intelligence Division, one hundred more men with extensive knowledge of German for telephone operators, and two hundred more expert radio operators, to be trained at the Signal Corps school in France.",min:15},
+ {part:"march",sfx:"A busy 1918 switchboard, plugs clicking and a telegraph key|4",date:"1917 – 1918",trio:[
+   ['<svg viewBox="0 0 64 64" fill="none" stroke="#d08a4e" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><rect x="20" y="22" width="24" height="32" rx="3"/><path d="M14 16c6-8 30-8 36 0"/><path d="M14 16v6h8v-6M50 16v6h-8v-6"/><circle cx="32" cy="34" r="5"/></svg>',"WIRE","Telephone lines, and switchboards run by the Hello Girls"],
+   ['<svg viewBox="0 0 64 64" fill="none" stroke="#d08a4e" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M32 54V26"/><path d="M22 54h20"/><path d="M24 18a12 12 0 0 1 16 0M18 12a20 20 0 0 1 28 0"/><circle cx="32" cy="24" r="3"/></svg>',"RADIO","200 more expert operators wanted, November 1917"],
+   ['<svg viewBox="0 0 64 64" fill="none" stroke="#d08a4e" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M10 40c4-12 16-18 28-14 4-6 12-8 14-2l6 2-6 4c0 14-12 26-26 24l4-8c-8 0-16-2-20-6z"/></svg>',"BIRDS","800 pigeons in France, November 1917"]],
+  cap:"Pershing's chief signal officer in France, Col. <b>Edgar Russel</b>, sailed with him in May 1917 and built the AEF's communications, including the telephone service run by the <b>Hello Girls</b>. Wire, radio — and birds.",
+  say:"Pershing's own chief signal officer, Colonel Edgar Russel, had sailed with him in May 1917. He built the communications of the American Expeditionary Forces, including the telephone service run by the Hello Girls. Wire. Radio. And birds.",min:12},
+ {part:"alarm",sfx:"Distant World War One artillery rumbling through a forest|4",fx:["cannon"],date:"4 OCT 1918 · ARGONNE FOREST",lay:["forest","shells"],
+  cap:"Ten months later. In the <b>Argonne Forest</b> the <b>1st Battalion, 308th Infantry</b> of the 77th Division is cut off, and shells are falling on it from its own side. Its commander is Maj. <b>Charles Whittlesey</b>. The National Archives catalog calls it the “Lost Battalion.”",
+  say:"Ten months later. October fourth, 1918. In the Argonne Forest the first battalion of the three hundred eighth Infantry, seventy-seventh Division, is cut off, and shells are falling on it from its own artillery. Its commander is Major Charles Whittlesey. The National Archives catalog calls it the Lost Battalion.",min:14},
+ {part:"drive",sfx:"A pigeon's wings beating hard as it takes off|3",date:"4 OCT 1918 · 3:00 P.M.",lay:["forest","shells","flight"],
+  cap:"A message goes up the way a cut-off battalion still can send one: by Signal Corps pigeon. The form records the moment: “<b>BIRD RELEASED 3 P.M.</b>”",
+  say:"A message goes up the way a cut-off battalion can still send one: by Signal Corps pigeon. The message form records the moment. Bird released, three P.M.",min:11},
+ {part:"held",sfx:"Silence, then a single distant shell burst|3",date:"4 OCT 1918 · THE MESSAGE",photo:["c4","full"],
+  cap:"“WE ARE ALONG THE ROAD PARALELL 276.4. OUR ARTILLERY IS DROPPING A BARRAGE DIRECTLY ON US. <b>FOR HEAVENS SAKE STOP IT.</b>” Signed: “WHITTLESAY, MAJ 308th.”",
+  say:"We are along the road, parallel two seven six point four. Our artillery is dropping a barrage directly on us. For heaven's sake, stop it. Whittlesey, Major, three hundred eighth.",min:14},
+ {part:"build",sfx:"A clock ticking, then wings landing on a wooden board|4",date:"4 OCT 1918 · 4:05 P.M.",lay:["clock"],stat:["65 min","from release to the loft"],
+  cap:"“<b>RECEIVED AT LOFT 4:05 PM.</b>” Sixty-five minutes after release, the bird is home. At <b>4:22 PM</b> the message is received at the message center.",
+  say:"Received at loft, four oh five P.M. Sixty-five minutes after it was released, the bird is home. Seventeen minutes later, at four twenty-two, the message is received at the message center.",min:12},
+ {part:"resolve",sfx:"A field telephone ringing and a runner's footsteps|3",fx:["ring"],date:"4 OCT 1918 · 4:22 P.M.",lay:["dist"],
+  cap:"The message center sends it on: “DISTRIBUTION: G 3, G 3 BULLETIN BOARD, C OF S, G 2, <b>152 FIELD ARTILLERY BRIGADE</b>, FILE.” A copy goes to the artillery.",
+  say:"The message center sends it on. Distribution: G three. G three bulletin board. C of S. G two. The one hundred fifty-second Field Artillery Brigade. And file.",min:12},
+ {part:"calm",sfx:"Quiet woodland at night, a few birds|4",date:"7 OCT 1918",lay:["forest","relief"],
+  cap:"The museum's Auditorium records that the battalion was <b>relieved on the night of October 7</b>. Tradition credits the pigeon <b>Cher Ami</b> with carrying its message, but a Signal Corps memo of September 20, 1920 admitted there was <b>no war record</b> that he did. This form does not name its bird.",
+  say:"The battalion was relieved on the night of October seventh. Tradition credits a pigeon named Cher Ami with carrying its message. But a Signal Corps memo of September twentieth, 1920 admitted there was no war record that he did. The form in the National Archives does not name its bird.",min:15},
+ {part:"resolve",sfx:"Pigeons taking off together from a loft|4",panel:'<div class="k">1917 – 1957 · SIGNAL CORPS PIGEON SERVICE</div><h2>After the Argonne</h2><ul><li><b>NOV. 28, 1917</b><span>Cable No. 326: Lieutenant Buscall, 6 men and 800 pigeons in France</span></li><li><b>OCT. 4, 1918</b><span>Bird released 3 P.M. · received at loft 4:05 P.M.</span></li><li><b>OCT. 18, 1943</b><span>The pigeon G.I. Joe flies 20 miles in 20 minutes to call off a planned Allied bombing of Calvi Vecchia, Italy</span></li><li><b>MAY 1, 1957</b><span>The Signal Corps closes its Pigeon Breeding and Training Branch at Fort Monmouth</span></li></ul>',
+  cap:"The birds served another war. G.I. Joe flew 20 miles in 20 minutes in 1943; in 1957 electronics retired the Army's lofts.",
+  say:"The birds served in another war. On October eighteenth, 1943, the pigeon G I Joe flew twenty miles in twenty minutes to call off a planned Allied bombing of an Italian village that British troops had just taken. On May first, 1957, the Signal Corps closed its pigeon breeding and training branch at Fort Monmouth. Electronics had made the birds obsolete.",min:16},
+ {part:"end",sfx:"A soft sustained chord fading out|4",fx:["swell"],card:'<div class="rollbox"><div class="roll"><div class="k">FROM THE LOG · SIGNAL &amp; CYBER CORPS MUSEUM SOCIETY</div><h1>800 Pigeons and One Message</h1><p class="rk">From the log</p><p>“Cable Number 326, Headquarters, A. E. F., 28 November 1917”</p><p>Series: Confidential Cablegrams Sent from General John J. Pershing to the Adjutant General, 1917–1919 · Microfilm M930, roll 1</p><p>Records of the American Expeditionary Forces (World War I), Record Group 120</p><p>National Archives Identifier 209249369 · catalog.archives.gov/id/209249369</p><p class="rk">And</p><p>“Pigeon Message from Major Whittlesey to the Commanding Officer of the 308th Infantry,” October 4, 1918</p><p>File: [77th Division] Field Messages · Series: Records of Divisions · Record Group 120</p><p>National Archives Identifier 595541 · catalog.archives.gov/id/595541</p><p class="rk">Background from the museum’s</p><p>Auditorium · Today in Signal History</p><p class="rk">Narration, music and illustration</p><p>Signal &amp; Cyber Corps Museum Society</p><p class="rk">Federal records</p><p>National Archives and Records Administration · public domain</p><p class="end">Secure our story.</p></div></div>',
+  cap:"From the records of the National Archives · Signal &amp; Cyber Corps Museum Society · Secure Our Story",
+  say:"From the records of the National Archives. Signal and Cyber Corps Museum Society. Secure our story.",min:20}
+]};
+</script>
+<script src="../audio/voice/index.js?v=2"></script>
+<script src="../js/museum-voice.js?v=1"></script>
+<script src="ios-audio.js?v=6"></script>
+<script src="transcript.js?v=1"></script>
+<script src="story-player.js?v=13"></script>
+<script>
+/* the end credits roll only while the film is playing */
+(function(){var b=document.getElementById("play"),st=document.getElementById("stage");if(!b||!st)return;
+function sync(){st.classList.toggle("playing",/Pause/.test(b.textContent))}
+new MutationObserver(sync).observe(b,{childList:true,characterData:true,subtree:true});sync()})();
+</script>
+<script src="../js/analytics.js"></script>
+</body>
+</html>

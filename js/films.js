@@ -43,7 +43,43 @@
     'pic-satellites': {src:'stories/reel-satellites.html?v=3', title:'The Satellite Annex in Pictures', years:'8 pictures · 5 min', room:'satellites', annex:'Satellite Annex', anchor:'satellites-reel',
       dek:'Every picture in the annex, including Project Diana and satellite terminals, described by a narrator.'},
     'pic-desert-storm': {src:'stories/reel-desert-storm.html?v=3', title:'The Desert Storm Annex in Pictures', years:'12 pictures · 7 min', room:'desert-storm', annex:'Desert Shield & Desert Storm Annex', anchor:'desert-storm-reel',
-      dek:'Every picture in the annex, including satellite dishes in the sand and the ground-war maps, described by a narrator.'}
+      dek:'Every picture in the annex, including satellite dishes in the sand and the ground-war maps, described by a narrator.'},
+    // Room films (batch new-films-2026-12, approved 17 Dec 2026)
+    'signal-story': {src:'stories/signal-story-film.html?v=1', title:'From Flags to Fiber', years:'1860 to today', room:'signal-story', annex:'Signal Story room', anchor:'signal-story-film',
+      dek:'The Signal Corps from Albert Myer’s wig-wag flags to today’s networks, and the two regiments at Fort Gordon.'},
+    'fort-gordon': {src:'stories/fort-gordon-film.html?v=1', title:'Five Sites, One Name', years:'1898–2025', room:'fort-gordon', annex:'Fort Gordon room', anchor:'fort-gordon-film',
+      dek:'The name Gordon across Georgia, from 1898 to the post that honors Master Sgt. Gary I. Gordon.'},
+    'camp-gordon': {src:'stories/camp-gordon-film.html?v=1', title:'A Cantonment Built in a Summer', years:'1917–1921', room:'camp-gordon', annex:'Camp Gordon room', anchor:'camp-gordon-film',
+      dek:'The World War I camp at Chamblee, from survey stakes to empty foundations.'},
+    'cyber': {src:'stories/cyber-film.html?v=1', title:'A New Branch, an Old Mission', years:'1990s–2020', room:'cyber-story', annex:'Cyber Story room', anchor:'cyber-film',
+      dek:'How the Army’s newest branch grew out of its oldest instinct.'},
+    'hello-girls': {src:'stories/hello-girls-film.html?v=1', title:'Number, Please', years:'1918–1945', room:'hello-girls', annex:'Hello Girls room', anchor:'hello-girls-film',
+      dek:'The Signal Corps’ women telephone operators in France, and the long wait for recognition.'},
+    'combat-camera': {src:'stories/combat-camera-film.html?v=1', title:'The Army’s Eye', years:'1880s to today', room:'combat-camera', annex:'Combat Camera room', anchor:'combat-camera-film',
+      dek:'Signal Corps photographers and filmmakers, from the Great War to the White House.'},
+    'lineage': {src:'stories/command-gallery-film.html?v=1', title:'Lineage', years:'1916–2026', room:'command-gallery', annex:'Command Gallery', anchor:'command-gallery-film',
+      dek:'The family tree of the Signal Regiment’s commands, brigades and battalions.'},
+    'timeline': {src:'stories/timeline-film.html?v=1', title:'Time Waits for No One', years:'1860–2025', room:'timeline', annex:'Timeline room', anchor:'timeline-film',
+      dek:'More than 160 years of the Signal and Cyber story in year cards.'},
+    'codes-ai': {src:'stories/codes-ai-film.html?v=1', title:'From Machines to AI', years:'1942–2025', room:'codes', annex:'Coding and Encryption Annex', anchor:'codes-ai-film',
+      dek:'From Arlington Hall and SIGSALY to artificial intelligence at Army Cyber Command.'},
+    // From the Log: films told from one National Archives record each (batch from-the-log-2026-12)
+    'log-defcon3': {src:'stories/log-defcon3.html?v=1', title:'DEFCON 3 at the Duty Desk', years:'October 1962', room:'wired', annex:'Wired Communications Annex', anchor:'log-defcon3',
+      dek:'From the Log: a Signal duty log in Seattle during the Cuban Missile Crisis.'},
+    'log-burnside': {src:'stories/log-burnside.html?v=1', title:'The Cableship Burnside', years:'1903–1904', room:'wired', annex:'Wired Communications Annex', anchor:'log-burnside',
+      dek:'From the Log: laying the Alaska cable, iceberg and gale included.'},
+    'log-camp-gaylor': {src:'stories/log-camp-gaylor.html?v=1', title:'Camp Gaylor Holds', years:'Tet, 1968', room:'signal-story', annex:'Signal Story room', anchor:'log-camp-gaylor',
+      dek:'From the Log: the 69th Signal Battalion’s duty officer’s log in Saigon.'},
+    'log-hue': {src:'stories/log-hue.html?v=1', title:'The Hue Tropo Site', years:'Tet, 1968', room:'signal-story', annex:'Signal Story room', anchor:'log-hue',
+      dek:'From the Log: the 513th Signal Detachment holds its radio site at Hue.'},
+    'log-luzon-radar': {src:'stories/log-luzon-radar.html?v=1', title:'The Radar Men of Luzon', years:'1941–1945', room:'wireless', annex:'Wireless Radio Annex', anchor:'log-luzon-radar',
+      dek:'From the Log: a Signal officer’s secret prison-camp roster of his radar company.'},
+    'log-enormous': {src:'stories/log-enormous.html?v=1', title:'ENORMOUS: A Venona Decrypt', years:'December 1944', room:'codes', annex:'Coding and Encryption Annex', anchor:'log-enormous',
+      dek:'From the Log: a Soviet telegram as the codebreakers recovered it.'},
+    'log-pigeons': {src:'stories/log-pigeons.html?v=1', title:'800 Pigeons and One Message', years:'1917–1918', room:'signal-story', annex:'Signal Story room', anchor:'log-pigeons',
+      dek:'From the Log: the AEF pigeon service and Major Whittlesey’s message.'},
+    'log-greely': {src:'stories/log-greely.html?v=1', title:'The Lady Franklin Bay Papers', years:'1881–1884', room:'weather', annex:'Weather Annex', anchor:'log-greely',
+      dek:'From the Log: the Army’s own file on the Greely expedition.'}
   };
   // Order of the weekly feature. Week 1 starts Monday 23 November 2026.
   var ROTATION = ['telegraph','lrt','aviation','greatwar','satellites','gulfwar','weather','900k','wireless','ode','codes'];
@@ -53,11 +89,15 @@
   if (!player || !grid) return;
 
   // From Monday 21 December 2026 (owner's choice): a picture film and an animated film take turns,
-  // picture film first. 22 weeks, then it repeats.
+  // picture film first. The 17 films approved 17 Dec 2026 come first among the animated films.
+  // 58 weeks, then it repeats.
   var START2 = new Date(2026, 11, 21);
-  var ROTATION2 = ['pic-civil-war','satellites','pic-weather','gulfwar','pic-wired','weather','pic-wireless','900k',
-    'pic-aviation','wireless','pic-codes','ode','pic-satellites','codes','pic-desert-storm','telegraph',
-    'pic-civil-war','lrt','pic-weather','aviation','pic-wired','greatwar'];
+  var PICS = ['pic-civil-war','pic-weather','pic-wired','pic-wireless','pic-aviation','pic-codes','pic-satellites','pic-desert-storm'];
+  var ANIM = ['signal-story','log-defcon3','fort-gordon','hello-girls','log-camp-gaylor','cyber','combat-camera','log-pigeons',
+    'camp-gordon','codes-ai','log-greely','lineage','log-luzon-radar','timeline','log-burnside','log-hue','log-enormous',
+    'satellites','gulfwar','weather','900k','wireless','ode','codes','telegraph','lrt','aviation','greatwar','victories'];
+  var ROTATION2 = [];
+  ANIM.forEach(function(a, i){ ROTATION2.push(PICS[i % PICS.length], a); });
 
   function filmFor(d){
     var day = new Date(d.getFullYear(), d.getMonth(), d.getDate());

@@ -1,0 +1,256 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline' https://www.googletagmanager.com; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' data: https://fonts.gstatic.com; img-src 'self' https://sc-museum.github.io data: blob: https://img.youtube.com https://*.google-analytics.com https://*.googletagmanager.com; media-src 'self' blob:; frame-src 'self' https://www.youtube.com https://www.youtube-nocookie.com; connect-src 'self' https://formsubmit.co https://*.google-analytics.com https://*.analytics.google.com https://*.googletagmanager.com; object-src 'none'; base-uri 'self'; form-action 'self' https://formsubmit.co; upgrade-insecure-requests">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The Radar Men of Luzon: From the Log · Signal &amp; Cyber Corps Museum Society</title>
+<!-- film-meta -->
+<meta name="description" content="A narrated, animated film about From the Log from the Wireless Radio Annex of the Signal &amp; Cyber Corps Museum Society's virtual museum. Free to watch.">
+<link rel="canonical" href="https://sc-museum.github.io/stories/log-luzon-radar.html">
+<meta property="og:type" content="video.other">
+<meta property="og:site_name" content="Signal &amp; Cyber Corps Museum Society">
+<meta property="og:title" content="The Radar Men of Luzon: From the Log">
+<meta property="og:description" content="A narrated, animated film about From the Log from the Wireless Radio Annex of the Signal &amp; Cyber Corps Museum Society's virtual museum. Free to watch.">
+<meta property="og:url" content="https://sc-museum.github.io/stories/log-luzon-radar.html">
+<meta property="og:image" content="https://sc-museum.github.io/assets/nara/logs/log-luzon-radar-1.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="The Radar Men of Luzon: From the Log">
+<meta name="twitter:description" content="A narrated, animated film about From the Log from the Wireless Radio Annex of the Signal &amp; Cyber Corps Museum Society's virtual museum. Free to watch.">
+<meta name="twitter:image" content="https://sc-museum.github.io/assets/nara/logs/log-luzon-radar-1.jpg">
+<!-- /film-meta -->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700&family=Source+Sans+3:wght@400;600&family=JetBrains+Mono:wght@500&family=Spectral:ital@1&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="story.css?v=6">
+<style>
+/* rolling end credits: paused shows the top; rolls only while the film plays */
+.card .rollbox{position:relative;width:100%;height:100%;overflow:hidden;-webkit-mask-image:linear-gradient(transparent,#000 9%,#000 91%,transparent);mask-image:linear-gradient(transparent,#000 9%,#000 91%,transparent)}
+.card .roll{position:absolute;left:0;right:0;top:0;padding:6% 4% 0;animation:roll 22s linear 1.5s forwards;animation-play-state:paused}
+.stage.playing .card .roll{animation-play-state:running}
+@keyframes roll{from{top:0;transform:translateY(0)}to{top:62%;transform:translateY(-100%)}}
+.roll h1{font-size:clamp(26px,5.4vw,52px)!important;margin:.1em 0 .5em!important}
+.roll .rk{font:600 clamp(9px,1.4vw,13px)/1.2 "JetBrains Mono",monospace;letter-spacing:.24em;color:var(--gold);margin:1.3em auto .35em!important;text-transform:uppercase}
+.roll p{font-size:clamp(11px,1.75vw,17px)!important;line-height:1.4;margin:0 auto .3em!important;max-width:34em}
+.roll p.end{font:700 clamp(20px,4vw,40px)/1.1 "Barlow Condensed",sans-serif!important;color:var(--txt);text-transform:uppercase;margin-top:1.2em!important}
+@media (prefers-reduced-motion:reduce){.card .roll{animation:none;position:static;padding-top:2%}.card .rollbox{overflow:auto;-webkit-mask-image:none;mask-image:none}}
+</style>
+</head>
+<body>
+<div class="wrap">
+<div class="stage" id="stage" role="img" aria-label="Animated film built from a prison-camp notebook roster of the Aircraft Warning Company, Philippine Department, and the 429th Signal Maintenance Company (Aviation)">
+  <svg class="map" viewBox="0 0 780 600" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+    <defs>
+      <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#121410"/><stop offset=".7" stop-color="#1d1f1a"/><stop offset="1" stop-color="#2e2619"/></linearGradient>
+      <pattern id="grain" width="6" height="6" patternUnits="userSpaceOnUse"><circle cx="1" cy="1" r=".6" fill="rgba(224,188,74,.10)"/></pattern>
+      <radialGradient id="scope" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#16301f"/><stop offset="1" stop-color="#0b140e"/></radialGradient>
+    </defs>
+    <style>
+      .lab{fill:#e6d9b8;stroke:none}
+      .gold{fill:#e0bc4a;stroke:none}
+      #L-x429 rect{fill:#2a2418;stroke:#8a6a45;stroke-width:1}
+      #L-x429 .n{fill:#e6d9b8;stroke:none;font-size:12px;text-anchor:middle;font-family:JetBrains Mono,monospace}
+      #L-x429 .xm{stroke:#d9705f;stroke-width:2.4;fill:none}
+      #L-x429 .st{fill:#7fc4e8;stroke:none;font-size:15px;font-family:JetBrains Mono,monospace}
+      #L-order text{font-family:JetBrains Mono,monospace;font-size:14px;fill:#14110b;stroke:none;letter-spacing:0}
+      #L-q4 .q text{font-family:Spectral,Georgia,serif;font-style:italic;font-size:21px;fill:#efe3c4;stroke:none;letter-spacing:0}
+    </style>
+    <rect width="780" height="600" fill="url(#sky)"/>
+    <rect width="780" height="600" fill="url(#grain)"/>
+    <path d="M0 560 L780 560 L780 600 L0 600 Z" fill="#17140e"/>
+    <line x1="0" y1="560" x2="780" y2="560" stroke="#5a4b38" stroke-width="1"/>
+    <g font-family="Barlow Condensed, sans-serif" font-weight="600" font-size="15" letter-spacing="1.5">
+
+    <!-- the notebook (right, lower) -->
+    <g class="lay" id="L-book">
+      <g transform="translate(588 372) rotate(-4) scale(1.12)">
+        <path d="M-150 -105 L0 -95 L150 -105 L150 105 L0 115 L-150 105 Z" fill="#1d1a12" stroke="#5a4b38"/>
+        <path d="M-144 -100 L-4 -91 L-4 108 L-144 99 Z" fill="#2b2a25" stroke="#8a6a45"/>
+        <path d="M4 -91 L144 -100 L144 99 L4 108 Z" fill="#2b2a25" stroke="#8a6a45"/>
+        <g stroke="#4c4a42" stroke-width="1"><path d="M-136 -70 L-12 -62 M-136 -46 L-12 -38 M-136 -22 L-12 -14 M-136 2 L-12 10 M-136 26 L-12 34 M-136 50 L-12 58 M-136 74 L-12 82"/><path d="M12 -62 L136 -70 M12 -38 L136 -46 M12 -14 L136 -22 M12 10 L136 2 M12 34 L136 26 M12 58 L136 50 M12 82 L136 74"/></g>
+        <g fill="none" stroke="#efe6d2" stroke-width="1.6" stroke-linecap="round">
+          <path class="draw" pathLength="1" d="M-128 -72 c6 -6 10 4 16 -2 s8 -6 14 0 s10 4 16 -2 M-90 -71 c4 -3 8 3 12 -1 s9 -4 13 1 s8 2 14 -2 s6 0 10 2"/>
+          <path class="draw" pathLength="1" style="transition-delay:.5s" d="M-128 -48 c5 -5 9 3 15 -1 s8 -5 13 0 M-90 -47 c6 -4 10 3 15 -1 s8 -4 14 1 s9 3 15 -2"/>
+          <path class="draw" pathLength="1" style="transition-delay:1s" d="M-128 -24 c5 -5 9 3 14 -1 s9 -5 14 0 s9 3 14 -1 M-74 -23 c5 -3 9 2 14 -1 s8 -3 13 1"/>
+          <path class="draw" pathLength="1" style="transition-delay:1.5s" d="M-128 0 c6 -5 10 3 15 -1 s8 -4 13 0 M-96 1 c5 -4 9 3 14 -1 s9 -4 14 1 s7 2 12 -1 s9 -3 14 1"/>
+          <path class="draw" pathLength="1" style="transition-delay:2s" d="M20 -64 c6 -5 10 3 15 -1 s8 -5 14 0 s9 3 14 -1 M80 -66 c5 -4 9 3 14 -1 s8 -3 13 1"/>
+          <path class="draw" pathLength="1" style="transition-delay:2.5s" d="M20 -40 c5 -5 9 3 14 -1 s9 -5 14 0 M60 -41 c6 -4 10 3 15 -1 s8 -4 14 1 s8 2 13 -1"/>
+          <path class="draw" pathLength="1" style="transition-delay:3s" d="M20 -16 c6 -5 10 3 15 -1 s8 -4 13 0 s9 3 14 -1 M84 -18 c5 -3 9 2 14 -1 s8 -3 13 1"/>
+        </g>
+        <path d="M60 60 L150 20 L156 28 L66 68 Z" fill="#d08a4e" stroke="#14110b"/><path d="M60 60 L66 68 L52 70 Z" fill="#e6d9b8"/>
+      </g>
+      <text class="gold" x="590" y="548" text-anchor="middle" font-size="14">#9 HOTEN PRISONER OF WAR CAMP · MUKDEN</text>
+    </g>
+
+    <!-- radar scope (right, lower) -->
+    <g class="lay" id="L-radar">
+      <circle cx="590" cy="350" r="150" fill="url(#scope)" stroke="#7fc4e8" stroke-width="2"/>
+      <g fill="none" stroke="#3c7a52" stroke-width="1"><circle cx="590" cy="350" r="50"/><circle cx="590" cy="350" r="100"/><path d="M440 350 H740 M590 200 V500"/></g>
+      <g transform="translate(590 350)"><path d="M0 0 L0 -150" stroke="#9fe0b0" stroke-width="2.5"><animateTransform attributeName="transform" type="rotate" from="0" to="360" dur="4s" repeatCount="indefinite"/></path></g>
+      <circle class="pulse" cx="626" cy="230" r="8" fill="#9fe0b0"/>
+      <text class="lab" x="760" y="184" text-anchor="end" font-size="14">LARGE ECHO · ABOUT 130 MILES OUT</text><path d="M630 222 L690 190" stroke="#9fe0b0" stroke-width="1"/>
+      <text class="gold" x="590" y="540" text-anchor="middle" font-size="15">OPANA, OAHU · 7:02 A.M. · DEC. 7, 1941</text>
+    </g>
+
+    <!-- schematic Luzon (right half) -->
+    <g class="lay" id="L-luzon">
+      <path d="M600 64 C642 58 682 82 690 124 C700 172 688 222 660 260 C648 290 660 320 640 350 C630 374 612 394 602 408 C624 420 664 432 702 452 C732 470 752 500 742 532 C720 522 690 502 660 484 C632 470 604 462 582 452 C570 444 560 438 552 432 L542 422 C534 414 530 404 524 394 C514 400 508 408 502 414 C494 400 498 382 504 370 C494 348 484 320 490 290 C496 250 520 210 540 170 C556 130 572 90 600 64 Z" fill="#2a2a20" stroke="#8a6a45" stroke-width="1.5"/>
+      <g fill="#e0bc4a" stroke="none"><circle cx="652" cy="150" r="4"/><circle cx="566" cy="168" r="4"/><circle cx="504" cy="318" r="4"/><circle cx="560" cy="320" r="4"/><circle cx="545" cy="298" r="4"/><circle cx="612" cy="300" r="4"/><circle cx="514" cy="400" r="4"/><circle cx="508" cy="430" r="4"/><circle cx="566" cy="424" r="4"/></g>
+      <g class="lab" font-size="13">
+        <text x="660" y="146">CAGAYAN VALLEY</text>
+        <text x="574" y="164">CERVANTES VALLEY</text>
+        <text x="470" y="336" text-anchor="middle">IBA</text>
+        <text x="566" y="336">CLARK FIELD</text>
+        <text x="550" y="290">O'DONNELL</text>
+        <text x="620" y="296">CABANATUAN</text>
+        <text x="458" y="396">BATAAN</text>
+        <text x="420" y="446">CORREGIDOR</text>
+        <text x="574" y="420">MANILA · NICHOLS FIELD</text>
+      </g>
+      <text class="gold" x="604" y="548" text-anchor="middle" font-size="13">LUZON · PLACES NAMED IN THE ROSTER (SCHEMATIC)</text>
+    </g>
+    <g class="lay" id="L-iba">
+      <circle class="pulse" cx="504" cy="318" r="16" fill="none" stroke="#d9705f" stroke-width="3"/>
+      <text x="470" y="356" text-anchor="middle" font-size="14" fill="#d9705f" stroke="none">DEC. 8, 1941</text>
+    </g>
+    <g class="lay" id="L-corr">
+      <circle class="pulse" cx="508" cy="430" r="16" fill="none" stroke="#d9705f" stroke-width="3"/>
+      <text x="420" y="466" font-size="14" fill="#d9705f" stroke="none">TOPSIDE · 5-5-42</text>
+    </g>
+
+    <!-- note 4, as a quotation (left, lower) -->
+    <g class="lay" id="L-q4">
+      <path d="M40 262 L372 262" stroke="#d08a4e" stroke-width="2"/><g class="q">
+      <g transform="translate(44 300)"><g class="node" style="transition-delay:.4s"><text>“… destroyed AW</text></g></g>
+      <g transform="translate(44 336)"><g class="node" style="transition-delay:1.4s"><text>equipment Top Side</text></g></g>
+      <g transform="translate(44 372)"><g class="node" style="transition-delay:2.4s"><text>Corregedor during</text></g></g>
+      <g transform="translate(44 408)"><g class="node" style="transition-delay:3.4s"><text>enemy shell fire</text></g></g>
+      <g transform="translate(44 444)"><g class="node" style="transition-delay:4.4s"><text>night of 5-5-42.”</text></g></g></g>
+      <text class="gold" x="44" y="488" font-size="14">THOMPSON'S NOTE 4</text>
+      <path d="M40 502 L372 502" stroke="#d08a4e" stroke-width="2"/>
+    </g>
+
+    <!-- the order, punctuation spelled out (left, lower) -->
+    <g class="lay" id="L-order">
+      <rect x="36" y="258" width="340" height="286" rx="3" fill="#e6d9b8" stroke="#8a6a45"/>
+      <path d="M36 290 H376" stroke="#b8a98a"/>
+      <text x="50" y="281" font-weight="700">APRIL 14 · HORAN</text>
+      <g transform="translate(50 318)"><g class="node" style="transition-delay:.5s"><text>... AND THE FOLLOWING</text></g></g>
+      <g transform="translate(50 342)"><g class="node" style="transition-delay:1.3s"><text>SC EM PROMOTED TO</text></g></g>
+      <g transform="translate(50 366)"><g class="node" style="transition-delay:2.1s"><text>GRADES INDICATED ...</text></g></g>
+      <g transform="translate(50 404)"><g class="node" style="transition-delay:3.1s"><rect x="-4" y="-16" width="70" height="22" fill="#d08a4e"/><text>COMMA</text></g></g>
+      <g transform="translate(140 404)"><g class="node" style="transition-delay:3.8s"><rect x="-4" y="-16" width="56" height="22" fill="#d08a4e"/><text>STOP</text></g></g>
+      <g transform="translate(216 404)"><g class="node" style="transition-delay:4.5s"><rect x="-4" y="-16" width="46" height="22" fill="#d08a4e"/><text>END</text></g></g>
+      <g transform="translate(50 470)"><g class="node" style="transition-delay:5.4s"><text font-weight="700">WAINRIGHT</text></g></g>
+      <text x="50" y="530" font-size="12" fill="#5a4b38">COPY OF ORDER · THOMPSON'S NOTE 10</text>
+    </g>
+
+    <!-- buried records (top, centre) -->
+    <g class="lay" id="L-buried">
+      <path d="M200 150 C260 142 330 156 390 148 S520 152 580 150" fill="none" stroke="#8a6a45" stroke-width="2"/>
+      <path d="M200 150 L580 150 L580 238 L200 238 Z" fill="#241d13" opacity=".9"/>
+      <g fill="#3a2a18" opacity=".8"><circle cx="240" cy="180" r="3"/><circle cx="330" cy="200" r="2"/><circle cx="520" cy="176" r="3"/><circle cx="460" cy="214" r="2"/><circle cx="290" cy="224" r="2"/></g>
+      <g transform="translate(330 172)"><g class="node" style="transition-delay:.6s"><rect width="120" height="48" rx="2" fill="#5a4b38" stroke="#d08a4e"/><text x="60" y="21" text-anchor="middle" font-size="12" fill="#e6d9b8" stroke="none">SERVICE RECORDS</text><text x="60" y="38" text-anchor="middle" font-size="12" fill="#e6d9b8" stroke="none">OF CO.</text></g></g>
+      <path d="M560 66 L590 136" stroke="#b8ab8e" stroke-width="4" stroke-linecap="round"/><path d="M582 124 L604 116 L610 142 L590 148 Z" fill="#8a8a80"/>
+      <text class="gold" x="360" y="118" text-anchor="middle" font-size="14">“BURIED IN BATAAN NEAR CO. AREA”</text>
+    </g>
+
+    <!-- the 429th roster: 64 numbered enlisted men (left, lower) -->
+    <g class="lay" id="L-x429" font-weight="500">
+      <text class="gold" x="44" y="256" font-size="14">NOS. 1–64 · x MEANS DEAD · * MEANS ESCAPED</text>
+      <g transform="translate(44 268)"><g class="node" style="transition-delay:0.30s"><rect width="32" height="26" rx="2"/><text x="16" y="18" class="n">1</text></g></g><g transform="translate(84 268)"><g class="node" style="transition-delay:0.39s"><rect width="32" height="26" rx="2"/><text x="16" y="18" class="n">2</text></g></g><g transform="translate(124 268)"><g class="node" style="transition-delay:0.48s"><rect width="32" height="26" rx="2"/><text x="16" y="18" class="n">3</text><path class="xm" d="M5 4 L27 22 M27 4 L5 22"/></g></g><g transform="translate(164 268)"><g class="node" style="transition-delay:0.57s"><rect width="32" height="26" rx="2"/><text x="16" y="18" class="n">4</text><path class="xm" d="M5 4 L27 22 M27 4 L5 22"/></g></g><g transform="translate(204 268)"><g class="node" style="transition-delay:0.66s"><rect width="32" height="26" rx="2"/><text x="16" y="18" class="n">5</text><path class="xm" d="M5 4 L27 22 M27 4 L5 22"/></g></g><g transform="translate(244 268)"><g class="node" style="transition-delay:0.75s"><rect width="32" height="26" rx="2"/><text x="16" y="18" class="n">6</text><path class="xm" d="M5 4 L27 22 M27 4 L5 22"/></g></g><g transform="translate(284 268)"><g class="node" style="transition-delay:0.84s"><rect width="32" height="26" rx="2"/><text x="16" y="18" class="n">7</text><text x="27" y="12" class="st">*</text></g></g><g transform="translate(324 268)"><g class="node" style="transition-delay:0.93s"><rect width="32" height="26" rx="2"/><text x="16" y="18" class="n">8</text><path class="xm" d="M5 4 L27 22 M27 4 L5 22"/></g></g><g transform="translate(44 302)"><g class="node" style="transition-delay:1.02s"><rect width="32" height="26" rx="2"/><text x="16" y="18" class="n">9</text><path class="xm" d="M5 4 L27 22 M27 4 L5 22"/></g></g><g transform="translate(84 302)"><g class="node" style="transition-delay:1.11s"><rect width="32" height="26" rx="2"/><text x="16" y="18" class="n">10</text><path class="xm" d="M5 4 L27 22 M27 4 L5 22"/></g></g><g transform="translate(124 302)"><g class="node" style="transition-delay:1.20s"><rect width="32" height="26" rx="2"/><text x="16" y="18" class="n">11</text><path class="xm" d="M5 4 L27 22 M27 4 L5 22"/></g></g><g transform="translate(164 302)"><g class="node" style="transition-delay:1.29s"><rect width="32" height="26" rx="2"/><text x="16" y="18" class="n">12</text></g></g><g transform="translate(204 302)"><g class="node" style="transition-delay:1.38s"><rect width="32" height="26" rx="2"/><text x="16" y="18" class="n">13</text><path class="xm" d="M5 4 L27 22 M27 4 L5 22"/></g></g><g transform="translate(244 302)"><g class="node" style="transition-delay:1.47s"><rect width="32" height="26" rx="2"/><text x="16" y="18" class="n">14</text></g></g><g transform="translate(284 302)"><g class="node" style="transition-delay:1.56s"><rect width="32" height="26" rx="2"/><text x="16" y="18" class="n">15</text><path class="xm" d="M5 4 L27 22 M27 4 L5 22"/></g></g><g transform="translate(324 302)"><g class="node" style="transition-delay:1.65s"><rect width="32" height="26" rx="2"/><text x="16" y="18" class="n">16</text></g></g><g transform="translate(44 336)"><g class="node" style="transition-delay:1.74s"><rect width="32" height="26" rx="2"/><text x="16" y="18" class="n">17</text><path class="xm" d="M5 4 L27 22 M27 4 L5 22"/></g></g><g transform="translate(84 336)"><g class="node" style="transition-delay:1.83s"><rect width="32" height="26" rx="2"/><text x="16" y="18" class="n">18</text></g></g><g transform="translate(124 336)"><g class="node" style="transition-delay:1.92s"><rect width="32" height="26" rx="2"/><text x="16" y="18" class="n">19</text></g></g><g transform="translate(164 336)"><g class="node" style="transition-delay:2.01s"><rect width="32" height="26" rx="2"/><text x="16" y="18" class="n">20</text><text x="27" y="12" class="st">*</text></g></g><g transform="translate(204 336)"><g class="node" style="transition-delay:2.10s"><rect width="32" height="26" rx="2"/><text x="16" y="18" class="n">21</text><path class="xm" d="M5 4 L27 22 M27 4 L5 22"/></g></g><g transform="translate(244 336)"><g class="node" style="transition-delay:2.19s"><rect width="32" height="26" rx="2"/><text x="16" y="18" class="n">22</text></g></g><g transform="translate(284 336)"><g class="node" style="transition-delay:2.28s"><rect width="32" height="26" rx="2"/><text x="16" y="18" class="n">23</text><path class="xm" d="M5 4 L27 22 M27 4 L5 22"/></g></g><g transform="translate(324 336)"><g class="node" style="transition-delay:2.37s"><rect width="32" height="26" rx="2"/><text x="16" y="18" class="n">24</text><path class="xm" d="M5 4 L27 22 M27 4 L5 22"/></g></g><g transform="translate(44 370)"><g class="node" style="transition-delay:2.46s"><rect width="32" height="26" rx="2"/><text x="16" y="18" class="n">25</text><path class="xm" d="M5 4 L27 22 M27 4 L5 22"/></g></g><g transform="translate(84 370)"><g class="node" style="transition-delay:2.55s"><rect width="32" height="26" rx="2"/><text x="16" y="18" class="n">26</text></g></g><g transform="translate(124 370)"><g class="node" style="transition-delay:2.64s"><rect width="32" height="26" rx="2"/><text x="16" y="18" class="n">27</text><path class="xm" d="M5 4 L27 22 M27 4 L5 22"/></g></g><g transform="translate(164 370)"><g class="node" style="transition-delay:2.73s"><rect width="32" height="26" rx="2"/><text x="16" y="18" class="n">28</text></g></g><g transform="translate(204 370)"><g class="node" style="transition-delay:2.82s"><rect width="32" height="26" rx="2"/><text x="16" y="18" class="n">29</text></g></g><g transform="translate(244 370)"><g class="node" style="transition-delay:2.91s"><rect width="32" height="26" rx="2"/><text x="16" y="18" class="n">30</text></g></g><g transform="translate(284 370)"><g class="node" style="transition-delay:3.00s"><rect width="32" height="26" rx="2"/><text x="16" y="18" class="n">31</text></g></g><g transform="translate(324 370)"><g class="node" style="transition-delay:3.09s"><rect width="32" height="26" rx="2"/><text x="16" y="18" class="n">32</text></g></g><g transform="translate(44 404)"><g class="node" style="transition-delay:3.18s"><rect width="32" height="26" rx="2"/><text x="16" y="18" class="n">33</text></g></g><g transform="translate(84 404)"><g class="node" style="transition-delay:3.27s"><rect width="32" height="26" rx="2"/><text x="16" y="18" class="n">34</text></g></g><g transform="translate(124 404)"><g class="node" style="transition-delay:3.36s"><rect width="32" height="26" rx="2"/><text x="16" y="18" class="n">35</text><path class="xm" d="M5 4 L27 22 M27 4 L5 22"/></g></g><g transform="translate(164 404)"><g class="node" style="transition-delay:3.45s"><rect width="32" height="26" rx="2"/><text x="16" y="18" class="n">36</text></g></g><g transform="translate(204 404)"><g class="node" style="transition-delay:3.54s"><rect width="32" height="26" rx="2"/><text x="16" y="18" class="n">37</text><path class="xm" d="M5 4 L27 22 M27 4 L5 22"/></g></g><g transform="translate(244 404)"><g class="node" style="transition-delay:3.63s"><rect width="32" height="26" rx="2"/><text x="16" y="18" class="n">38</text><path class="xm" d="M5 4 L27 22 M27 4 L5 22"/></g></g><g transform="translate(284 404)"><g class="node" style="transition-delay:3.72s"><rect width="32" height="26" rx="2"/><text x="16" y="18" class="n">39</text></g></g><g transform="translate(324 404)"><g class="node" style="transition-delay:3.81s"><rect width="32" height="26" rx="2"/><text x="16" y="18" class="n">40</text><text x="27" y="12" class="st">*</text></g></g><g transform="translate(44 438)"><g class="node" style="transition-delay:3.90s"><rect width="32" height="26" rx="2"/><text x="16" y="18" class="n">41</text><path class="xm" d="M5 4 L27 22 M27 4 L5 22"/></g></g><g transform="translate(84 438)"><g class="node" style="transition-delay:3.99s"><rect width="32" height="26" rx="2"/><text x="16" y="18" class="n">42</text></g></g><g transform="translate(124 438)"><g class="node" style="transition-delay:4.08s"><rect width="32" height="26" rx="2"/><text x="16" y="18" class="n">43</text><path class="xm" d="M5 4 L27 22 M27 4 L5 22"/></g></g><g transform="translate(164 438)"><g class="node" style="transition-delay:4.17s"><rect width="32" height="26" rx="2"/><text x="16" y="18" class="n">44</text><path class="xm" d="M5 4 L27 22 M27 4 L5 22"/></g></g><g transform="translate(204 438)"><g class="node" style="transition-delay:4.26s"><rect width="32" height="26" rx="2"/><text x="16" y="18" class="n">45</text></g></g><g transform="translate(244 438)"><g class="node" style="transition-delay:4.35s"><rect width="32" height="26" rx="2"/><text x="16" y="18" class="n">46</text><path class="xm" d="M5 4 L27 22 M27 4 L5 22"/></g></g><g transform="translate(284 438)"><g class="node" style="transition-delay:4.44s"><rect width="32" height="26" rx="2"/><text x="16" y="18" class="n">47</text><path class="xm" d="M5 4 L27 22 M27 4 L5 22"/></g></g><g transform="translate(324 438)"><g class="node" style="transition-delay:4.53s"><rect width="32" height="26" rx="2"/><text x="16" y="18" class="n">48</text></g></g><g transform="translate(44 472)"><g class="node" style="transition-delay:4.62s"><rect width="32" height="26" rx="2"/><text x="16" y="18" class="n">49</text></g></g><g transform="translate(84 472)"><g class="node" style="transition-delay:4.71s"><rect width="32" height="26" rx="2"/><text x="16" y="18" class="n">50</text><path class="xm" d="M5 4 L27 22 M27 4 L5 22"/></g></g><g transform="translate(124 472)"><g class="node" style="transition-delay:4.80s"><rect width="32" height="26" rx="2"/><text x="16" y="18" class="n">51</text></g></g><g transform="translate(164 472)"><g class="node" style="transition-delay:4.89s"><rect width="32" height="26" rx="2"/><text x="16" y="18" class="n">52</text><path class="xm" d="M5 4 L27 22 M27 4 L5 22"/></g></g><g transform="translate(204 472)"><g class="node" style="transition-delay:4.98s"><rect width="32" height="26" rx="2"/><text x="16" y="18" class="n">53</text><path class="xm" d="M5 4 L27 22 M27 4 L5 22"/></g></g><g transform="translate(244 472)"><g class="node" style="transition-delay:5.07s"><rect width="32" height="26" rx="2"/><text x="16" y="18" class="n">54</text></g></g><g transform="translate(284 472)"><g class="node" style="transition-delay:5.16s"><rect width="32" height="26" rx="2"/><text x="16" y="18" class="n">55</text><path class="xm" d="M5 4 L27 22 M27 4 L5 22"/></g></g><g transform="translate(324 472)"><g class="node" style="transition-delay:5.25s"><rect width="32" height="26" rx="2"/><text x="16" y="18" class="n">56</text><path class="xm" d="M5 4 L27 22 M27 4 L5 22"/></g></g><g transform="translate(44 506)"><g class="node" style="transition-delay:5.34s"><rect width="32" height="26" rx="2"/><text x="16" y="18" class="n">57</text><path class="xm" d="M5 4 L27 22 M27 4 L5 22"/></g></g><g transform="translate(84 506)"><g class="node" style="transition-delay:5.43s"><rect width="32" height="26" rx="2"/><text x="16" y="18" class="n">58</text><path class="xm" d="M5 4 L27 22 M27 4 L5 22"/></g></g><g transform="translate(124 506)"><g class="node" style="transition-delay:5.52s"><rect width="32" height="26" rx="2"/><text x="16" y="18" class="n">59</text></g></g><g transform="translate(164 506)"><g class="node" style="transition-delay:5.61s"><rect width="32" height="26" rx="2"/><text x="16" y="18" class="n">60</text></g></g><g transform="translate(204 506)"><g class="node" style="transition-delay:5.70s"><rect width="32" height="26" rx="2"/><text x="16" y="18" class="n">61</text></g></g><g transform="translate(244 506)"><g class="node" style="transition-delay:5.79s"><rect width="32" height="26" rx="2"/><text x="16" y="18" class="n">62</text></g></g><g transform="translate(284 506)"><g class="node" style="transition-delay:5.88s"><rect width="32" height="26" rx="2"/><text x="16" y="18" class="n">63</text><path class="xm" d="M5 4 L27 22 M27 4 L5 22"/></g></g><g transform="translate(324 506)"><g class="node" style="transition-delay:5.97s"><rect width="32" height="26" rx="2"/><text x="16" y="18" class="n">64</text></g></g>
+
+    </g>
+    </g>
+  </svg>
+  <div class="flash" id="flash"></div>
+  <div class="dim" id="dim"></div>
+  <figure class="photo" id="photo"><img id="photoImg" alt=""><figcaption id="photoCap"></figcaption></figure>
+  <div class="date" id="date"></div>
+  <div class="stat" id="stat"><b id="statN"></b><span id="statL"></span></div>
+  <div class="trio" id="trio"></div>
+  <div class="panel" id="panel"></div>
+  <div class="card on" id="card"></div>
+</div>
+
+<div class="cap" id="cap" aria-live="polite"></div>
+<div class="ctrl">
+  <button id="prev" aria-label="Previous scene">⏮</button>
+  <button id="play" aria-label="Play or pause">▶ Play</button>
+  <button id="next" aria-label="Next scene">⏭</button>
+  <div class="dots" id="dots"></div>
+  <button id="mus" class="tog" aria-pressed="true" title="Music on or off">♪ Music</button>
+  <button id="nar" class="tog" aria-pressed="true" title="Narration on or off">🗣 Narration</button>
+</div>
+<p class="note">From the log: National Archives, File “P.O.W./C.I.: W.D. Thompson, Folder 6,” Diary of 1st Lt William D. Thompson, Hoten POW Camp, Mukden, Manchuria, with rosters of the Aircraft Warning Company of the Philippine Department and the 429th Signal Maintenance Company (Aviation), file code 999-2-149; Records of the Adjutant General's Office, Record Group 407, Diaries and Historical Narratives, 1940–1945 (Entry 1067, Box 143A, Folder 6); National Archives Identifier 12449165, <a href="https://catalog.archives.gov/id/12449165" target="_blank" rel="noopener">catalog.archives.gov/id/12449165</a>. Quotations are from the notebook's own pages, which the museum read; counts are the museum's. Background on Opana from the museum's Wireless Radio Annex, which credits Rebecca Robbins Raines, <i>Getting the Message Through: A Branch History of the U.S. Army Signal Corps</i> (U.S. Army Center of Military History, 1996). Pictures: public domain, credited in each caption. The drawings are a museum illustration; the map is schematic. The music is an original score your browser plays as you watch; the narration uses your device's built-in voice.</p>
+<p class="note"><a href="../index.html#room-wireless" target="_top">← Wireless Radio Annex, Signal &amp; Cyber Corps Museum Society virtual museum</a></p>
+</div>
+
+<script>
+window.STORY={sfx:"audio/log-luzon-radar/sfx/",key:9,
+photos:{
+  cover:{src:"../assets/nara/logs/log-luzon-radar-1.jpg",cap:"Inside the notebook's cover: “Property of William D. Thompson, First Lieut. SC-USA, #9 Hoten Prisoner of War Camp, Mukden, Manchoukuo.” The archive's copy is a negative, white writing on black.",credit:"National Archives, NAID 12449165, page 3 · public domain",fit:true},
+  scr270:{src:"../assets/archives/wl-scr270.jpg",cap:"An SCR-270-B, the Signal Corps' mobile long-range warning radar, set up on a rocky height. On Dec. 7, 1941, a set of this type at Opana Point, Oahu, detected the incoming Japanese aircraft.",credit:"U.S. Army Center of Military History · public domain"},
+  aws:{src:"../assets/nara/logs/log-luzon-radar-2.jpg",cap:"A faint page in the back of the notebook. It appears to begin a history of the Aircraft Warning Service of the Philippine Islands; much of it can no longer be read.",credit:"National Archives, NAID 12449165, page 22 · public domain",fit:true},
+  notes:{src:"../assets/nara/logs/log-luzon-radar-3.jpg",cap:"Thompson's notes 4 to 6: the equipment destroyed on Corregidor, the men killed at Iba “at their post of duty,” and the men wounded there.",credit:"National Archives, NAID 12449165, page 14 · public domain",fit:true},
+  order:{src:"../assets/nara/logs/log-luzon-radar-4.jpg",cap:"Note 10: “Copy of Order issued by Gen. Wainwright's Hq. to Col. Horan,” written out with its punctuation in words.",credit:"National Archives, NAID 12449165, page 15 · public domain",fit:true},
+  buried:{src:"../assets/nara/logs/log-luzon-radar-9.jpg",cap:"Note 8: “Service Records of Co. buried in Bataan near Co. area. Sgt. Pase had in his possession at Hoten the Co's. morning reports.”",credit:"National Archives, NAID 12449165, page 15 · public domain",fit:true},
+  roster:{src:"../assets/nara/logs/log-luzon-radar-6.jpg",cap:"Two pages of the Aircraft Warning Company's roster of enlisted men, with a line on each man.",credit:"National Archives, NAID 12449165, page 10 · public domain",fit:true},
+  r429:{src:"../assets/nara/logs/log-luzon-radar-7.jpg",cap:"The first page of the 429th Signal Maintenance Co. (Aviation) roster, “formerly 54th Signal Maintenance Co. (Aviation) Nichols Field, P.I.”: “x Means Dead, * Means Escaped.”",credit:"National Archives, NAID 12449165, page 18 · public domain",fit:true},
+  form:{src:"../assets/nara/logs/log-luzon-radar-8.jpg",cap:"The Adjutant General's file label: “Title: Diary. Origin: 1st Lt. William D. Thompson SC. Source: 9th Hoten POW Camp, Mukden Manchukuo.”",credit:"National Archives, NAID 12449165, page 1 · public domain",fit:true}
+},
+scenes:[
+ {part:"title",sfx:"A quiet wind over an empty camp, a pencil scratching on paper|4",lay:["book"],card:'<div class="k">FROM THE LOG · SIGNAL &amp; CYBER CORPS MUSEUM SOCIETY</div><h1>The Radar Men of Luzon</h1><p>A prison-camp roster of the Aircraft Warning Company, Philippine Department</p><div class="rule"></div>',
+  cap:"A film from a National Archives record: the notebook of 1st Lt. William D. Thompson, Signal Corps.",
+  say:"The Radar Men of Luzon. From the notebook of a Signal Corps lieutenant in a prison camp.",min:7},
+ {part:"held",sfx:"Pages of an old notebook turning slowly|3",fx:["page"],date:"HOTEN · MUKDEN, MANCHUKUO",lay:["book"],photo:["cover","inset"],
+  cap:"Inside the cover: <b>“Property of William D. Thompson, First Lieut. SC-USA, #9 Hoten Prisoner of War Camp, Mukden, Manchoukuo.”</b> A later line: “Now at 688th Co. 29th Repl. Dep.”",
+  say:"Inside the cover of a small notebook: Property of William D. Thompson, First Lieutenant, Signal Corps, United States Army. Hoten Prisoner of War Camp, Mukden, Manchoukuo. A later line adds: now at the six hundred eighty-eighth Company, twenty-ninth Replacement Depot.",min:15},
+ {part:"tension",sfx:"A radar set humming with a slow sweeping electronic tone|4",fx:["beeps"],date:"DECEMBER 7, 1941 · OPANA",lay:["radar"],photo:["scr270","inset"],
+  cap:"The Signal Corps’ warning radar met war at <b>Opana</b>, Oahu: at 7:02 a.m. on December 7, 1941, Pvts. Elliott and Lockard saw a large echo about 130 miles out. They reported it and were told to “forget it.” Thompson’s notebook is the record of another aircraft warning unit, in the Philippines.",
+  say:"The Signal Corps' aircraft warning radar met the war at Opana, on Oahu. At two minutes past seven on the morning of December seventh, 1941, Privates Elliott and Lockard saw a large echo about one hundred thirty miles out. They reported it, and were told to forget it. Thompson's notebook is the record of another aircraft warning unit, in the Philippines.",min:20},
+ {part:"build",sfx:"Distant aircraft engines over a tropical airfield|3",date:"1941 · PHILIPPINE ISLANDS",lay:["luzon"],photo:["aws","inset"],
+  cap:"Its roster is headed <b>“Aircraft Warning Company—Philippine Dep’t.”</b> Faint pages at the back appear to begin a history of the Aircraft Warning Service of the Philippine Islands, with Thompson among its officers. A second roster covers the <b>429th Signal Maintenance Co. (Aviation)</b>, “formerly 54th … Nichols Field, P.I.”",
+  say:"The roster is headed Aircraft Warning Company, Philippine Department. Faint pages at the back appear to begin a history of the Aircraft Warning Service of the Philippine Islands, with Thompson among its officers. A second roster covers the four hundred twenty-ninth Signal Maintenance Company, Aviation, formerly the fifty-fourth, at Nichols Field.",min:19},
+ {part:"elegy",sfx:"Distant air-raid siren fading into silence|4",date:"DEC. 8, 1941 · IBA",lay:["luzon","iba"],photo:["notes","inset"],stat:[5,"killed in action at Iba “at their post of duty”"],
+  cap:"Five entries read almost alike: <b>“Killed at Iba, in action, Dec. 8, ’41. Recomd. Silver Star.”</b> Thompson’s note 5 lists the five together and adds: “not known if awarded.” Note 6 names four men wounded at Iba that day.",
+  say:"Five entries in the roster read almost alike. Killed at Iba, in action, December eighth, 1941. Recommended, Silver Star. Thompson's fifth note lists the five together, killed at their post of duty, and adds: not known if awarded. His next note names four men wounded at Iba that day.",min:18},
+ {part:"battle",sfx:"Distant artillery shells landing at night, rumbling|4",fx:["cannon"],date:"5 MAY 1942 · CORREGIDOR",lay:["luzon","corr","q4"],
+  cap:"Note 4: a lieutenant of engineers, two sergeants and a private <b>“destroyed AW equipment Top Side Corregedor during enemy shell fire night of 5-5-42.”</b> Lt. Wimer meant to recommend them for the Silver Star, “but had no opportunity.”",
+  say:"Thompson's fourth note records that a lieutenant of engineers, two sergeants and a private destroyed the aircraft warning equipment on Topside, Corregidor, during enemy shell fire, on the night of May fifth, 1942. Lieutenant Wimer meant to recommend them for the Silver Star, but had no opportunity.",min:18},
+ {part:"wire",sfx:"A telegraph key tapping and a radio receiver crackling|4",fx:["telegraph"],date:"APRIL 14 · ORDER FROM HQ USFIP",lay:["order"],photo:["order","right"],
+  cap:"Note 10 copies an order from <b>Gen. Wainwright’s headquarters</b> to Col. Horan, its punctuation spelled out in words: “… SC EM PROMOTED TO GRADES INDICATED …”, “COMMA,” “STOP,” “END.” Note 11: of ten men recommended for commissions, two received them on April 18, 1942; the others “could not be reached.”",
+  say:"Note ten copies an order from General Wainwright's headquarters to Colonel Horan, with its punctuation spelled out in words. Comma. Stop. End. It promoted Signal Corps enlisted men. The next note records that ten men had been recommended for commissions. Two received them on April eighteenth, 1942. The others could not be reached, and the surrender of Colonel Horan prevented their swearing in.",min:21},
+ {part:"elegy",sfx:"Soft wind and a slow, distant bell|4",lay:["luzon"],panel:'<div class="k">THE ROSTER · 1942 – 1945</div><h2>Where each man was last known to be</h2><ul><li><b>O’DONNELL</b><span>“Died dysentery O’Donnell May 1, ’42.”</span></li><li><b>THE MARCH</b><span>“Last seen on march from Bataan.”</span></li><li><b>CABANATUAN</b><span>“Camp 1, Cabanatuan, Oct. ’42.”</span></li><li><b>THE HILLS</b><span>“Did not surrender with Co.”</span></li><li><b>1945</b><span>“Okinawa 9-45 OK”</span></li></ul>',
+  cap:"Beside nearly every name, a line or two: <b>where the man was last known to be</b>. Camp O’Donnell. The march from Bataan. Cabanatuan. Northern Luzon, for men who “did not surrender with Co.” And, added later, a few circled words: “OK.”",
+  say:"Beside nearly every name Thompson wrote a line or two: where the man was last known to be. Died of dysentery at O'Donnell, May 1942. Last seen on the march from Bataan. Camp One, Cabanatuan, October 1942. Did not surrender with the company. And, added later and circled: Okinawa, September 1945. OK.",min:20},
+ {part:"calm",sfx:"A shovel digging into soft earth, then quiet|3",date:"BATAAN · HOTEN",lay:["buried","book"],photo:["buried","inset"],
+  cap:"The company’s papers were gone. Note 8: <b>“Service Records of Co. buried in Bataan near Co. area.”</b> So each entry names its witness: “by Smallwood,” “by Pacer,” “according to Sgt. Temple (Hoten ’45).”",
+  say:"The company's own papers were gone. Thompson's eighth note says it plainly: service records of the company, buried in Bataan near the company area. The first sergeant still had the morning reports at Hoten. So each entry names its witness. By Smallwood. By Pacer. According to Sergeant Temple, Hoten, 1945.",min:19},
+ {part:"held",sfx:"A pencil writing steadily in a quiet room|3",fx:["page"],date:"JUNE 1945 · HOTEN",photo:["roster","full"],stat:["≈ 200","enlisted men on the company roster"],
+  cap:"<b>“Roster Enlisted Men (June 1945 Hoten).”</b> About two hundred names, in alphabetical order, page after page, each with what was known of him.",
+  say:"Roster, enlisted men. June 1945, Hoten. About two hundred names, in alphabetical order, page after page, each with what was known of him.",min:12},
+ {part:"elegy",sfx:"A slow, low drum beat, very quiet|3",date:"429TH SIGNAL MAINTENANCE CO. (AVN.)",lay:["x429"],photo:["r429","right"],stat:["32 of 64","enlisted men marked “x”"],
+  cap:"The second roster opens with a key: <b>“x Means Dead · * Means Escaped.”</b> By the museum’s count, 32 of its 64 numbered enlisted men are marked x: 17 at O’Donnell, 9 at Cabanatuan, the rest on Bataan, on the march and at Fusan.",
+  say:"The second roster, for the four hundred twenty-ninth, opens with a key. X means dead. Star means escaped. By the museum's count, thirty-two of its sixty-four numbered enlisted men are marked with an x. Seventeen at O'Donnell. Nine at Cabanatuan. The rest on Bataan, on the march, and at Fusan.",min:19},
+ {part:"resolve",sfx:"Morning birds and a gentle breeze|3",date:"1945",lay:["book"],photo:["form","inset"],stat:["OK","Hoten 1945"],
+  cap:"On that roster, Thompson’s own line: <b>“1st Lt. William D. Thompson, SC … OK – Hoten 1945.”</b> His notebook reached the Adjutant General’s Office, filed simply as “Diary,” source <b>“9th Hoten POW Camp, Mukden Manchukuo.”</b>",
+  say:"On that roster Thompson wrote his own line. First Lieutenant William D. Thompson, Signal Corps. OK, Hoten, 1945. His notebook reached the Adjutant General's Office, filed simply as Diary. Because he kept it, the men of his companies were accounted for, one by one.",min:17},
+ {part:"end",sfx:"A soft sustained chord fading out|4",fx:["swell"],card:'<div class="rollbox"><div class="roll"><div class="k">FROM THE LOG · SIGNAL &amp; CYBER CORPS MUSEUM SOCIETY</div><h1>The Radar Men of Luzon</h1><p class="rk">From the log</p><p>File “P.O.W./C.I.: W.D. Thompson, Folder 6,” Diary of 1st Lt William D. Thompson, 688th Co. Replacement Depot, Hoten POW Camp, Mukden, Manchuria, contains rosters of Aircraft Warning Company of Philippine Department and 429th Signal; Maintenance Company (Aviation), file code 999-2-149</p><p>Undated; roster headed June 1945, Hoten</p><p>Records of the Adjutant General’s Office, Record Group 407 · Series: Diaries and Historical Narratives, 1940–1945 · Entry 1067, Box 143A, Folder 6</p><p>National Archives Identifier 12449165 · catalog.archives.gov/id/12449165</p><p class="rk">Also shown</p><p>SCR-270-B radar · U.S. Army Center of Military History · public domain</p><p class="rk">Background from the museum’s</p><p>Wireless Radio Annex</p><p class="rk">Narration, music and illustration</p><p>Signal &amp; Cyber Corps Museum Society</p><p class="rk">Federal records</p><p>National Archives and Records Administration · public domain</p><p class="rk">In memory</p><p>The men of the Aircraft Warning Company, Philippine Department, and the 429th Signal Maintenance Company (Aviation)</p><p class="end">Secure our story.</p></div></div>',
+  cap:"From the records of the National Archives · Signal &amp; Cyber Corps Museum Society · Secure Our Story",
+  say:"From the records of the National Archives. Signal and Cyber Corps Museum Society. Secure our story.",min:22}
+]};
+</script>
+<script src="../audio/voice/index.js?v=2"></script>
+<script src="../js/museum-voice.js?v=1"></script>
+<script src="ios-audio.js?v=6"></script>
+<script src="transcript.js?v=1"></script>
+<script src="story-player.js?v=13"></script>
+<script>
+/* the end credits roll only while the film is playing */
+(function(){var b=document.getElementById("play"),st=document.getElementById("stage");if(!b||!st)return;
+function sync(){st.classList.toggle("playing",/Pause/.test(b.textContent))}
+new MutationObserver(sync).observe(b,{childList:true,characterData:true,subtree:true});sync()})();
+</script>
+<script src="../js/analytics.js"></script>
+</body>
+</html>

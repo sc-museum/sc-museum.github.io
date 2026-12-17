@@ -11,7 +11,11 @@
 <pre id="out"></pre>
 <script>
 const FILMS = ['aviation-film','codes-film','gulf-war-network','little-round-top','satellites-film','weather-film',
-  'wired-900000-miles','wired-flying-telegraph','wired-great-war','wired-ode','wireless-film'];
+  'wired-900000-miles','wired-flying-telegraph','wired-great-war','wired-ode','wireless-film',
+  // approved 17 Dec 2026: room films and From the Log
+  'signal-story-film','fort-gordon-film','camp-gordon-film','cyber-film','hello-girls-film','combat-camera-film',
+  'command-gallery-film','timeline-film','codes-ai-film',
+  'log-defcon3','log-burnside','log-camp-gaylor','log-hue','log-luzon-radar','log-enormous','log-pigeons','log-greely'];
 const out = [], seen = new Set();
 const add = (voice, src, t) => { t = String(t || '').replace(/\s+/g, ' ').trim(); if (!t || seen.has(t)) return; seen.add(t); out.push(voice + '\t' + src + '\t' + t.replace(/\t/g, ' ')); };
 const wait = ms => new Promise(r => setTimeout(r, ms));
