@@ -917,3 +917,10 @@ a.cover:hover, a.cover:focus-visible{border-color:var(--gold);}
 #sub-board .bd-mono span{font-family:var(--serif); font-size:30px; font-weight:600; letter-spacing:1px; color:var(--gold);}
 #sub-board .nv{margin:2px 0 8px;}
 #sub-board .nv-badge{display:inline-block; font-family:var(--mono); font-size:11.5px; letter-spacing:.08em; text-transform:uppercase; color:var(--gold-bright); border:1px solid var(--gold); border-radius:2px; padding:1px 6px; padding:3px 8px;}
+
+/* Former Board: the 2020 organization charts */
+#sub-board .org-charts{display:grid; grid-template-columns:repeat(auto-fit, minmax(320px, 1fr)); gap:16px; margin:6px 0 22px;}
+#sub-board .org-chart{margin:0; background:var(--panel); border:1px solid var(--hair); border-radius:4px; overflow:hidden;}
+#sub-board .org-chart > a{display:block; background:#fff;}
+#sub-board .org-chart img{display:block; width:100%; height:auto;}
+#sub-board .org-chart figcaption{padding:10px 12px 12px; font-size:12.5px; line-height:1.45; color:var(--muted);}
