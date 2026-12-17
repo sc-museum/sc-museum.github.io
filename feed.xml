@@ -6,7 +6,16 @@
 <atom:link href="https://sc-museum.github.io/feed.xml" rel="self" type="application/rss+xml"/>
 <description>A story a day from the history of the U.S. Army Signal Corps and Cyber Corps, from the Signal &amp; Cyber Corps Museum Society's virtual museum.</description>
 <language>en-us</language>
-<lastBuildDate>Wed, 16 Dec 2026 10:00:00 +0000</lastBuildDate>
+<lastBuildDate>Thu, 17 Dec 2026 10:00:00 +0000</lastBuildDate>
+<item>
+<title>December 18, 1958: SCORE: A Voice from Orbit</title>
+<link>https://sc-museum.github.io/today/2026-12-17.html</link>
+<guid isPermaLink="false">sc-museum-today-2026-12-17</guid>
+<pubDate>Thu, 17 Dec 2026 10:00:00 +0000</pubDate>
+<description>On December 18, 1958, the Signal Corps, with an Air Force Atlas rocket, launched Project SCORE, the world's first communications satellite. It showed that an orbiting relay could receive, store, and send on voice and coded signals. SCORE broadcast a taped Christmas greeting from President Eisenhower: &quot;my voice is coming to you from a satellite circling in outer space.&quot; It was built to last only weeks. #SignalCorps #ArmyHistory</description>
+<media:content url="https://sc-museum.github.io/assets/archives/sat-diana.jpg" medium="image"/>
+<enclosure url="https://sc-museum.github.io/assets/archives/sat-diana.jpg" type="image/jpeg" length="0"/>
+</item>
 <item>
 <title>On this day in 1944: Holding the Lines in the Bulge</title>
 <link>https://sc-museum.github.io/today/2026-12-16.html</link>
