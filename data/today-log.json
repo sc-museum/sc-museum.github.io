@@ -1,5 +1,15 @@
 [
    {
+      "date" : "2026-12-18",
+      "headline" : "On this day in 1958: SCORE: A Voice from Orbit",
+      "image" : "https://sc-museum.github.io/assets/archives/sat-diana.jpg",
+      "key" : "12-18-1958",
+      "kind" : "day",
+      "room" : "https://sc-museum.github.io/#satellites",
+      "tag" : "Satellites",
+      "text" : "On December 18, 1958, the Signal Corps, with an Air Force Atlas rocket, launched Project SCORE, the world's first communications satellite. It showed that an orbiting relay could receive, store, and send on voice and coded signals. SCORE broadcast a taped Christmas greeting from President Eisenhower: \"my voice is coming to you from a satellite circling in outer space.\" It was built to last only weeks."
+   },
+   {
       "date" : "2026-12-17",
       "headline" : "December 18, 1958: SCORE: A Voice from Orbit",
       "image" : "https://sc-museum.github.io/assets/archives/sat-diana.jpg",
