@@ -6,7 +6,16 @@
 <atom:link href="https://sc-museum.github.io/feed.xml" rel="self" type="application/rss+xml"/>
 <description>A story a day from the history of the U.S. Army Signal Corps and Cyber Corps, from the Signal &amp; Cyber Corps Museum Society's virtual museum.</description>
 <language>en-us</language>
-<lastBuildDate>Fri, 18 Dec 2026 10:00:00 +0000</lastBuildDate>
+<lastBuildDate>Sat, 19 Dec 2026 10:00:00 +0000</lastBuildDate>
+<item>
+<title>December 23, 1907: The Army Advertises for an Airplane</title>
+<link>https://sc-museum.github.io/today/2026-12-19.html</link>
+<guid isPermaLink="false">sc-museum-today-2026-12-19</guid>
+<pubDate>Sat, 19 Dec 2026 10:00:00 +0000</pubDate>
+<description>On December 23, 1907, the Signal Corps issued Specification No. 486, seeking bids for a &quot;heavier-than-air flying machine.&quot; It had to carry two people, fly at least 40 miles per hour, and stay aloft for an hour. Bids were due February 1, 1908. The Wright brothers won the contract, and their machine became the Army's first airplane, Signal Corps No. 1. #SignalCorps #ArmyHistory</description>
+<media:content url="https://sc-museum.github.io/assets/archives/av-balloons.jpg" medium="image"/>
+<enclosure url="https://sc-museum.github.io/assets/archives/av-balloons.jpg" type="image/jpeg" length="0"/>
+</item>
 <item>
 <title>On this day in 1958: SCORE: A Voice from Orbit</title>
 <link>https://sc-museum.github.io/today/2026-12-18.html</link>
