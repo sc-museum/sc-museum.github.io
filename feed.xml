@@ -6,7 +6,16 @@
 <atom:link href="https://sc-museum.github.io/feed.xml" rel="self" type="application/rss+xml"/>
 <description>A story a day from the history of the U.S. Army Signal Corps and Cyber Corps, from the Signal &amp; Cyber Corps Museum Society's virtual museum.</description>
 <language>en-us</language>
-<lastBuildDate>Sat, 19 Dec 2026 10:00:00 +0000</lastBuildDate>
+<lastBuildDate>Sun, 20 Dec 2026 10:00:00 +0000</lastBuildDate>
+<item>
+<title>December 29, 1941: Comanche Code Talkers Reach Camp Gordon</title>
+<link>https://sc-museum.github.io/today/2026-12-20.html</link>
+<guid isPermaLink="false">sc-museum-today-2026-12-20</guid>
+<pubDate>Sun, 20 Dec 2026 10:00:00 +0000</pubDate>
+<description>On December 29, 1941, the 4th Signal Company of the 4th Infantry Division, including its Comanche code talkers, arrived at Camp Gordon, Georgia. The Comanche soldiers had built a code from their own language. In 1944 they landed on Utah Beach. #SignalCorps #ArmyHistory</description>
+<media:content url="https://sc-museum.github.io/assets/nara/fg-signal-towers-banner-2003.jpg" medium="image"/>
+<enclosure url="https://sc-museum.github.io/assets/nara/fg-signal-towers-banner-2003.jpg" type="image/jpeg" length="0"/>
+</item>
 <item>
 <title>December 23, 1907: The Army Advertises for an Airplane</title>
 <link>https://sc-museum.github.io/today/2026-12-19.html</link>

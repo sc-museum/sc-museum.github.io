@@ -1,5 +1,15 @@
 [
    {
+      "date" : "2026-12-20",
+      "headline" : "December 29, 1941: Comanche Code Talkers Reach Camp Gordon",
+      "image" : "https://sc-museum.github.io/assets/nara/fg-signal-towers-banner-2003.jpg",
+      "key" : "12-29-1941",
+      "kind" : "calendar",
+      "room" : "https://sc-museum.github.io/#fort-gordon",
+      "tag" : "Code Talkers",
+      "text" : "On December 29, 1941, the 4th Signal Company of the 4th Infantry Division, including its Comanche code talkers, arrived at Camp Gordon, Georgia. The Comanche soldiers had built a code from their own language. In 1944 they landed on Utah Beach."
+   },
+   {
       "date" : "2026-12-19",
       "headline" : "December 23, 1907: The Army Advertises for an Airplane",
       "image" : "https://sc-museum.github.io/assets/archives/av-balloons.jpg",
