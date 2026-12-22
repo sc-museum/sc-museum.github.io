@@ -6,7 +6,16 @@
 <atom:link href="https://sc-museum.github.io/feed.xml" rel="self" type="application/rss+xml"/>
 <description>A story a day from the history of the U.S. Army Signal Corps and Cyber Corps, from the Signal &amp; Cyber Corps Museum Society's virtual museum.</description>
 <language>en-us</language>
-<lastBuildDate>Mon, 21 Dec 2026 10:00:00 +0000</lastBuildDate>
+<lastBuildDate>Tue, 22 Dec 2026 10:00:00 +0000</lastBuildDate>
+<item>
+<title>January 1, 1899: The Signal Corps Takes Over Cuba's Wires</title>
+<link>https://sc-museum.github.io/today/2026-12-22.html</link>
+<guid isPermaLink="false">sc-museum-today-2026-12-22</guid>
+<pubDate>Tue, 22 Dec 2026 10:00:00 +0000</pubDate>
+<description>On January 1, 1899, the Signal Corps took charge of the telegraph and telephone lines the Spanish government had run in Cuba. Col. Henry Dunwoody, chief signal officer of the new Division of Cuba, also oversaw the private companies Spain had licensed. One of his first steps was to separate the postal and telegraph services. #SignalCorps #ArmyHistory</description>
+<media:content url="https://sc-museum.github.io/assets/archives/ss-sf1906.jpg" medium="image"/>
+<enclosure url="https://sc-museum.github.io/assets/archives/ss-sf1906.jpg" type="image/jpeg" length="0"/>
+</item>
 <item>
 <title>December 31, 1923: Squier Retires</title>
 <link>https://sc-museum.github.io/today/2026-12-21.html</link>
