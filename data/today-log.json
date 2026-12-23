@@ -1,5 +1,15 @@
 [
    {
+      "date" : "2026-12-23",
+      "headline" : "On this day in 1907: The Army Advertises for an Airplane",
+      "image" : "https://sc-museum.github.io/assets/archives/av-balloons.jpg",
+      "key" : "12-23-1907",
+      "kind" : "day",
+      "room" : "https://sc-museum.github.io/#aviation",
+      "tag" : "Army Aviation",
+      "text" : "On December 23, 1907, the Signal Corps issued Specification No. 486, seeking bids for a \"heavier-than-air flying machine.\" It had to carry two people, fly at least 40 miles per hour, and stay aloft for an hour. Bids were due February 1, 1908. The Wright brothers won the contract, and their machine became the Army's first airplane, Signal Corps No. 1."
+   },
+   {
       "date" : "2026-12-22",
       "headline" : "January 1, 1899: The Signal Corps Takes Over Cuba's Wires",
       "image" : "https://sc-museum.github.io/assets/archives/ss-sf1906.jpg",
