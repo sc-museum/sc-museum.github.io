@@ -1,5 +1,5 @@
 /* Civil War Signal Annex and Satellite Annex */
-.sat-tl{border-left:2px solid var(--gold);margin:24px 0 0 8px;padding-left:24px;display:grid;gap:22px}
+.sat-tl{border-left:2px solid var(--gold);margin:24px 0 0 8px;padding-left:24px;display:grid;grid-template-columns:minmax(0,1fr);gap:22px}
 .sat-card{position:relative}.sat-card:before{content:"";position:absolute;left:-32px;top:6px;width:14px;height:14px;border-radius:50%;background:var(--gold)}
 .sat-yr{font-size:13px;font-weight:600;letter-spacing:.12em;text-transform:uppercase;color:var(--gold);margin-bottom:6px}
 .sat-card h3{margin:0 0 6px;font-size:1.25rem}.sat-card p{margin:0;line-height:1.65;max-width:68ch}.sat-card p + p{margin-top:8px}
