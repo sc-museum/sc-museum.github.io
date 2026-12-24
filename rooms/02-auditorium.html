@@ -4,16 +4,9 @@
     <div class="room-head">
       <div class="room-kicker">The Theater</div>
       <h1 class="room-title">Auditorium</h1>
-      <p class="room-dek">Every video in the museum's collection, in one room. Pick an exhibit, then pick a video.</p>
+      <p class="room-dek">Every video in the museum's collection and ten new narrated stories, in one room. Pick a tab, then press Play.</p>
     </div>
 
-    <figure class="render-fig">
-      <div class="render-stage">
-        <img loading="lazy" decoding="async" src="assets/renders/auditorium.jpg" data-img="render_auditorium" width="1600" height="900" alt="Concept drawing of this room in the planned museum: a theater with rows of red seats facing a screen that reads Now Showing">
-        <button type="button" class="render-hot" style="left:8.82%;top:37.43%;width:4.99%;height:12.19%" data-render-src="assets/seal-mark.png" aria-label="Society seal"><span>Society seal</span></button>
-      </div>
-      <figcaption><b>This room, as it could look in the museum.</b> A concept drawing made for the virtual museum in the style of the architect's renderings, with this room's own pictures on the walls. It is not part of the architect's design. Select a framed picture to find it in this room.</figcaption>
-    </figure>
 
 
 
@@ -23,7 +16,8 @@
       <div class="bb-title">Now Showing</div>
     </div>
     <div class="subnav" id="auditorium-subnav">
-      <button class="active" data-sub="films">Museum Films</button>
+      <button class="active" data-sub="stories">New Stories</button>
+      <button data-sub="films">Museum Films</button>
       <button data-sub="month">This Month in History</button>
       <button data-sub="welcome">Welcome</button>
       <button data-sub="signal">Signal Story</button>
@@ -32,7 +26,16 @@
       <button data-sub="fireside">Fireside Chats</button>
     </div>
 
-    <div class="subpanel active" id="sub-films">
+    <!-- short-stories -->
+    <div class="subpanel active" id="sub-stories">
+      <div class="section" id="short-stories">
+        <h3>New stories</h3>
+        <p class="lede">Ten narrated picture stories, each a little over a minute long and built around one artifact or record. Choose a story and press Play.</p>
+        <div class="fw-frame"><iframe src="stories/short-stories.html?v=2" data-fit scrolling="no" loading="lazy" title="Ten short stories from the archives" style="display:block;width:100%;height:1500px;border:0;"></iframe></div>
+      </div>
+    </div>
+    <!-- /short-stories -->
+    <div class="subpanel" id="sub-films">
       <div class="section film-week" id="film-week">
         <h3>Film of the Week</h3>
         <p class="lede">Each week the Auditorium shows one of the museum's narrated films, made for its annexes. Press Play; sound starts only when you do.</p>
@@ -45,13 +48,6 @@
         <p class="lede">Watch any film here, or visit it in its annex.</p>
         <div class="film-grid" id="film-grid"></div>
       </div>
-    <!-- short-stories -->
-      <div class="section" id="short-stories">
-        <h3>Short stories</h3>
-        <p class="lede">Ten narrated picture stories, each a little over a minute long and built around one artifact or record. Choose a story and press Play.</p>
-        <div class="fw-frame"><iframe src="stories/short-stories.html?v=1" data-fit scrolling="no" loading="lazy" title="Ten short stories from the archives" style="display:block;width:100%;height:1500px;border:0;"></iframe></div>
-      </div>
-    <!-- /short-stories -->
       <div class="section" id="archive-films">
         <h3>From the National Archives</h3>
         <p class="lede">Films shot by the Signal Corps and the Department of Defense, from 1909 to 1991, each shown in its room inside a frame drawn for its time. Most are silent; each silent film now carries a narrated description, added by the museum and kept separate from the film itself, that tells you what is happening on screen.</p>
@@ -164,6 +160,14 @@
       </div>
     </div>
     </div>
+
+    <figure class="render-fig">
+      <div class="render-stage">
+        <img loading="lazy" decoding="async" src="assets/renders/auditorium.jpg" data-img="render_auditorium" width="1600" height="900" alt="Concept drawing of this room in the planned museum: a theater with rows of red seats facing a screen that reads Now Showing">
+        <button type="button" class="render-hot" style="left:8.82%;top:37.43%;width:4.99%;height:12.19%" data-render-src="assets/seal-mark.png" aria-label="Society seal"><span>Society seal</span></button>
+      </div>
+      <figcaption><b>This room, as it could look in the museum.</b> A concept drawing made for the virtual museum in the style of the architect's renderings, with this room's own pictures on the walls. It is not part of the architect's design. Select a framed picture to find it in this room.</figcaption>
+    </figure>
 
     <div class="room-foot">
       <button data-goto="lobby">← Lobby</button>

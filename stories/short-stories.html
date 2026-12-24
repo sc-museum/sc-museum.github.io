@@ -93,6 +93,7 @@ summary{cursor:pointer;font-weight:600;padding:10px 0}details li{margin:5px 0;fo
   $('next').addEventListener('click',function(){load((cur+1)%S.length,true)});
   st.addEventListener('click',function(){au.paused?au.play().catch(function(){}):au.pause()});
   [].forEach.call(['timeupdate','seeked'],function(e){au.addEventListener(e,sync)});
+  au.addEventListener('timeupdate',function(){var f=null;try{f=window.frameElement}catch(e){}if(f&&!f.getClientRects().length)au.pause()});
   au.addEventListener('play',function(){st.classList.add('go');if(!started){started=true;post('film_start')}});
   au.addEventListener('pause',function(){st.classList.remove('go')});
   au.addEventListener('ended',function(){sync();post('film_complete')});

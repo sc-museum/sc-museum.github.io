@@ -464,16 +464,9 @@ var d=new Date();if(d.getMonth()===11&&d.getDate()<=25)e.className+=' ent-xmas';
     <div class="room-head">
       <div class="room-kicker">The Theater</div>
       <h1 class="room-title">Auditorium</h1>
-      <p class="room-dek">Every video in the museum's collection, in one room. Pick an exhibit, then pick a video.</p>
+      <p class="room-dek">Every video in the museum's collection and ten new narrated stories, in one room. Pick a tab, then press Play.</p>
     </div>
 
-    <figure class="render-fig">
-      <div class="render-stage">
-        <img loading="lazy" decoding="async" src="assets/renders/auditorium.jpg" data-img="render_auditorium" width="1600" height="900" alt="Concept drawing of this room in the planned museum: a theater with rows of red seats facing a screen that reads Now Showing">
-        <button type="button" class="render-hot" style="left:8.82%;top:37.43%;width:4.99%;height:12.19%" data-render-src="assets/seal-mark.png" aria-label="Society seal"><span>Society seal</span></button>
-      </div>
-      <figcaption><b>This room, as it could look in the museum.</b> A concept drawing made for the virtual museum in the style of the architect's renderings, with this room's own pictures on the walls. It is not part of the architect's design. Select a framed picture to find it in this room.</figcaption>
-    </figure>
 
 
 
@@ -483,7 +476,8 @@ var d=new Date();if(d.getMonth()===11&&d.getDate()<=25)e.className+=' ent-xmas';
       <div class="bb-title">Now Showing</div>
     </div>
     <div class="subnav" id="auditorium-subnav">
-      <button class="active" data-sub="films">Museum Films</button>
+      <button class="active" data-sub="stories">New Stories</button>
+      <button data-sub="films">Museum Films</button>
       <button data-sub="month">This Month in History</button>
       <button data-sub="welcome">Welcome</button>
       <button data-sub="signal">Signal Story</button>
@@ -492,7 +486,16 @@ var d=new Date();if(d.getMonth()===11&&d.getDate()<=25)e.className+=' ent-xmas';
       <button data-sub="fireside">Fireside Chats</button>
     </div>
 
-    <div class="subpanel active" id="sub-films">
+    <!-- short-stories -->
+    <div class="subpanel active" id="sub-stories">
+      <div class="section" id="short-stories">
+        <h3>New stories</h3>
+        <p class="lede">Ten narrated picture stories, each a little over a minute long and built around one artifact or record. Choose a story and press Play.</p>
+        <div class="fw-frame"><iframe src="stories/short-stories.html?v=2" data-fit scrolling="no" loading="lazy" title="Ten short stories from the archives" style="display:block;width:100%;height:1500px;border:0;"></iframe></div>
+      </div>
+    </div>
+    <!-- /short-stories -->
+    <div class="subpanel" id="sub-films">
       <div class="section film-week" id="film-week">
         <h3>Film of the Week</h3>
         <p class="lede">Each week the Auditorium shows one of the museum's narrated films, made for its annexes. Press Play; sound starts only when you do.</p>
@@ -505,13 +508,6 @@ var d=new Date();if(d.getMonth()===11&&d.getDate()<=25)e.className+=' ent-xmas';
         <p class="lede">Watch any film here, or visit it in its annex.</p>
         <div class="film-grid" id="film-grid"></div>
       </div>
-    <!-- short-stories -->
-      <div class="section" id="short-stories">
-        <h3>Short stories</h3>
-        <p class="lede">Ten narrated picture stories, each a little over a minute long and built around one artifact or record. Choose a story and press Play.</p>
-        <div class="fw-frame"><iframe src="stories/short-stories.html?v=1" data-fit scrolling="no" loading="lazy" title="Ten short stories from the archives" style="display:block;width:100%;height:1500px;border:0;"></iframe></div>
-      </div>
-    <!-- /short-stories -->
       <div class="section" id="archive-films">
         <h3>From the National Archives</h3>
         <p class="lede">Films shot by the Signal Corps and the Department of Defense, from 1909 to 1991, each shown in its room inside a frame drawn for its time. Most are silent; each silent film now carries a narrated description, added by the museum and kept separate from the film itself, that tells you what is happening on screen.</p>
@@ -624,6 +620,14 @@ var d=new Date();if(d.getMonth()===11&&d.getDate()<=25)e.className+=' ent-xmas';
       </div>
     </div>
     </div>
+
+    <figure class="render-fig">
+      <div class="render-stage">
+        <img loading="lazy" decoding="async" src="assets/renders/auditorium.jpg" data-img="render_auditorium" width="1600" height="900" alt="Concept drawing of this room in the planned museum: a theater with rows of red seats facing a screen that reads Now Showing">
+        <button type="button" class="render-hot" style="left:8.82%;top:37.43%;width:4.99%;height:12.19%" data-render-src="assets/seal-mark.png" aria-label="Society seal"><span>Society seal</span></button>
+      </div>
+      <figcaption><b>This room, as it could look in the museum.</b> A concept drawing made for the virtual museum in the style of the architect's renderings, with this room's own pictures on the walls. It is not part of the architect's design. Select a framed picture to find it in this room.</figcaption>
+    </figure>
 
     <div class="room-foot">
       <button data-goto="lobby">← Lobby</button>
@@ -1064,6 +1068,16 @@ var d=new Date();if(d.getMonth()===11&&d.getDate()<=25)e.className+=' ent-xmas';
       <h1 class="room-title">The Aviation Annex</h1>
       <p class="room-dek">Before there was an Air Force, its founders were Signal Corps officers. This wing traces military aviation back to its Signal Corps roots — and forward into the defense industry it built.</p>
     </div>
+    <!-- short-stories -->
+    <div class="section" id="short-stories-aviation">
+      <span class="ax-kicker">New story</span>
+      <h2 class="sat-h">Short story from the archives</h2>
+      <p class="lede" style="margin-top:8px;">A narrated picture story of a little over a minute, built around an artifact or record.</p>
+      <ul class="arch-list">
+        <li><a href="stories/short-stories.html#wright"><b>1908&#8211;09</b>Signal Corps No. 1<span>The Army's first airplane</span></a></li>
+      </ul>
+    </div>
+    <!-- /short-stories -->
 
     <nav class="av-chapters" aria-label="Chapters in this annex">
       <a href="#av-before">Before the airplane <span>1892–1907</span></a>
@@ -1627,15 +1641,6 @@ var d=new Date();if(d.getMonth()===11&&d.getDate()<=25)e.className+=' ent-xmas';
       <p class="sat-src">Sources: National Archives, The Unwritten Record, <a class="ext-link" href="https://unwritten-record.blogs.archives.gov/2022/09/01/the-wright-military-flyer-soars-on-celluloid-uncovering-the-story-of-our-oldest-government-film/" target="_blank" rel="noopener">The Wright Military Flyer soars on celluloid</a>; National Archives, <a class="ext-link" href="https://catalog.archives.gov/id/24690" target="_blank" rel="noopener">film 111-H-1185</a>; National Air and Space Museum, <a class="ext-link" href="https://airandspace.si.edu/collection-objects/badge-military-aviator-united-states-army-signal-corps/nasm_A19640053000" target="_blank" rel="noopener">Military Aviator badge A19640053000</a> and <a class="ext-link" href="https://airandspace.si.edu/collection-objects/badge-military-aviator-united-states-signal-corps/nasm_A19640053001" target="_blank" rel="noopener">A19640053001</a>. The museum’s records date the badges 1911–1912 but the design to 1913.</p>
     </div>
 
-    <!-- short-stories -->
-    <div class="section" id="short-stories-aviation">
-      <h2 class="sat-h">Short story from the archives</h2>
-      <p class="lede" style="margin-top:8px;">A narrated picture story of a little over a minute, built around an artifact or record.</p>
-      <ul class="arch-list">
-        <li><a href="stories/short-stories.html#wright"><b>1908&#8211;09</b>Signal Corps No. 1<span>The Army's first airplane</span></a></li>
-      </ul>
-    </div>
-    <!-- /short-stories -->
     <div class="room-foot">
       <button data-goto="command-gallery">← Command Gallery</button>
       <button data-goto="satellites">Next: Satellite Annex →</button>
@@ -1651,6 +1656,16 @@ var d=new Date();if(d.getMonth()===11&&d.getDate()<=25)e.className+=' ent-xmas';
       <h1 class="room-title">The Hello Girls</h1>
       <p class="room-dek">223 women. One war. A story nearly lost.</p>
     </div>
+    <!-- short-stories -->
+    <div class="section" id="short-stories-hello-girls">
+      <span class="ax-kicker">New story</span>
+      <h2 class="sat-h">Short story from the archives</h2>
+      <p class="lede" style="margin-top:8px;">A narrated picture story of a little over a minute, built around an artifact or record.</p>
+      <ul class="arch-list">
+        <li><a href="stories/short-stories.html#hello"><b>1918</b>Back Within the Hour<span>The First Army switchboard</span></a></li>
+      </ul>
+    </div>
+    <!-- /short-stories -->
 
     <figure class="render-fig">
       <div class="render-stage">
@@ -1710,15 +1725,6 @@ var d=new Date();if(d.getMonth()===11&&d.getDate()<=25)e.className+=' ent-xmas';
       <p class="sat-src">Sources: National Museum of American History, <a class="ext-link" href="https://americanhistory.si.edu/collections/object/nmah_335411" target="_blank" rel="noopener">Helen Cook uniform, 1998.0165.35.01</a>; Truman Library, <a class="ext-link" href="https://catalog.archives.gov/id/348666273" target="_blank" rel="noopener">photograph 2014-3268, NAID 348666273</a> and related photographs.</p>
     </div>
 
-    <!-- short-stories -->
-    <div class="section" id="short-stories-hello-girls">
-      <h2 class="sat-h">Short story from the archives</h2>
-      <p class="lede" style="margin-top:8px;">A narrated picture story of a little over a minute, built around an artifact or record.</p>
-      <ul class="arch-list">
-        <li><a href="stories/short-stories.html#hello"><b>1918</b>Back Within the Hour<span>The First Army switchboard</span></a></li>
-      </ul>
-    </div>
-    <!-- /short-stories -->
     <div class="room-foot">
       <button data-goto="codes">← Coding and Encryption Annex</button>
       <button data-goto="combat-camera">Next: Combat Camera &amp; Video →</button>
@@ -3349,6 +3355,16 @@ var d=new Date();if(d.getMonth()===11&&d.getDate()<=25)e.className+=' ent-xmas';
       <h1 class="room-title">The Civil War Signal Annex</h1>
       <p class="room-dek">Flags by day, torches by night, and wires to Washington: how Signal officers and telegraph operators made sure the message got through. Then try the code yourself.</p>
     </div>
+    <!-- short-stories -->
+    <div class="section" id="short-stories-civil-war">
+      <span class="ax-kicker">New story</span>
+      <h2 class="sat-h">Short story from the archives</h2>
+      <p class="lede" style="margin-top:8px;">A narrated picture story of a little over a minute, built around an artifact or record.</p>
+      <ul class="arch-list">
+        <li><a href="stories/short-stories.html#tower"><b>1864</b>The Tower at Cobb's Hill<span>A photograph with its builder's name on it</span></a></li>
+      </ul>
+    </div>
+    <!-- /short-stories -->
 
     <figure class="render-fig">
       <div class="render-stage">
@@ -3411,15 +3427,6 @@ var d=new Date();if(d.getMonth()===11&&d.getDate()<=25)e.className+=' ent-xmas';
         </div>
       </div>
     </div>
-    <!-- short-stories -->
-    <div class="section" id="short-stories-civil-war">
-      <h2 class="sat-h">Short story from the archives</h2>
-      <p class="lede" style="margin-top:8px;">A narrated picture story of a little over a minute, built around an artifact or record.</p>
-      <ul class="arch-list">
-        <li><a href="stories/short-stories.html#tower"><b>1864</b>The Tower at Cobb's Hill<span>A photograph with its builder's name on it</span></a></li>
-      </ul>
-    </div>
-    <!-- /short-stories -->
     <div class="room-foot">
       <button data-goto="signal-story">← Signal Story</button>
       <button data-goto="cyber-story">Next: The Cyber Story →</button>
@@ -3433,6 +3440,17 @@ var d=new Date();if(d.getMonth()===11&&d.getDate()<=25)e.className+=' ent-xmas';
       <h1 class="room-title">The Satellite Annex</h1>
       <p class="room-dek">From a radar echo off the Moon to Soldiers training on satellite systems at Fort Gordon: how the Signal Corps took communications into space.</p>
     </div>
+    <!-- short-stories -->
+    <div class="section" id="short-stories-satellites">
+      <span class="ax-kicker">New stories</span>
+      <h2 class="sat-h">Short stories from the archives</h2>
+      <p class="lede" style="margin-top:8px;">Narrated picture stories of a little over a minute each, built around an artifact or record.</p>
+      <ul class="arch-list">
+        <li><a href="stories/short-stories.html#diana"><b>1946</b>Two and a Half Seconds<span>The Project Diana antenna</span></a></li>
+        <li><a href="stories/short-stories.html#score"><b>1958</b>The Voice from Orbit<span>The White House release of the SCORE message</span></a></li>
+      </ul>
+    </div>
+    <!-- /short-stories -->
 
     <figure class="render-fig">
       <div class="render-stage">
@@ -3467,16 +3485,6 @@ var d=new Date();if(d.getMonth()===11&&d.getDate()<=25)e.className+=' ent-xmas';
       <figure class="ax-photo"><a href="assets/nara/sat-dscs-1987.jpg" target="_blank" rel="noopener"><img loading="lazy" decoding="async" src="assets/nara/sat-dscs-1987.jpg" width="1200" height="793" alt="Two large white dish antennas on pedestals beside a low gray building under a blue sky"></a><figcaption>A Defense Satellite Communications System facility with two AN/GSC-52 earth terminals at Falcon Air Force Station, Colorado, November 1987.<span class="ax-credit">National Archives, photo 330-CFD-DF-ST-89-05403 · U.S. Air Force photo by Staff Sgt. Scott Stewart · public domain · <a href="https://catalog.archives.gov/id/6437661" target="_blank" rel="noopener">source</a></span></figcaption></figure>
     </div>
     <p class="sat-src">Sources: U.S. Army Center of Military History; U.S. Army CECOM and C5ISR historians; U.S. Army Space and Missile Defense Command; U.S. Army Signal School and Fort Gordon.</p>
-    <!-- short-stories -->
-    <div class="section" id="short-stories-satellites">
-      <h2 class="sat-h">Short stories from the archives</h2>
-      <p class="lede" style="margin-top:8px;">Narrated picture stories of a little over a minute each, built around an artifact or record.</p>
-      <ul class="arch-list">
-        <li><a href="stories/short-stories.html#diana"><b>1946</b>Two and a Half Seconds<span>The Project Diana antenna</span></a></li>
-        <li><a href="stories/short-stories.html#score"><b>1958</b>The Voice from Orbit<span>The White House release of the SCORE message</span></a></li>
-      </ul>
-    </div>
-    <!-- /short-stories -->
     <div class="room-foot">
       <button data-goto="aviation">← Aviation Annex</button>
       <button data-goto="weather">Next: Weather Annex →</button>
@@ -4235,6 +4243,17 @@ var d=new Date();if(d.getMonth()===11&&d.getDate()<=25)e.className+=' ent-xmas';
       <h1 class="room-title">The Wireless Radio Annex</h1>
       <p class="room-dek">From a spark across twelve miles of water in 1899 to the networked radio on a paratrooper's back: how the Signal Corps took the Army's voice off the wire.</p>
     </div>
+    <!-- short-stories -->
+    <div class="section" id="short-stories-wireless">
+      <span class="ax-kicker">New stories</span>
+      <h2 class="sat-h">Short stories from the archives</h2>
+      <p class="lede" style="margin-top:8px;">Narrated picture stories of a little over a minute each, built around an artifact or record.</p>
+      <ul class="arch-list">
+        <li><a href="stories/short-stories.html#opana"><b>1941</b>The Line on the Plot<span>The original Opana radar plot</span></a></li>
+        <li><a href="stories/short-stories.html#handie"><b>1944</b>Five Pounds in Aachen<span>The SCR-536 handie-talkie</span></a></li>
+      </ul>
+    </div>
+    <!-- /short-stories -->
 
     <figure class="render-fig">
       <div class="render-stage">
@@ -4331,16 +4350,6 @@ var d=new Date();if(d.getMonth()===11&&d.getDate()<=25)e.className+=' ent-xmas';
       <p class="lede" style="margin-top:8px;">Told entry by entry from a National Archives record, with its pages on screen and the full record credited at the end. A Signal officer's secret prison-camp roster of his radar company, 1941 to 1945.</p>
       <div style="margin:14px 0 8px;border:1px solid rgba(208,138,78,.55);border-radius:6px;overflow:hidden;background:#12130f;"><iframe src="stories/log-luzon-radar.html?v=1" data-fit scrolling="no" title="The Radar Men of Luzon: a narrated film" loading="lazy" style="display:block;width:100%;height:860px;border:0;"></iframe></div>
     </div>
-    <!-- short-stories -->
-    <div class="section" id="short-stories-wireless">
-      <h2 class="sat-h">Short stories from the archives</h2>
-      <p class="lede" style="margin-top:8px;">Narrated picture stories of a little over a minute each, built around an artifact or record.</p>
-      <ul class="arch-list">
-        <li><a href="stories/short-stories.html#opana"><b>1941</b>The Line on the Plot<span>The original Opana radar plot</span></a></li>
-        <li><a href="stories/short-stories.html#handie"><b>1944</b>Five Pounds in Aachen<span>The SCR-536 handie-talkie</span></a></li>
-      </ul>
-    </div>
-    <!-- /short-stories -->
     <div class="room-foot">
       <button data-goto="weather">← Weather Annex</button>
       <button data-goto="wired">Next: Wired Communications Annex →</button>
@@ -4498,6 +4507,18 @@ var d=new Date();if(d.getMonth()===11&&d.getDate()<=25)e.className+=' ent-xmas';
       <h1 class="room-title">The Coding and Encryption Annex</h1>
       <p class="room-dek">From the cipher disk to the Enigma to artificial intelligence: how the Army keeps a message secret.</p>
     </div>
+    <!-- short-stories -->
+    <div class="section" id="short-stories-codes">
+      <span class="ax-kicker">New stories</span>
+      <h2 class="sat-h">Short stories from the archives</h2>
+      <p class="lede" style="margin-top:8px;">Narrated picture stories of a little over a minute each, built around an artifact or record.</p>
+      <ul class="arch-list">
+        <li><a href="stories/short-stories.html#choctaw"><b>1918</b>One Chance in a Million<span>Colonel Bloor's report on the Choctaw telephone messages</span></a></li>
+        <li><a href="stories/short-stories.html#sigaba"><b>1935</b>A Beautiful Idea<span>The SIGABA cipher machine</span></a></li>
+        <li><a href="stories/short-stories.html#sigsaly"><b>1943</b>Two Turntables, One Secret<span>The SIGSALY secure telephone</span></a></li>
+      </ul>
+    </div>
+    <!-- /short-stories -->
 
     <figure class="render-fig">
       <div class="render-stage">
@@ -4665,17 +4686,6 @@ var d=new Date();if(d.getMonth()===11&&d.getDate()<=25)e.className+=' ent-xmas';
       <p class="lede" style="margin-top:8px;">Told entry by entry from a National Archives record, with its pages on screen and the full record credited at the end. A Soviet telegram of December 13, 1944, as the codebreakers recovered it.</p>
       <div style="margin:14px 0 8px;border:1px solid rgba(208,138,78,.55);border-radius:6px;overflow:hidden;background:#12130f;"><iframe src="stories/log-enormous.html?v=1" data-fit scrolling="no" title="ENORMOUS: A Venona Decrypt: a narrated film" loading="lazy" style="display:block;width:100%;height:860px;border:0;"></iframe></div>
     </div>
-    <!-- short-stories -->
-    <div class="section" id="short-stories-codes">
-      <h2 class="sat-h">Short stories from the archives</h2>
-      <p class="lede" style="margin-top:8px;">Narrated picture stories of a little over a minute each, built around an artifact or record.</p>
-      <ul class="arch-list">
-        <li><a href="stories/short-stories.html#choctaw"><b>1918</b>One Chance in a Million<span>Colonel Bloor's report on the Choctaw telephone messages</span></a></li>
-        <li><a href="stories/short-stories.html#sigaba"><b>1935</b>A Beautiful Idea<span>The SIGABA cipher machine</span></a></li>
-        <li><a href="stories/short-stories.html#sigsaly"><b>1943</b>Two Turntables, One Secret<span>The SIGSALY secure telephone</span></a></li>
-      </ul>
-    </div>
-    <!-- /short-stories -->
     <div class="room-foot">
       <button data-goto="wired">← Wired Communications Annex</button>
       <button data-goto="hello-girls">Next: Hello Girls →</button>
