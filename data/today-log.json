@@ -1,5 +1,15 @@
 [
    {
+      "date" : "2026-12-24",
+      "headline" : "January 1, 1935: Allison Becomes Chief Signal Officer",
+      "image" : "https://sc-museum.github.io/assets/archives/ss-sf1906.jpg",
+      "key" : "01-01-1935",
+      "kind" : "calendar",
+      "room" : "https://sc-museum.github.io/#signal-story",
+      "tag" : "Chiefs of Signal",
+      "text" : "Maj. Gen. James B. Allison became chief signal officer on January 1, 1935. During World War I he had commanded Signal Corps training camps at Monterey, Fort Leavenworth and Camp Meade, and he later led the Signal School. He served until the end of September 1937."
+   },
+   {
       "date" : "2026-12-23",
       "headline" : "On this day in 1907: The Army Advertises for an Airplane",
       "image" : "https://sc-museum.github.io/assets/archives/av-balloons.jpg",
