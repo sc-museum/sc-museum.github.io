@@ -1,5 +1,15 @@
 [
    {
+      "date" : "2026-12-25",
+      "headline" : "January 7, 1961: Eisenhower's Last Review",
+      "image" : "https://sc-museum.github.io/assets/nara/fg-signal-towers-banner-2003.jpg",
+      "key" : "01-07-1961",
+      "kind" : "calendar",
+      "room" : "https://sc-museum.github.io/#fort-gordon",
+      "tag" : "Fort Gordon",
+      "text" : "On January 7, 1961, days before leaving office, President Dwight D. Eisenhower reviewed troops at Fort Gordon. He called it his last military review and used it to say goodbye to the Army he had joined half a century earlier."
+   },
+   {
       "date" : "2026-12-24",
       "headline" : "January 1, 1935: Allison Becomes Chief Signal Officer",
       "image" : "https://sc-museum.github.io/assets/archives/ss-sf1906.jpg",
