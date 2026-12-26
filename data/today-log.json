@@ -1,5 +1,15 @@
 [
    {
+      "date" : "2026-12-26",
+      "headline" : "January 9, 1945: Signal Troops Land on Luzon",
+      "image" : "https://sc-museum.github.io/assets/archives/ss-sf1906.jpg",
+      "key" : "01-09-1945",
+      "kind" : "calendar",
+      "room" : "https://sc-museum.github.io/#signal-story",
+      "tag" : "World War II",
+      "text" : "On January 9, 1945, General Douglas MacArthur's forces invaded Luzon in the Philippines. Naval fire-control parties of the 293d Joint Assault Signal Company went ashore to call in fire from the ships. The Luzon fight became the largest ground campaign of the Pacific war, and Brig. Gen. Spencer Akin's signal troops grew with it."
+   },
+   {
       "date" : "2026-12-25",
       "headline" : "January 7, 1961: Eisenhower's Last Review",
       "image" : "https://sc-museum.github.io/assets/nara/fg-signal-towers-banner-2003.jpg",

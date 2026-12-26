@@ -6,7 +6,16 @@
 <atom:link href="https://sc-museum.github.io/feed.xml" rel="self" type="application/rss+xml"/>
 <description>A story a day from the history of the U.S. Army Signal Corps and Cyber Corps, from the Signal &amp; Cyber Corps Museum Society's virtual museum.</description>
 <language>en-us</language>
-<lastBuildDate>Fri, 25 Dec 2026 10:00:00 +0000</lastBuildDate>
+<lastBuildDate>Sat, 26 Dec 2026 10:00:00 +0000</lastBuildDate>
+<item>
+<title>January 9, 1945: Signal Troops Land on Luzon</title>
+<link>https://sc-museum.github.io/today/2026-12-26.html</link>
+<guid isPermaLink="false">sc-museum-today-2026-12-26</guid>
+<pubDate>Sat, 26 Dec 2026 10:00:00 +0000</pubDate>
+<description>On January 9, 1945, General Douglas MacArthur's forces invaded Luzon in the Philippines. Naval fire-control parties of the 293d Joint Assault Signal Company went ashore to call in fire from the ships. The Luzon fight became the largest ground campaign of the Pacific war, and Brig. Gen. Spencer Akin's signal troops grew with it. #SignalCorps #ArmyHistory</description>
+<media:content url="https://sc-museum.github.io/assets/archives/ss-sf1906.jpg" medium="image"/>
+<enclosure url="https://sc-museum.github.io/assets/archives/ss-sf1906.jpg" type="image/jpeg" length="0"/>
+</item>
 <item>
 <title>January 7, 1961: Eisenhower's Last Review</title>
 <link>https://sc-museum.github.io/today/2026-12-25.html</link>
@@ -267,15 +276,6 @@
 <description>On November 23, 1977, President Jimmy Carter signed the G.I. Bill Improvement Act. It let the Defense Department recognize certain civilian groups' wartime service as active military service, which opened the way for the Signal Corps' World War I telephone operators to be recognized as veterans. Few of them were still alive. #SignalCorps #ArmyHistory</description>
 <media:content url="https://sc-museum.github.io/assets/nara/hg-chaumont-1919.jpg" medium="image"/>
 <enclosure url="https://sc-museum.github.io/assets/nara/hg-chaumont-1919.jpg" type="image/jpeg" length="0"/>
-</item>
-<item>
-<title>On this day in 1877: Telegraph at the Wreck of the Huron</title>
-<link>https://sc-museum.github.io/today/2026-11-24.html</link>
-<guid isPermaLink="false">sc-museum-today-2026-11-24</guid>
-<pubDate>Tue, 24 Nov 2026 10:00:00 +0000</pubDate>
-<description>Early on November 24, 1877, the steamer Huron ran aground off Nags Head, North Carolina. Sgt. S. W. Naylor, the Signal Corps observer at Kitty Hawk, eight miles away, hurried to the scene and set up a telegraph station on the shore. It sent more than 550 messages through December 11. Only 34 of the 132 men aboard survived. #SignalCorps #ArmyHistory</description>
-<media:content url="https://sc-museum.github.io/assets/archives/ss-sf1906.jpg" medium="image"/>
-<enclosure url="https://sc-museum.github.io/assets/archives/ss-sf1906.jpg" type="image/jpeg" length="0"/>
 </item>
 </channel>
 </rss>
