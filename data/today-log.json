@@ -1,5 +1,15 @@
 [
    {
+      "date" : "2026-12-27",
+      "headline" : "January 10, 1946: Project Diana Reaches the Moon",
+      "image" : "https://sc-museum.github.io/assets/archives/sat-diana.jpg",
+      "key" : "01-10-1946",
+      "kind" : "calendar",
+      "room" : "https://sc-museum.github.io/#satellites",
+      "tag" : "Signal Corps Laboratories",
+      "text" : "On January 10, 1946, a Signal Corps team at the Evans Signal Laboratory in New Jersey bounced a radar signal off the Moon and received its echo about 2.5 seconds later. Led by John H. DeWitt, and drawing on scientist Walter S. McAfee's calculations, the team used a modified SCR-271 radar. Project Diana showed that signals could pass through the ionosphere into space."
+   },
+   {
       "date" : "2026-12-26",
       "headline" : "January 9, 1945: Signal Troops Land on Luzon",
       "image" : "https://sc-museum.github.io/assets/archives/ss-sf1906.jpg",

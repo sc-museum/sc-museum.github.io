@@ -6,7 +6,16 @@
 <atom:link href="https://sc-museum.github.io/feed.xml" rel="self" type="application/rss+xml"/>
 <description>A story a day from the history of the U.S. Army Signal Corps and Cyber Corps, from the Signal &amp; Cyber Corps Museum Society's virtual museum.</description>
 <language>en-us</language>
-<lastBuildDate>Sat, 26 Dec 2026 10:00:00 +0000</lastBuildDate>
+<lastBuildDate>Sun, 27 Dec 2026 10:00:00 +0000</lastBuildDate>
+<item>
+<title>January 10, 1946: Project Diana Reaches the Moon</title>
+<link>https://sc-museum.github.io/today/2026-12-27.html</link>
+<guid isPermaLink="false">sc-museum-today-2026-12-27</guid>
+<pubDate>Sun, 27 Dec 2026 10:00:00 +0000</pubDate>
+<description>On January 10, 1946, a Signal Corps team at the Evans Signal Laboratory in New Jersey bounced a radar signal off the Moon and received its echo about 2.5 seconds later. Led by John H. DeWitt, and drawing on scientist Walter S. McAfee's calculations, the team used a modified SCR-271 radar. Project Diana showed that signals could pass through the ionosphere into space. #SignalCorps #ArmyHistory</description>
+<media:content url="https://sc-museum.github.io/assets/archives/sat-diana.jpg" medium="image"/>
+<enclosure url="https://sc-museum.github.io/assets/archives/sat-diana.jpg" type="image/jpeg" length="0"/>
+</item>
 <item>
 <title>January 9, 1945: Signal Troops Land on Luzon</title>
 <link>https://sc-museum.github.io/today/2026-12-26.html</link>
@@ -267,15 +276,6 @@
 <description>On November 29, 1911, the Signal Corps aviation school from College Park, Maryland, arrived in Augusta, Georgia, to keep flying through the winter on the Barnes farm. That winter proved unusually harsh: heavy snow fell in January and February 1912. Pilots trained here included Henry H. &quot;Hap&quot; Arnold and Thomas DeW. Milling. The Signal Corps returned to the Augusta area in 1948 at Camp Gordon. #SignalCorps #ArmyHistory</description>
 <media:content url="https://sc-museum.github.io/assets/archives/av-balloons.jpg" medium="image"/>
 <enclosure url="https://sc-museum.github.io/assets/archives/av-balloons.jpg" type="image/jpeg" length="0"/>
-</item>
-<item>
-<title>November 23, 1977: Veterans at Last</title>
-<link>https://sc-museum.github.io/today/2026-11-25.html</link>
-<guid isPermaLink="false">sc-museum-today-2026-11-25</guid>
-<pubDate>Wed, 25 Nov 2026 10:00:00 +0000</pubDate>
-<description>On November 23, 1977, President Jimmy Carter signed the G.I. Bill Improvement Act. It let the Defense Department recognize certain civilian groups' wartime service as active military service, which opened the way for the Signal Corps' World War I telephone operators to be recognized as veterans. Few of them were still alive. #SignalCorps #ArmyHistory</description>
-<media:content url="https://sc-museum.github.io/assets/nara/hg-chaumont-1919.jpg" medium="image"/>
-<enclosure url="https://sc-museum.github.io/assets/nara/hg-chaumont-1919.jpg" type="image/jpeg" length="0"/>
 </item>
 </channel>
 </rss>
