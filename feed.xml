@@ -6,7 +6,16 @@
 <atom:link href="https://sc-museum.github.io/feed.xml" rel="self" type="application/rss+xml"/>
 <description>A story a day from the history of the U.S. Army Signal Corps and Cyber Corps, from the Signal &amp; Cyber Corps Museum Society's virtual museum.</description>
 <language>en-us</language>
-<lastBuildDate>Sun, 27 Dec 2026 10:00:00 +0000</lastBuildDate>
+<lastBuildDate>Mon, 28 Dec 2026 10:00:00 +0000</lastBuildDate>
+<item>
+<title>December 13, 1913: The Signal Corps Aviation School</title>
+<link>https://sc-museum.github.io/today/2026-12-28.html</link>
+<guid isPermaLink="false">sc-museum-today-2026-12-28</guid>
+<pubDate>Mon, 28 Dec 2026 10:00:00 +0000</pubDate>
+<description>On December 13, 1913, the Army's air school at San Diego officially became the Signal Corps Aviation School, part of the Army school system. The Army let its lease at College Park lapse. #SignalCorps #ArmyHistory</description>
+<media:content url="https://sc-museum.github.io/assets/archives/av-balloons.jpg" medium="image"/>
+<enclosure url="https://sc-museum.github.io/assets/archives/av-balloons.jpg" type="image/jpeg" length="0"/>
+</item>
 <item>
 <title>January 10, 1946: Project Diana Reaches the Moon</title>
 <link>https://sc-museum.github.io/today/2026-12-27.html</link>
@@ -267,15 +276,6 @@
 <description>On November 29, 2016, Secretary of the Army Eric Fanning and Lt. Gen. Paul Nakasone broke ground at Fort Gordon for the new Army Cyber Command headquarters. The building, later named Fortitude Hall, was dedicated in September 2020. #SignalCorps #ArmyHistory</description>
 <media:content url="https://sc-museum.github.io/assets/archives/cy-fortitude.jpg" medium="image"/>
 <enclosure url="https://sc-museum.github.io/assets/archives/cy-fortitude.jpg" type="image/jpeg" length="0"/>
-</item>
-<item>
-<title>November 29, 1911: Army Fliers Winter in Augusta</title>
-<link>https://sc-museum.github.io/today/2026-11-26.html</link>
-<guid isPermaLink="false">sc-museum-today-2026-11-26</guid>
-<pubDate>Thu, 26 Nov 2026 10:00:00 +0000</pubDate>
-<description>On November 29, 1911, the Signal Corps aviation school from College Park, Maryland, arrived in Augusta, Georgia, to keep flying through the winter on the Barnes farm. That winter proved unusually harsh: heavy snow fell in January and February 1912. Pilots trained here included Henry H. &quot;Hap&quot; Arnold and Thomas DeW. Milling. The Signal Corps returned to the Augusta area in 1948 at Camp Gordon. #SignalCorps #ArmyHistory</description>
-<media:content url="https://sc-museum.github.io/assets/archives/av-balloons.jpg" medium="image"/>
-<enclosure url="https://sc-museum.github.io/assets/archives/av-balloons.jpg" type="image/jpeg" length="0"/>
 </item>
 </channel>
 </rss>
