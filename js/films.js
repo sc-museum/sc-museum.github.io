@@ -53,7 +53,7 @@
       dek:'The World War I camp at Chamblee, from survey stakes to empty foundations.'},
     'cyber': {src:'stories/cyber-film.html?v=1', title:'A New Branch, an Old Mission', years:'1990s–2020', room:'cyber-story', annex:'Cyber Story room', anchor:'cyber-film',
       dek:'How the Army’s newest branch grew out of its oldest instinct.'},
-    'hello-girls': {src:'stories/hello-girls-film.html?v=1', title:'Number, Please', years:'1918–1945', room:'hello-girls', annex:'Hello Girls room', anchor:'hello-girls-film',
+    'hello-girls': {src:'stories/hello-girls-film.html?v=2', title:'Number, Please', years:'1918–1945', room:'hello-girls', annex:'Hello Girls room', anchor:'hello-girls-film',
       dek:'The Signal Corps’ women telephone operators in France, and the long wait for recognition.'},
     'combat-camera': {src:'stories/combat-camera-film.html?v=1', title:'The Army’s Eye', years:'1880s to today', room:'combat-camera', annex:'Combat Camera room', anchor:'combat-camera-film',
       dek:'Signal Corps photographers and filmmakers, from the Great War to the White House.'},

@@ -102,7 +102,7 @@ window.ROOM_GAMES = {
       { "q": "To which country were they sent?", "choices": ["France", "Cuba", "Korea", "Mexico"], "answer": 0, "why": "The Signal Corps sent them to France to help win the First World War." },
       { "q": "Which two languages did the Hello Girls speak fluently?", "choices": ["English and Spanish", "English and German", "French and English", "French and Italian"], "answer": 2, "why": "They were fluent in French and English and trained on the Army's own switchboards." },
       { "q": "For about how long did their story stay almost entirely unknown?", "choices": ["A week", "A century", "A year", "A decade"], "answer": 1, "why": "The room says their story remained almost entirely unknown for a century." },
-      { "q": "A 2023 bill in Congress would award the Hello Girls which honor?", "choices": ["The Congressional Gold Medal", "An Academy Award", "The Mackay Trophy", "A Military Aviator badge"], "answer": 0, "why": "S.815 is a bill to award the Congressional Gold Medal, collectively, to the Hello Girls." }
+      { "q": "A law signed in December 2024 awards the Hello Girls which honor?", "choices": ["The Congressional Gold Medal", "An Academy Award", "The Mackay Trophy", "A Military Aviator badge"], "answer": 0, "why": "The Hello Girls Congressional Gold Medal Act became law on December 23, 2024." }
     ]
   },
   "combat-camera": {
