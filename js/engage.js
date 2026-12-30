@@ -4,7 +4,8 @@
  *   - "The Signal Dispatch" monthly email sign-up (full form in the Support room, short form in every room)
  *   - Signal Sustainers monthly-giving picker (Support room)
  *   - Wall of Service submissions and search (Honor Roll)
- *   - Museum Passport: a stamp for each room visited, a certificate and a challenge coin at the end
+ *   - Museum Passport: a stamp for each room visited, badges at 5 and 12 rooms, a certificate and a challenge coin at the end
+ *   - "Add your name" from the Lobby unit finder and the unit pages, with the unit filled in (January 2027 plan)
  *
  * The site has no server. Sign-ups and Wall of Service entries are sent by FormSubmit to the
  * Society's inbox, the same way as "Write to the museum" (js/contact.js). Passport progress is kept
@@ -21,6 +22,7 @@
   function money(n) { return '$' + Math.round(n).toString().replace(/\B(?=(\d{3})+(?!\d))/g, ','); }
   function store(k, v) { try { if (v === undefined) return JSON.parse(localStorage.getItem(k)); localStorage.setItem(k, JSON.stringify(v)); } catch (e) { return null; } }
   function roomTitle(sec) { var t = sec.querySelector('.room-title') || sec.querySelector('h1'); return t ? t.textContent.trim() : sec.id.replace(/^room-/, ''); }
+  function track(name, params) { if (typeof window.gtag === 'function') window.gtag('event', name, params || {}); }
   function activeRoom() { var r = document.querySelector('.room.active'); return r ? r.id.replace(/^room-/, '') : 'lobby'; }
 
   function post(data) {
@@ -158,7 +160,7 @@
       post({ _subject: 'Wall of Service entry: ' + v('wall-name'), _template: 'table', _captcha: 'false', _replyto: v('wall-email'),
         name_shown: v('wall-name'), unit: v('wall-unit'), years: v('wall-years'), hometown: v('wall-town'), email_not_shown: v('wall-email'),
         consent: 'Agreed to be shown on the Wall of Service in the virtual museum' })
-        .then(function () { ws.textContent = 'Thank you for your service. A volunteer will check your entry and add it at the next museum update.'; ws.className = 'contact-status ok'; wf.reset(); })
+        .then(function () { track('wall_submit', { unit: v('wall-unit').slice(0, 100) }); ws.textContent = 'Thank you for your service. A volunteer will check your entry and add it at the next museum update.'; ws.className = 'contact-status ok'; wf.reset(); })
         .catch(function () { ws.textContent = 'This page could not send your entry. Please email it to ' + TO + '.'; ws.className = 'contact-status bad'; })
         .then(function () { wb.disabled = false; });
     });
@@ -170,7 +172,25 @@
     });
   }
 
+  /* ---------- "Add your name": open the Wall form with the unit filled in ----------
+     From the Lobby unit finder ([data-wall-unit]), or from a unit page by address:
+     /?unit=67th%20Signal%20Battalion#wall-form */
+  function cleanUnit(s) { return String(s || '').replace(/^headquarters and headquarters (company|detachment),?\s*/i, '').replace(/\s+/g, ' ').trim().slice(0, 120); }
+  function fillUnit(name) {
+    var u = document.getElementById('wall-unit'); if (!u || !name) return;
+    u.value = cleanUnit(name);
+  }
+  document.addEventListener('click', function (e) {
+    var b = e.target.closest('[data-wall-unit]'); if (!b) return;
+    fillUnit(b.getAttribute('data-wall-unit'));
+    track('wall_add_click', { unit: cleanUnit(b.getAttribute('data-wall-unit')), wall_source: 'lobby unit finder' });
+    if (location.hash === '#wall-form') window.dispatchEvent(new HashChangeEvent('hashchange')); else location.hash = 'wall-form';
+    setTimeout(function () { var n = document.getElementById('wall-name'); if (n) n.focus({ preventScroll: true }); }, 80);
+  });
+  try { fillUnit(new URLSearchParams(location.search).get('unit')); } catch (e) {}
+
   /* ---------- Museum Passport ---------- */
+  var BADGES = [{ n: 5, t: 'Signal Flags' }, { n: 12, t: 'Telegraph Key' }];
   var ROOMS = [].slice.call(document.querySelectorAll('section.room')).filter(function (r) { return r.id !== 'room-lobby'; })
     .map(function (r) { return { id: r.id.replace(/^room-/, ''), t: roomTitle(r) }; });
   var KEY = 'museum-passport';
@@ -190,6 +210,8 @@
     if (id === 'lobby' || pass.stamps.indexOf(id) >= 0) return;
     if (!ROOMS.some(function (r) { return r.id === id; })) return;
     pass.stamps.push(id); store(KEY, pass); paintBtn();
+    var won = BADGES.filter(function (b) { return b.n === count(); })[0];
+    if (won) { track('passport_badge', { badge: won.t, rooms: won.n }); if (dlg.hidden) toast(won); }
     if (!dlg.hidden) render();
   }
 
@@ -197,6 +219,16 @@
   var inner = el('div', 'passport-inner'); dlg.appendChild(inner); document.body.appendChild(dlg);
   var closeBtn = el('button', 'passport-close', '×'); closeBtn.type = 'button'; closeBtn.setAttribute('aria-label', 'Close the passport');
   dlg.appendChild(closeBtn);
+  // A short notice when a badge is earned, with a way to see it.
+  function toast(b) {
+    var old = document.querySelector('.badge-toast'); if (old) old.remove();
+    var t = el('div', 'badge-toast'); t.setAttribute('role', 'status');
+    t.appendChild(el('span', null, 'You earned the ' + b.t + ' badge.'));
+    var see = el('button', 'dispatch-btn', 'See it'); see.type = 'button'; see.addEventListener('click', function () { t.remove(); open(); });
+    var x = el('button', 'badge-toast-x', '×'); x.type = 'button'; x.setAttribute('aria-label', 'Dismiss'); x.addEventListener('click', function () { t.remove(); });
+    t.appendChild(see); t.appendChild(x); document.body.appendChild(t);
+    setTimeout(function () { if (!t.contains(document.activeElement)) t.remove(); }, 12000);
+  }
   function open() { render(); dlg.hidden = false; document.body.classList.add('passport-open'); closeBtn.focus(); }
   function close() { dlg.hidden = true; document.body.classList.remove('passport-open'); topBtn.focus(); }
   topBtn.addEventListener('click', open);
@@ -209,7 +241,8 @@
     var c = count(), all = ROOMS.length;
     inner.appendChild(el('p', 'passport-k', 'Museum Passport'));
     var h = el('h2', null, c === all ? 'Every room stamped' : c + ' of ' + all + ' rooms stamped'); h.id = 'passport-h'; inner.appendChild(h);
-    inner.appendChild(el('p', 'passport-d', c === all ? 'You have visited every room in the virtual museum.' : 'Each room you open is stamped. Visit them all to earn your certificate and challenge coin. Your passport is kept in this browser only.'));
+    inner.appendChild(el('p', 'passport-d', c === all ? 'You have visited every room in the virtual museum.' : 'Each room you open is stamped. Earn a badge at 5 rooms, another at 12, and the certificate and challenge coin at all ' + all + '. Your passport is kept in this browser only.'));
+    badges(c, all);
     var grid = el('div', 'passport-grid');
     ROOMS.forEach(function (r) {
       var on = pass.stamps.indexOf(r.id) >= 0;
@@ -228,6 +261,48 @@
     }
   }
 
+  /* Badges at 5 and 12 rooms: a round picture to save, with the visitor's name if they give one. */
+  var paintBadges = function () {};
+  function badges(c, all) {
+    var box = el('div', 'passport-badges'), list = el('div', 'pb-list'), got = BADGES.filter(function (b) { return c >= b.n; });
+    var made = BADGES.map(function (b) {
+      var won = c >= b.n, d = el('div', 'pb' + (won ? ' on' : '')), cv = el('canvas'); cv.width = cv.height = 480; cv.setAttribute('role', 'img');
+      d.appendChild(cv); d.appendChild(el('b', null, b.t));
+      d.appendChild(el('span', null, won ? 'Earned' : (b.n - c) + ' more ' + (b.n - c === 1 ? 'room' : 'rooms')));
+      var a = null; if (won) { a = el('a', 'pb-save', 'Save the badge'); a.href = '#'; a.download = 'museum-badge-' + b.t.toLowerCase().replace(/ /g, '-') + '.png'; d.appendChild(a); }
+      list.appendChild(d); return { b: b, won: won, cv: cv, a: a };
+    });
+    paintBadges = function () { made.forEach(function (m) { drawBadge(m.cv, m.b, m.won, pass.name || ''); if (m.a) try { m.a.href = m.cv.toDataURL('image/png'); } catch (e) {} }); };
+    box.appendChild(list);
+    if (got.length && c < all) {
+      var ln = el('label', 'dispatch-l', 'Your name for the badge (optional)'), nm = el('input'); nm.type = 'text'; nm.id = 'passport-badge-name'; nm.maxLength = 60; nm.value = pass.name || ''; nm.autocomplete = 'name'; ln.htmlFor = nm.id; ln.appendChild(nm);
+      nm.addEventListener('input', function () { pass.name = nm.value.trim(); store(KEY, pass); paintBadges(); });
+      box.appendChild(ln);
+    }
+    if (got.length) box.appendChild(el('p', 'dispatch-fine', 'A keepsake of the virtual museum. It is not an Army award.'));
+    if (got.length === 1) box.appendChild(dispatchForm(true, 'Museum Passport'));
+    inner.appendChild(box); paintBadges();
+    if (document.fonts && document.fonts.ready) document.fonts.ready.then(function () { paintBadges(); });
+  }
+  function drawBadge(cv, b, won, who) {
+    var g = cv.getContext('2d'), R = 240, gold = won ? '#e0bc4a' : '#3d5a49', red = won ? '#a53344' : '#24402f', white = won ? '#f4f3ee' : '#35523f';
+    g.clearRect(0, 0, 480, 480); g.fillStyle = won ? '#17382a' : '#0a1811'; g.beginPath(); g.arc(R, R, 228, 0, Math.PI * 2); g.fill();
+    g.lineWidth = 13; g.strokeStyle = gold; g.stroke(); g.lineWidth = 2; g.beginPath(); g.arc(R, R, 204, 0, Math.PI * 2); g.stroke();
+    g.save(); g.translate(R, 182); g.scale(1.35, 1.35);
+    if (b.n === 12) { // a telegraph key
+      g.fillStyle = gold; g.fillRect(-72, 34, 144, 12); g.fillRect(-60, 8, 110, 8); g.fillRect(-14, 2, 12, 34); g.fillRect(50, 6, 8, 16); g.beginPath(); g.arc(54, -6, 17, 0, Math.PI * 2); g.fill();
+      g.fillStyle = red; g.fillRect(-72, 46, 144, 8);
+    } else [[-1, red, white], [1, white, red]].forEach(function (f) { // crossed signal flags
+      g.save(); g.rotate(f[0] * 0.5); g.fillStyle = gold; g.fillRect(-3, -74, 6, 140);
+      g.fillStyle = f[1]; g.fillRect(f[0] < 0 ? -57 : 3, -74, 54, 46); g.fillStyle = f[2]; g.fillRect(f[0] < 0 ? -38 : 22, -59, 16, 16); g.restore();
+    });
+    g.restore(); g.textAlign = 'center'; g.textBaseline = 'middle';
+    g.fillStyle = won ? '#f4f3ee' : '#a9bdb0'; g.font = '600 36px "Spectral", Georgia, serif'; g.fillText(b.t, R, 312);
+    g.font = '500 24px "IBM Plex Sans", sans-serif'; g.fillText(b.n + ' rooms visited', R, 348);
+    if (won && who) { g.fillStyle = gold; g.font = '600 25px "IBM Plex Sans", sans-serif'; g.fillText(who, R, 384, 270); }
+    cv.setAttribute('aria-label', b.t + ' badge' + (won ? ', earned' + (who ? ' by ' + who : '') : ', not yet earned'));
+  }
+
   function reward() {
     var box = el('div', 'passport-reward');
     var ln = el('label', 'dispatch-l', 'Your name for the certificate'); var nm = el('input'); nm.type = 'text'; nm.id = 'passport-name'; nm.maxLength = 60; nm.value = pass.name || ''; nm.autocomplete = 'name'; ln.htmlFor = nm.id; ln.appendChild(nm); box.appendChild(ln);
@@ -239,7 +314,7 @@
     row.appendChild(pr); row.appendChild(dl);
     function draw() {
       var who = nm.value.trim() || 'A friend of the Signal Corps';
-      pass.name = nm.value.trim(); store(KEY, pass);
+      pass.name = nm.value.trim(); store(KEY, pass); paintBadges();
       cert.textContent = '';
       cert.appendChild(el('p', 'pc-k', 'Signal & Cyber Corps Museum Society'));
       cert.appendChild(el('p', 'pc-t', 'Certificate of Completion'));

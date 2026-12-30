@@ -64,8 +64,13 @@ html.on-lobby .tg-launch, html.on-lobby .give-launch{display:none !important;}
 .unit-find-hint{font-size:13px; color:var(--muted); margin:6px 0 0;}
 .unit-find-results{list-style:none; margin:6px 0 0; padding:0; background:var(--panel); border:1px solid var(--hair); max-height:300px; overflow:auto;}
 .unit-find-results li{border-bottom:1px solid var(--hair);}
-.unit-find-results a{display:block; padding:9px 12px; color:var(--paper-2); text-decoration:none; font-size:14px;}
-.unit-find-results a:hover, .unit-find-results a:focus{background:var(--panel-2); color:var(--gold-bright); outline:none;}
+.uf-hit{display:flex; flex-wrap:wrap; gap:8px 12px; align-items:center; justify-content:space-between; padding:10px 12px;}
+.uf-n{flex:1 1 180px; min-width:0; color:var(--paper-2); font-size:14px;}
+.uf-acts{display:flex; flex-wrap:wrap; gap:6px;}
+.uf-acts a, .uf-acts button, .unit-find-results .uf-add{display:inline-flex; align-items:center; min-height:44px; padding:6px 12px; font:600 13px var(--sans); border-radius:2px; text-decoration:none; cursor:pointer;}
+.uf-add{background:var(--crimson); color:var(--white); border:1px solid var(--crimson);}
+.uf-hist{background:transparent; color:var(--gold-bright); border:1px solid var(--gold);}
+.uf-acts a:hover, .uf-acts a:focus-visible, .uf-acts button:hover, .uf-acts button:focus-visible{border-color:var(--gold-bright); outline:2px solid var(--gold-bright); outline-offset:1px;}
 .unit-find-results .uf-g{display:block; font-family:var(--mono); font-size:12.5px; color:var(--muted); text-transform:uppercase; letter-spacing:.6px;}
 .unit-find-results .uf-none{padding:10px 12px; font-size:13px; color:var(--muted);}
 
@@ -95,7 +100,7 @@ html.on-lobby .tg-launch, html.on-lobby .give-launch{display:none !important;}
 .voice-row .tm-go{margin-left:6px;}
 
 /* ---- Ways to take part ---- */
-.take-part{margin:0 0 40px;}
+.take-part{margin:28px 0 40px;}
 .take-part h3{font-family:var(--serif); font-size:23px; color:var(--paper); margin:0 0 12px;}
 .take-part-grid{display:grid; grid-template-columns:repeat(4, minmax(0,1fr)); gap:10px;}
 @media (max-width:760px){ .take-part-grid{grid-template-columns:1fr 1fr;} }

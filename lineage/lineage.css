@@ -271,3 +271,8 @@ footer.src strong{color:var(--paper);  font-weight:600;}
   .rb-toggle{gap:10px; flex-wrap:wrap;}
   .rb-toggle .rr-count{flex:1 1 auto;}
 }
+
+/* "Did you serve in this unit?" on every unit page (built by unit.js) */
+.ug-wall{display:flex; flex-wrap:wrap; align-items:center; gap:10px 14px; margin-top:16px; font-family:var(--sans); font-size:15px; color:var(--paper-2);}
+.ug-wall a{display:inline-flex; align-items:center; min-height:44px; padding:8px 16px; background:var(--crimson, #a53344); color:#f4f3ee; font-weight:600; text-decoration:none; border-radius:2px;}
+.ug-wall a:hover, .ug-wall a:focus-visible{background:#bb3d50; outline:2px solid var(--gold-bright); outline-offset:2px;}

@@ -101,3 +101,17 @@ body.passport-open{overflow:hidden;}
 .wall-list li.has-photo{display:grid; grid-template-columns:56px 1fr; gap:10px; align-items:start;}
 .wall-list li.has-photo img{width:56px; height:70px; object-fit:cover; border:1px solid var(--hair);}
 @media (min-width:520px){ .wall-list li.has-photo{grid-column:span 2;} }
+
+/* Passport badges at 5 and 12 rooms */
+.passport-badges{display:grid; gap:12px; margin:0 0 18px;}
+.pb-list{display:grid; grid-template-columns:repeat(2,minmax(0,170px)); gap:14px; justify-content:center; text-align:center;}
+.pb{display:grid; gap:4px; justify-items:center; align-content:start; font-size:13.5px; color:var(--muted);}
+.pb canvas{width:100%; max-width:150px; height:auto;}
+.pb b{font-family:var(--serif); font-size:17px; color:var(--paper-2);}
+.pb.on b{color:var(--gold-bright);}
+.pb-save{display:inline-flex; align-items:center; min-height:44px; color:var(--gold-bright);}
+.badge-toast{position:fixed; left:50%; top:84px; transform:translateX(-50%); z-index:130; display:flex; align-items:center; gap:12px; width:max-content; max-width:calc(100vw - 24px); background:var(--panel); border:1px solid var(--gold); padding:10px 12px 10px 16px; color:var(--paper-2); font-size:14.5px; box-shadow:0 12px 34px rgba(0,0,0,.6);}
+.badge-toast .dispatch-btn{flex:none;}
+.badge-toast-x{flex:none; width:44px; height:44px; background:none; border:0; color:var(--muted); font-size:22px; cursor:pointer;}
+@media print{ .badge-toast{display:none;} }
+#wall-form{scroll-margin-top:140px;}

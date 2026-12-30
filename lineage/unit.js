@@ -74,6 +74,22 @@
   }
   if (links.length || rr) box.appendChild(nav);
 
+  // "Add your name": the museum's Wall of Service form, with this unit filled in
+  var h1 = wrap.querySelector('h1');
+  if (h1){
+    var unit = h1.textContent.replace(/\s+/g, ' ').replace(/\(.*?\)/g, '').trim()
+      .replace(/^headquarters and headquarters (company|detachment),?\s*/i, '')
+      .replace(/\b[A-Z]{3,}\b/g, function(w){ return w.charAt(0) + w.slice(1).toLowerCase(); }).trim();
+    var wall = el('div', 'ug-wall');
+    wall.appendChild(el('span', null, 'Did you serve in this unit?'));
+    var add = el('a', null, 'Add your name');
+    add.href = '../?unit=' + encodeURIComponent(unit) + '#wall-form';
+    add.setAttribute('aria-label', 'Add your name to the Wall of Service for the ' + unit);
+    add.addEventListener('click', function(){ if (typeof window.gtag === 'function') window.gtag('event', 'wall_add_click', {unit: unit.slice(0, 100), wall_source: 'unit page'}); });
+    wall.appendChild(add);
+    box.appendChild(wall);
+  }
+
   if (box.childNodes.length) asof.parentNode.insertBefore(box, asof.nextSibling);
 
   // long campaign lists read better in columns

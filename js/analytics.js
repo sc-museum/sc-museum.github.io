@@ -9,6 +9,9 @@
  *   video_progress  25 / 50 / 75 % watched             (video_title, video_percent)
  *   video_complete  a video is watched to the end      (video_title, room_name)
  *   donate_click    a Donate button is pressed         (donate_source, room_name)
+ *   wall_add_click  "Add your name" for a unit is pressed (unit, wall_source)
+ *   wall_submit     a Wall of Service entry is sent    (unit)
+ *   passport_badge  a Passport badge is earned         (badge, rooms)
  *   film_start      a museum film starts playing       (film_title, room_name)
  *   film_complete   a museum film plays to its end     (film_title, film_scenes_seen)
  *

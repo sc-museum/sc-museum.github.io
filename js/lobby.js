@@ -96,14 +96,20 @@
       var hits = units.filter(function (u) { return words.every(function (w) { return u.k.indexOf(w) >= 0; }); }).slice(0, 8);
       if (!hits.length) { list.appendChild(el('li', 'uf-none', 'No unit matches. Try the number alone, like 67, or browse the Command Gallery.')); }
       hits.forEach(function (u) {
-        var li = el('li'), a2 = el('a', null, u.name); a2.href = u.href; a2.target = '_blank'; a2.rel = 'noopener';
-        a2.appendChild(el('span', 'uf-g', u.group)); li.appendChild(a2); list.appendChild(li);
+        var li = el('li', 'uf-hit'), nm = el('span', 'uf-n', u.name), acts = el('span', 'uf-acts');
+        nm.appendChild(el('span', 'uf-g', u.group)); li.appendChild(nm);
+        // "Add your name" opens the Wall of Service form with this unit filled in (js/engage.js).
+        var add = el('button', 'uf-add', 'Add your name'); add.type = 'button'; add.setAttribute('data-wall-unit', u.name);
+        add.setAttribute('aria-label', 'Add your name to the Wall of Service for ' + u.name);
+        var a2 = el('a', 'uf-hist', 'See its history'); a2.href = u.href; a2.target = '_blank'; a2.rel = 'noopener';
+        a2.setAttribute('aria-label', 'See the history of ' + u.name);
+        acts.appendChild(add); acts.appendChild(a2); li.appendChild(acts); list.appendChild(li);
       });
       list.hidden = false;
       return hits;
     }
     q.addEventListener('input', search);
-    form.addEventListener('submit', function (e) { e.preventDefault(); var h = search(); if (h.length === 1) window.open(h[0].href, '_blank', 'noopener'); else { var f = list.querySelector('a'); if (f) f.focus(); } });
+    form.addEventListener('submit', function (e) { e.preventDefault(); search(); var f = list.querySelector('.uf-add'); if (f) f.focus(); });
   }
 
   /* ---------- This Month in Signal history, from the Auditorium's calendar ---------- */
