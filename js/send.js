@@ -4,13 +4,13 @@
  * The site has no server, so a form-to-email service carries each entry to the Society's inbox.
  *   1. Web3Forms, when WEB3FORMS_KEY is filled in. The key is made for the inbox at web3forms.com;
  *      it is meant to be public and can only send mail to that inbox.
- *   2. FormSubmit, as the backup (and the only service until the key is filled in).
+ *   2. FormSubmit, as the backup.
  *   3. If neither answers, offer() gives the visitor the same entry as a ready-made email.
  * Each service gets 15 seconds, so nobody is left looking at "Sending…".
  */
 (function () {
   'use strict';
-  var WEB3FORMS_KEY = '';
+  var WEB3FORMS_KEY = 'dd7720dd-2a4c-43c1-bd1a-2d7788f89db4';
   var TO = 'scmsreg@gmail.com';
   var WAIT = 15000;
 
