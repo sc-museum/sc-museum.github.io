@@ -723,6 +723,7 @@
         <div class="wall-tools"><label class="sr-only" for="wall-search">Search the wall by name or unit</label><input type="search" id="wall-search" placeholder="Search by name or unit"></div>
         <ul class="wall-list" id="wall-list">
           <li class="has-photo"><img src="assets/archives/go-chase-sm.jpg" width="240" height="300" loading="lazy" decoding="async" alt=""><span><b>Brig. Gen. Welton Chase, Jr.</b>U.S. Army Signal Corps · 501st Signal Battalion, 101st Airborne Division; 1st Signal Brigade; 7th Signal Command (Theater) · 31 years, retired 2018</span></li>
+          <li><span><b>John Gilless</b>169th Signal Company · MOS 31M40</span></li>
         </ul>
         <p class="wall-empty" id="wall-none" hidden>The wall is new. The first names will appear here once a volunteer has checked them. Be one of the first.</p>
       </div>
@@ -731,13 +732,14 @@
         <form class="contact-form" id="wall-form" novalidate>
           <div class="contact-row">
             <label for="wall-name">Name as you'd like it shown<input type="text" id="wall-name" required maxlength="80" placeholder="For example, SSG Pat Example"></label>
-            <label for="wall-unit">Unit<input type="text" id="wall-unit" required maxlength="120" placeholder="For example, 67th Signal Battalion"></label>
+            <label for="wall-unit">Unit or units<input type="text" id="wall-unit" required maxlength="300" placeholder="For example, 67th Signal Battalion; 1st Signal Brigade"></label>
           </div>
           <div class="contact-row">
-            <label for="wall-years">Years served in that unit<input type="text" id="wall-years" required maxlength="40" placeholder="For example, 1988–1992"></label>
+            <label for="wall-years">Years served<input type="text" id="wall-years" required maxlength="120" placeholder="For example, 1988–1992; 1995–1998"></label>
             <label for="wall-town">Hometown <span class="contact-opt">(optional)</span><input type="text" id="wall-town" maxlength="80"></label>
           </div>
           <label for="wall-email">Your email, so a volunteer can check your entry <span class="contact-opt">(never shown)</span><input type="email" id="wall-email" required maxlength="200" autocomplete="email"></label>
+          <p class="source-note">Served in more than one unit? List them all in this one entry, separated by semicolons, with the years for each in the same order. One entry per person is all we need.</p>
           <label class="contact-check"><input type="checkbox" id="wall-consent"> I agree to have my name, unit, years and hometown shown in the virtual museum.</label>
           <input type="text" id="wall-website" class="contact-trap" tabindex="-1" autocomplete="off" aria-hidden="true">
           <div class="contact-actions"><button type="submit" id="wall-send">Send my entry</button><span class="contact-status" id="wall-status" role="status" aria-live="polite"></span></div>
