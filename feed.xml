@@ -6,7 +6,16 @@
 <atom:link href="https://sc-museum.github.io/feed.xml" rel="self" type="application/rss+xml"/>
 <description>A story a day from the history of the U.S. Army Signal Corps and Cyber Corps, from the Signal &amp; Cyber Corps Museum Society's virtual museum.</description>
 <language>en-us</language>
-<lastBuildDate>Wed, 30 Dec 2026 10:00:00 +0000</lastBuildDate>
+<lastBuildDate>Thu, 31 Dec 2026 10:00:00 +0000</lastBuildDate>
+<item>
+<title>On this day in 1923: Squier Retires</title>
+<link>https://sc-museum.github.io/today/2026-12-31.html</link>
+<guid isPermaLink="false">sc-museum-today-2026-12-31</guid>
+<pubDate>Thu, 31 Dec 2026 10:00:00 +0000</pubDate>
+<description>On December 31, 1923, Maj. Gen. George O. Squier retired as chief signal officer. A scientist and inventor, he had led the Signal Corps through World War I and pushed early Army aviation. #SignalCorps #ArmyHistory</description>
+<media:content url="https://sc-museum.github.io/assets/archives/ss-sf1906.jpg" medium="image"/>
+<enclosure url="https://sc-museum.github.io/assets/archives/ss-sf1906.jpg" type="image/jpeg" length="0"/>
+</item>
 <item>
 <title>December 16, 1944: Holding the Lines in the Bulge</title>
 <link>https://sc-museum.github.io/today/2026-12-30.html</link>
@@ -267,15 +276,6 @@
 <description>On November 30, 1967, at the height of the Vietnam War, the Signal Corps Training Center at Fort Gordon was reorganized to coordinate advanced individual training. #SignalCorps #ArmyHistory</description>
 <media:content url="https://sc-museum.github.io/assets/nara/fg-signal-towers-banner-2003.jpg" medium="image"/>
 <enclosure url="https://sc-museum.github.io/assets/nara/fg-signal-towers-banner-2003.jpg" type="image/jpeg" length="0"/>
-</item>
-<item>
-<title>On this day in 1911: Army Fliers Winter in Augusta</title>
-<link>https://sc-museum.github.io/today/2026-11-29.html</link>
-<guid isPermaLink="false">sc-museum-today-2026-11-29</guid>
-<pubDate>Sun, 29 Nov 2026 10:00:00 +0000</pubDate>
-<description>On November 29, 1911, the Signal Corps aviation school from College Park, Maryland, arrived in Augusta, Georgia, to keep flying through the winter on the Barnes farm. That winter proved unusually harsh: heavy snow fell in January and February 1912. Pilots trained here included Henry H. &quot;Hap&quot; Arnold and Thomas DeW. Milling. The Signal Corps returned to the Augusta area in 1948 at Camp Gordon. #SignalCorps #ArmyHistory</description>
-<media:content url="https://sc-museum.github.io/assets/archives/av-balloons.jpg" medium="image"/>
-<enclosure url="https://sc-museum.github.io/assets/archives/av-balloons.jpg" type="image/jpeg" length="0"/>
 </item>
 </channel>
 </rss>

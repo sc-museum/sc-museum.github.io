@@ -1,5 +1,15 @@
 [
    {
+      "date" : "2026-12-31",
+      "headline" : "On this day in 1923: Squier Retires",
+      "image" : "https://sc-museum.github.io/assets/archives/ss-sf1906.jpg",
+      "key" : "12-31-1923",
+      "kind" : "day",
+      "room" : "https://sc-museum.github.io/#signal-story",
+      "tag" : "Chiefs of Signal",
+      "text" : "On December 31, 1923, Maj. Gen. George O. Squier retired as chief signal officer. A scientist and inventor, he had led the Signal Corps through World War I and pushed early Army aviation."
+   },
+   {
       "date" : "2026-12-30",
       "headline" : "December 16, 1944: Holding the Lines in the Bulge",
       "image" : "https://sc-museum.github.io/assets/archives/ss-sf1906.jpg",
