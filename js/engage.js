@@ -7,15 +7,13 @@
  *   - Museum Passport: a stamp for each room visited, badges at 5 and 12 rooms, a certificate and a challenge coin at the end
  *   - "Add your name" from the Lobby unit finder and the unit pages, with the unit filled in (January 2027 plan)
  *
- * The site has no server. Sign-ups and Wall of Service entries are sent by FormSubmit to the
- * Society's inbox, the same way as "Write to the museum" (js/contact.js). Passport progress is kept
+ * The site has no server. Sign-ups and Wall of Service entries go to the
+ * Society's inbox through js/send.js, the same way as "Write to the museum" (js/contact.js). Passport progress is kept
  * only in the visitor's own browser.
  */
 (function () {
   'use strict';
   var SITE = 'https://sc-museum.github.io/';
-  var TO = 'scmsreg@gmail.com';
-  var ENDPOINT = 'https://formsubmit.co/ajax/' + TO;
   var GIVE = 'https://givebutter.com/hpEeXi';
 
   function el(tag, cls, text) { var e = document.createElement(tag); if (cls) e.className = cls; if (text != null) e.textContent = text; return e; }
@@ -25,13 +23,7 @@
   function track(name, params) { if (typeof window.gtag === 'function') window.gtag('event', name, params || {}); }
   function activeRoom() { var r = document.querySelector('.room.active'); return r ? r.id.replace(/^room-/, '') : 'lobby'; }
 
-  function post(data) {
-    return fetch(ENDPOINT, {
-      method: 'POST',
-      headers: { 'Content-Type': 'application/json', 'Accept': 'application/json' },
-      body: JSON.stringify(data)
-    }).then(function (r) { return r.json().catch(function () { return {}; }).then(function (j) { if (!r.ok || j.success === 'false' || j.success === false) throw new Error('send'); return j; }); });
-  }
+  var post = window.MuseumSend.send, offer = window.MuseumSend.offer;   // js/send.js
 
   /* ---------- Share bar ---------- */
   function shareBar(room) {
@@ -99,9 +91,9 @@
       var m = mail.value.trim();
       if (!/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(m)) { status.textContent = 'Please enter your email address.'; status.className = 'dispatch-status bad'; mail.focus(); return; }
       btn.disabled = true; status.textContent = 'Signing you up…'; status.className = 'dispatch-status';
-      post({ _subject: 'Signal Dispatch sign-up', _template: 'table', _captcha: 'false', email: m, name: name ? name.value.trim() : '', signed_up_from: where, list: 'The Signal Dispatch (monthly email)' })
+      post({ subject: 'Signal Dispatch sign-up', replyto: m, fields: { email: m, name: name ? name.value.trim() : '', signed_up_from: where, list: 'The Signal Dispatch (monthly email)' } })
         .then(function () { status.textContent = 'Thank you' + (name && name.value.trim() ? ', ' + name.value.trim() : '') + '. Your first Dispatch arrives next month.'; status.className = 'dispatch-status ok'; f.reset(); })
-        .catch(function () { status.textContent = 'This page could not sign you up. Please email ' + TO + ' with “Dispatch” in the subject.'; status.className = 'dispatch-status bad'; })
+        .catch(function () { offer(status, 'dispatch-status bad', 'sign-up', 'Signal Dispatch sign-up', ['Please add me to The Signal Dispatch.', ' ', name && name.value.trim() ? 'Name: ' + name.value.trim() : '', 'Email: ' + m]); })
         .then(function () { btn.disabled = false; });
     });
     return f;
@@ -157,11 +149,16 @@
       if (!document.getElementById('wall-consent').checked) { ws.textContent = 'Please tick the box to let us show your entry.'; ws.className = 'contact-status bad'; return; }
       if (!/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(v('wall-email'))) { ws.textContent = 'Please give an email address so a volunteer can check your entry. It is never shown.'; ws.className = 'contact-status bad'; return; }
       wb.disabled = true; ws.textContent = 'Sending…'; ws.className = 'contact-status';
-      post({ _subject: 'Wall of Service entry: ' + v('wall-name'), _template: 'table', _captcha: 'false', _replyto: v('wall-email'),
+      post({ subject: 'Wall of Service entry: ' + v('wall-name'), replyto: v('wall-email'), fields: {
         name_shown: v('wall-name'), unit: v('wall-unit'), years: v('wall-years'), hometown: v('wall-town'), email_not_shown: v('wall-email'),
-        consent: 'Agreed to be shown on the Wall of Service in the virtual museum' })
+        consent: 'Agreed to be shown on the Wall of Service in the virtual museum' } })
         .then(function () { track('wall_submit', { unit: v('wall-unit').slice(0, 100) }); ws.textContent = 'Thank you for your service. A volunteer will check your entry and add it at the next museum update.'; ws.className = 'contact-status ok'; wf.reset(); })
-        .catch(function () { ws.textContent = 'This page could not send your entry. Please email it to ' + TO + '.'; ws.className = 'contact-status bad'; })
+        .catch(function () {
+          track('wall_send_failed');
+          offer(ws, 'contact-status bad', 'entry', 'Wall of Service entry: ' + v('wall-name'), [
+            'Please add my name to the Wall of Service.', ' ', 'Name as shown: ' + v('wall-name'), 'Unit or units: ' + v('wall-unit'), 'Years served: ' + v('wall-years'),
+            v('wall-town') ? 'Hometown: ' + v('wall-town') : '', 'Email (not shown): ' + v('wall-email'), ' ', 'I agree to have my name, unit, years and hometown shown in the virtual museum.']);
+        })
         .then(function () { wb.disabled = false; });
     });
     var q = document.getElementById('wall-search');

@@ -115,3 +115,11 @@ body.passport-open{overflow:hidden;}
 .badge-toast-x{flex:none; width:44px; height:44px; background:none; border:0; color:var(--muted); font-size:22px; cursor:pointer;}
 @media print{ .badge-toast{display:none;} }
 #wall-form{scroll-margin-top:140px;}
+
+/* Ready-made email, offered when a form cannot be sent (js/send.js) */
+.send-offer{display:flex; flex-wrap:wrap; align-items:center; gap:10px 12px; flex-basis:100%;}
+.send-offer .send-msg, .send-offer .send-note{flex-basis:100%;}
+.send-offer .send-note{color:var(--muted); font-size:13.5px; overflow-wrap:anywhere;}
+.contact-actions .send-btn, .send-offer .send-btn{display:inline-flex; align-items:center; min-height:44px; padding:9px 18px; background:var(--gold); color:var(--ink); border:1px solid var(--gold); border-radius:2px; font:600 14px var(--sans); text-decoration:none; cursor:pointer;}
+.send-offer .send-btn:hover{background:var(--gold-bright); color:var(--ink);}
+.contact-actions .send-btn.ghost, .send-offer .send-btn.ghost{background:transparent; color:var(--gold-bright);}
