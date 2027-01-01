@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Coding and Encryption Annex · Immersive room prototype</title>
+<meta name="robots" content="noindex">
+<link rel="icon" type="image/png" href="../seal.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Spectral:ital,wght@0,400;0,500;0,600;0,700;1,400&family=IBM+Plex+Sans:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../css/codes.css">
+<link rel="stylesheet" href="proto.css">
+</head>
+<body>
+
+<!-- The room: one picture, with everything in it that can be looked at more closely. -->
+<main class="viewport" id="viewport" aria-label="Coding and Encryption Annex. Select an exhibit to look closer.">
+  <div class="scene" id="scene">
+    <img class="scene-img" src="../assets/renders/codes.jpg" width="1600" height="900" alt="" draggable="false">
+    <div class="vignette" aria-hidden="true"></div>
+
+    <!-- things added to the walls: a film screen and two wall panels, drawn in the room's own light -->
+    <div class="wall-screen" aria-hidden="true">
+      <div class="ws-glow"></div>
+      <div class="ws-inner">
+        <span class="ws-kicker">Now showing</span>
+        <span class="ws-title" id="ws-title">Code Makers and Code Breakers</span>
+        <span class="ws-play">▶</span>
+      </div>
+    </div>
+    <div class="wall-panel wp-timeline" aria-hidden="true">
+      <span class="wp-k">1860s → today</span>
+      <span class="wp-t">Code makers and code breakers</span>
+      <span class="wp-line"><i></i><i></i><i></i><i></i><i></i><i></i></span>
+    </div>
+    <div class="wall-panel wp-gordon" aria-hidden="true">
+      <span class="wp-k">At Fort Gordon</span>
+      <span class="wp-t">Where the Army's cyber force lives</span>
+      <span class="wp-s">Army Cyber Command · the Cyber School · Fortitude Hall</span>
+    </div>
+
+    <!-- the exhibits: positions are in percent of the 1600×900 picture -->
+    <button class="hot" data-ex="sign"     style="--dx:97%;--dy:50%;left:40%;top:13%;width:32.2%;height:18%"><span>About this room</span></button>
+    <button class="hot" data-ex="disk"     style="left:29.6%;top:29.4%;width:16.6%;height:30%"><span>The cipher disk</span></button>
+    <button class="hot" data-ex="friedman" style="--dx:14%;--dy:88%;left:66.2%;top:30.6%;width:12.2%;height:27%"><span>William Friedman, 1933</span></button>
+    <button class="hot" data-ex="enigma"   style="left:55.6%;top:51.5%;width:13.8%;height:38.5%"><span>The Enigma: try the replica</span></button>
+    <button class="hot" data-ex="sigaba"   style="left:77.8%;top:51.5%;width:19.4%;height:43%"><span>SIGABA and SIGSALY</span></button>
+    <button class="hot" data-ex="films"    style="--dx:92%;--dy:10%;left:8.6%;top:26.5%;width:19.4%;height:27%"><span>Films in this room</span></button>
+    <button class="hot" data-ex="timeline" style="--dx:96%;--dy:16%;left:47%;top:33.5%;width:15.6%;height:13%"><span>Timeline</span></button>
+    <button class="hot" data-ex="gordon"   style="--dx:94%;--dy:12%;left:79.5%;top:22.5%;width:13%;height:20%"><span>At Fort Gordon</span></button>
+  </div>
+
+  <!-- doorways -->
+  <a class="door door-l" href="../index.html#wired" data-walk="left" aria-label="Back to the Wired Communications Annex"><span class="door-arrow">←</span><span class="door-t"><small>Back</small>Wired Communications</span></a>
+  <a class="door door-r" href="../index.html#hello-girls" data-walk="right" aria-label="Next room: The Hello Girls"><span class="door-t"><small>Next room</small>The Hello Girls</span><span class="door-arrow">→</span></a>
+</main>
+
+<!-- museum mode: the only things on screen besides the room -->
+<header class="hud">
+  <a class="hud-room" href="../index.html#lobby" aria-label="Signal and Cyber Corps Virtual Museum, back to the Lobby">
+    <img src="../seal.png" alt="" width="34" height="34">
+    <span><small>Wing two · Annex</small>Coding and Encryption</span>
+  </a>
+  <div class="hud-btns">
+    <span class="hud-count" id="hud-count" title="Exhibits you have looked at in this room">0 / 8 explored</span>
+    <button class="hud-btn" id="btn-sound" aria-pressed="false" title="Room sound">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9v6h4l5 4V5L8 9H4z"/><path class="wave" d="M16 8.5a5 5 0 0 1 0 7M18.5 6a8.5 8.5 0 0 1 0 12"/><path class="mute" d="M16 9l5 6M21 9l-5 6"/></svg>
+      <span class="vh">Room sound</span>
+    </button>
+    <button class="hud-btn" id="btn-map" aria-expanded="false" aria-controls="map" title="Museum map">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 4 3 6v14l6-2 6 2 6-2V4l-6 2-6-2zM9 4v14M15 6v14"/></svg>
+      <span class="vh">Museum map</span>
+    </button>
+    <button class="hud-btn" id="btn-menu" aria-expanded="false" aria-controls="menu" title="Menu">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+      <span class="vh">Menu</span>
+    </button>
+  </div>
+</header>
+
+<nav class="drawer" id="menu" hidden aria-label="Museum menu">
+  <a href="../index.html#lobby">Lobby</a>
+  <a href="../index.html#auditorium">Auditorium</a>
+  <a href="../index.html#people">Honor Roll</a>
+  <a href="../index.html#codes">Read this room as a page</a>
+  <a href="../index.html#give" class="drawer-give">Support the museum</a>
+  <p class="drawer-note">Prototype: only this room is built as a walk-in room. The links open the current virtual museum.</p>
+</nav>
+
+<aside class="map" id="map" hidden aria-label="Museum map">
+  <h2>Wing two · The annexes</h2>
+  <svg viewBox="0 0 360 200" role="img" aria-label="Floor plan: the Coding and Encryption Annex sits between the Wired Communications Annex and the Desert Storm Annex">
+    <g class="rooms">
+      <a href="../index.html#civil-war"><rect x="10" y="20" width="80" height="50"/><text x="50" y="49">Civil War</text></a>
+      <a href="../index.html#satellites"><rect x="95" y="20" width="80" height="50"/><text x="135" y="49">Satellite</text></a>
+      <a href="../index.html#weather"><rect x="180" y="20" width="80" height="50"/><text x="220" y="49">Weather</text></a>
+      <a href="../index.html#fort-gordon"><rect x="265" y="20" width="85" height="50"/><text x="307" y="49">Fort Gordon</text></a>
+      <a href="../index.html#wireless"><rect x="10" y="130" width="80" height="50"/><text x="50" y="159">Wireless</text></a>
+      <a href="../index.html#wired"><rect x="95" y="130" width="80" height="50"/><text x="135" y="159">Wired</text></a>
+      <g class="here"><rect x="180" y="130" width="80" height="50"/><text x="220" y="152">Codes</text><text class="you" x="220" y="168">You are here</text></g>
+      <a href="../index.html#desert-storm"><rect x="265" y="130" width="85" height="50"/><text x="307" y="159">Desert Storm</text></a>
+    </g>
+    <path class="hall" d="M10 100h340"/><text class="hall-t" x="180" y="96">Annex hall</text>
+  </svg>
+</aside>
+
+<!-- the placard: one exhibit's story, opened over the room -->
+<section class="placard" id="placard" role="dialog" aria-modal="false" aria-labelledby="pl-title" hidden>
+  <button class="pl-close" id="pl-close" aria-label="Close and step back">×</button>
+  <div class="pl-kicker" id="pl-kicker"></div>
+  <h2 class="pl-title" id="pl-title" tabindex="-1"></h2>
+  <div class="pl-body" id="pl-body"></div>
+  <div class="pl-nav">
+    <button id="pl-prev">← Previous exhibit</button>
+    <button id="pl-next">Next exhibit →</button>
+  </div>
+</section>
+
+<!-- the theater: films and stories, full screen -->
+<div class="theater" id="theater" hidden role="dialog" aria-label="Film">
+  <button class="th-close" id="th-close" aria-label="Close the film">×</button>
+  <iframe id="th-frame" title="Film" allow="autoplay; fullscreen"></iframe>
+</div>
+
+<div class="intro" id="intro" aria-hidden="true">
+  <div class="intro-k">Wing two · Annex</div>
+  <div class="intro-t">Coding and Encryption</div>
+  <div class="intro-d">Keeping the message secret</div>
+</div>
+<div class="hint" id="hint" role="status">Look around: select anything on the walls or in the cases to step closer.</div>
+<div class="fade" id="fade" aria-hidden="true"></div>
+
+<script src="proto.js"></script>
+</body>
+</html>
