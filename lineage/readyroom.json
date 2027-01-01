@@ -64,6 +64,52 @@
         "date": "Summer–Fall 2021"
       }
     ],
+    "0082scbn": [
+      {
+        "year": 1914,
+        "kind": "Photo",
+        "title": "Telephone lineman Cell Corzine at work in Illinois",
+        "url": "photos/0082scbn/corzine-lineman-1914.jpg",
+        "source": "Dahlheimer Family Collection",
+        "thumbs": ["photos/0082scbn/thumbs/corzine-lineman-1914.jpg"]
+      },
+      {
+        "year": 1918,
+        "kind": "Story",
+        "title": "Keeping the Line Open: Sgt. Cell Corzine",
+        "url": "#unit-history",
+        "source": "From the museum, on this page",
+        "note": "A telephone lineman of Company C, 307th Field Signal Battalion, cited for repairing lines under shellfire in the Argonne.",
+        "thumbs": ["photos/0082scbn/thumbs/corzine-portrait.jpg"]
+      },
+      {
+        "year": 1918,
+        "kind": "Record",
+        "title": "Army award card: Silver Star citation, La Forge Farm",
+        "url": "photos/0082scbn/corzine-award-card.jpg",
+        "source": "National Archives at St. Louis",
+        "date": "Act of 10 Oct 1918",
+        "thumbs": ["photos/0082scbn/thumbs/corzine-award-card.jpg"]
+      },
+      {
+        "year": 1919,
+        "kind": "Document",
+        "title": "82nd Division General Orders No. 1, page 37",
+        "url": "photos/0082scbn/corzine-general-orders-1-p37.jpg",
+        "source": "National Archives at College Park",
+        "date": "13 Jan 1919",
+        "note": "Cites eight Soldiers of the 307th Field Signal Battalion."
+      },
+      {
+        "year": 1919,
+        "kind": "Document",
+        "title": "Postcards from Bossòst and Luchon",
+        "url": "#corzine-postcards",
+        "source": "Dahlheimer Family Collection",
+        "date": "20–23 Mar 1919",
+        "thumbs": ["photos/0082scbn/thumbs/corzine-postcard-bossost-1919.jpg", "photos/0082scbn/thumbs/corzine-postcard-markley-1919.jpg", "photos/0082scbn/thumbs/corzine-postcard-uncle-1919.jpg"]
+      }
+    ],
     "0112scbn": [
       {
         "year": 1986,

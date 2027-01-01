@@ -181,6 +181,13 @@ header.bar:has(+ .ready-bar){margin-bottom:0;}
   .unit-history .leaders, .unit-history .card-grid{grid-template-columns:1fr;}
 }
 
+/* ---- a Soldier's story inside a unit history ---- */
+.unit-history .soldier-story h3{margin:28px 0 8px;}
+.unit-history .soldier-story .figure{margin:18px 0 22px;}
+.unit-history .soldier-story .figure.narrow{max-width:380px;}
+.unit-history .soldier-story .figure img{height:auto;}
+.unit-history .soldier-story blockquote{margin:0 0 18px; padding:2px 0 2px 18px; border-left:2px solid var(--gold); font-family:var(--serif); font-size:17.5px; font-style:italic; color:var(--paper);}
+
 /* ---- photo albums (lineage/photos/<unit>/<album>/) ---- */
 .album.wrap{max-width:1100px;}
 .al-note{font-family:var(--sans); font-size:14px; color:var(--muted); margin:-14px 0 24px;}
